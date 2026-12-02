@@ -1,0 +1,899 @@
+id_teste,id_faq,pergunta_original,pergunta_alternativa,metodo
+0,0,O que é a UFMS?,O que significa a UFMS?,regras
+1,1,Onde é sediada a UFMS?,Tenho uma dúvida: em que local é sediada a UFMS?,regras
+2,2,A UFMS abrange uma área geográfico-educacional de quantos km?,Gostaria de saber a UFMS abrange uma área geográfico-educacional de quantos km?,regras
+3,3,Aproximadamente quantos municípios a UFMS atinge?,Gostaria de saber aproximadamente quantos municípios a UFMS atinge?,regras
+4,4,Em quantas cidades a UFMS mantém campi?,Gostaria de saber em quantas cidades a UFMS mantém campi?,regras
+5,5,Em quais cidades a UFMS mantém campi?,Você poderia me dizer em quais cidades a UFMS mantém campi?,regras
+6,6,O que a UFMS visa participando do ensino e da preservação dos recursos naturais do meio ambiente?,Você poderia me dizer o que a UFMS visa participando do ensino e da preservação dos recursos naturais do meio ambiente?,regras
+7,7,O que motiva estudos e pesquisas ecológicas na UFMS?,Pode me explicar o que motiva estudos e pesquisas ecológicas na UFMS?,regras
+8,8,Qual era o embrião do ensino superior público no sul do Mato Grosso?,Você poderia me dizer qual era o embrião do ensino superior público no sul do Mato Grosso?,regras
+9,9,Quando os cursos de Farmácia e Odontologia foram absorvidos?,Gostaria de saber em que data os cursos de Farmácia e Odontologia foram absorvidos?,regras
+10,10,Em que ano foi criado o curso de Medicina em Três Lagoas?,Gostaria de saber em que ano foi criado o curso de Medicina em Três Lagoas?,regras
+11,11,Quando foi criado o Instituto Superior de Pedagogia em Corumbá?,Em que data foi criado o Instituto Superior de Pedagogia em Corumbá?,regras
+12,12,O que foi concretizada com a divisão do estado de Mato Grosso?,Você poderia me dizer o que foi concretizada com a divisão do estado de Mato Grosso?,regras
+13,13,Os cursos de pós-graduação englobam quais cursos?,Gostaria de saber os cursos de pós-graduação englobam quais cursos?,regras
+14,14,Qual a segunda melhor universidade de Mato Grosso do Sul segundo a avaliação do Índice Geral de Cursos?,Pode me explicar qual a segunda melhor universidade de Mato Grosso do Sul segundo a avaliação do Índice Geral de Cursos?,regras
+15,15,Qual o conceito da UFMS segundo a avaliação do Índice Geral de Cursos?,Gostaria de saber qual o conceito da UFMS segundo a avaliação do Índice Geral de Cursos?,regras
+16,16,Em que lugar ficou a UFMS na edição de 2014 do Guia do Estudante?,Pode me explicar em que lugar ficou a UFMS na edição de 2014 do Guia do Estudante?,regras
+17,17,Por quem se dá a administração central da UFMS?,Tenho uma dúvida: por quem se dá a administração central da UFMS?,regras
+18,18,Por quem é exercido o cargo de Reitor?,Você poderia me dizer por quem é exercido o cargo de Reitor?,regras
+19,19,Quais são os órgãos colegiados superiores da UFMS?,Gostaria de saber quais são os órgãos colegiados superiores da UFMS?,regras
+20,20,De que forma a Reitora responde por todos os atos no âmbito da Instituição?,Pode me explicar de que forma a Reitora responde por todos os atos no âmbito da Instituição?,regras
+21,21,Quem é responsável por aproximar a Universidade da comunidade?,Gostaria de saber quem seria responsável por aproximar a Universidade da comunidade?,regras
+22,22,Por quem é regido o sistema de bibliotecas da UFMS?,Gostaria de saber por quem é regido o sistema de bibliotecas da UFMS?,regras
+23,23,Onde se localiza a CBC?,Em que local se localiza a CBC?,regras
+24,24,Através de qual sistema o acervo da biblioteca da UFMS está disponível para consulta na internet?,Tenho uma dúvida: através de qual sistema o acervo da biblioteca da UFMS está disponível para consulta na internet?,regras
+25,25,Por quem foi desenvolvido o Pergamum?,Você poderia me dizer por quem foi desenvolvido o Pergamum?,regras
+26,26,O Pergamum é acessível por quais computadores?,Você poderia me dizer o Pergamum é acessível por quais computadores?,regras
+27,27,Como a instituição presta serviço à comunidade?,Tenho uma dúvida: de que forma a instituição presta serviço à comunidade?,regras
+28,28,Em qual canal é transmitido a TVU?,Tenho uma dúvida: em qual canal é transmitido a TVU?,regras
+29,29,O que poderá ser transmitido pela rádio FM Educativa por caráter experimental com a assinatura do termo de cessão?,Tenho uma dúvida: o que poderá ser transmitido pela rádio FM Educativa por caráter experimental com a assinatura do termo de cessão?,regras
+30,30,Onde o POSCOMP é aplicado?,Em que local o POSCOMP é aplicado?,regras
+31,31,Desde quando o POSCOMP passou a ser realizado no Peru?,Pode me explicar desde quando o POSCOMP passou a ser realizado no Peru?,regras
+32,32,Qual o objetivo do POSCOMP?,Você poderia me dizer qual o objetivo do POSCOMP?,regras
+33,33,O que os Programas de Pós-Graduação utilizam em seu processo seletivo?,Pode me explicar o que os Programas de Pós-Graduação utilizam em seu processo seletivo?,regras
+34,34,Para que o POSCOMP foi concebido?,Você poderia me dizer para que o POSCOMP foi concebido?,regras
+35,35,O POSCOMP dispensou a necessidade de quê?,Tenho uma dúvida: o POSCOMP dispensou a necessidade de quê?,regras
+36,36,Qual um forte papel cumprido pelo POSCOMP?,Tenho uma dúvida: qual um forte papel cumprido pelo POSCOMP?,regras
+37,37,Onde o candidato do POSCOMP realiza a prova?,Em que local o candidato do POSCOMP realiza a prova?,regras
+38,38,Para onde é enviado o resultado da prova do candidato do POSCOMP?,Você poderia me dizer para onde é enviado o resultado da prova do candidato do POSCOMP?,regras
+39,39,O canditado do POSCOMP pode pleitear vaga em quais programas de pós-graduação?,Você poderia me dizer o canditado do POSCOMP pode pleitear vaga em quais programas de pós-graduação?,regras
+40,40,Ao que a realização do exame não está vinculada?,Gostaria de saber ao que a realização do exame não está vinculada?,regras
+41,41,O que o POSCOMP constitui para a seleção de candidatos pelas Instituições de Ensino?,Tenho uma dúvida: o que o POSCOMP constitui para a seleção de candidatos pelas Instituições de Ensino?,regras
+42,42,Onde são disponibilizadas as instruções sobre a inscrição e processo seletivo?,Em que local são disponibilizadas as instruções sobre a inscrição e processo seletivo?,regras
+43,43,Não há qualquer interferência de quem nas instruções sobre inscrição e sobre o processo seletivo?,Gostaria de saber não há qualquer interferência de quem nas instruções sobre inscrição e sobre o processo seletivo?,regras
+44,44,Para quem é informado o resultado do exame?,Você poderia me dizer para quem é informado o resultado do exame?,regras
+45,45,De que forma os resultados dos exames devem ser utilizados por cada programa?,Pode me explicar de que forma os resultados dos exames devem ser utilizados por cada programa?,regras
+46,46,"Como os programas podem, por exemplo, utilizar os resultados dos exames?","Tenho uma dúvida: de que forma os programas podem, por exemplo, utilizar os resultados dos exames?",regras
+47,47,Qual a pontuação disponibilizada pela SBC?,Gostaria de saber qual a pontuação disponibilizada pela SBC?,regras
+48,48,Quais outros critérios para seleção dos canditados que os programas podem utilizar?,Tenho uma dúvida: quais outros critérios para seleção dos canditados que os programas podem utilizar?,regras
+49,49,Ao que os candidatos têm acesso?,Tenho uma dúvida: ao que os candidatos têm acesso?,regras
+50,50,Ao que os candidatos têm acesso além do resultado?,Gostaria de saber ao que os candidatos têm acesso além do resultado?,regras
+51,51,O que é ciência da computação?,O que significa ciência da computação?,regras
+52,52,Quais estudos além dos algoritmos a ciência da computação envolve?,Você poderia me dizer quais estudos além dos algoritmos a ciência da computação envolve?,regras
+53,53,Como a ciência da computação se classifica enquanto ciência?,De que forma a ciência da computação se classifica enquanto ciência?,regras
+54,54,O que abordam as metodologias e técnicas ligadas à implementação de software?,Gostaria de saber o que abordam as metodologias e técnicas ligadas à implementação de software?,regras
+55,55,Os estudos da ciência da computação podem ser aplicadas em quais áreas?,Gostaria de saber os estudos da ciência da computação podem ser aplicadas em quais áreas?,regras
+56,56,Em que tem impactado os avanços recentes na ciência da computação?,Gostaria de saber em que tem impactado os avanços recentes na ciência da computação?,regras
+57,57,Quais as áreas que tem mais impactado a sociedade contemporânea?,Pode me explicar quais as áreas que tem mais impactado a sociedade contemporânea?,regras
+58,58,Qual foi a primeira ferramenta conhecida para a computação?,Pode me explicar qual foi a primeira ferramenta conhecida para a computação?,regras
+59,59,A quem é atribuida a invenção do ábaco?,Tenho uma dúvida: a quem é atribuida a invenção do ábaco?,regras
+60,60,Qual era o uso original do ábaco?,Gostaria de saber qual era o uso original do ábaco?,regras
+61,61,Como são utilizadas as versões mais modernas do ábaco?,De que forma são utilizadas as versões mais modernas do ábaco?,regras
+62,62,Quantas regras Pānini utilizou para formular a gramática de Sânscrito?,Você poderia me dizer quantas regras Pānini utilizou para formular a gramática de Sânscrito?,regras
+63,63,Quem inventou o logaritmo?,Gostaria de saber quem inventou o logaritmo?,regras
+64,64,Por quem eram produzidas as tabelas logarítmicas?,Você poderia me dizer por quem eram produzidas as tabelas logarítmicas?,regras
+65,65,Quem foi o primeiro a explicar o sistema de numeração hindu-arábico?,Tenho uma dúvida: quem foi o primeiro a explicar o sistema de numeração hindu-arábico?,regras
+66,66,Quem foi o primeiro a explicar o uso do 0?,Pode me explicar quem foi o primeiro a explicar o uso do 0?,regras
+67,67,Quem foi responsável pela difusão do sistema de numeração hindu-arábico no Oriente Médio?,Tenho uma dúvida: quem foi responsável pela difusão do sistema de numeração hindu-arábico no Oriente Médio?,regras
+68,68,Quando o livro Calculando com numerais hindus foi traduzido para o latim?,Tenho uma dúvida: em que data o livro Calculando com numerais hindus foi traduzido para o latim?,regras
+69,69,Qual o termo utilizado para definir sequências de passos para completar uma tarefa?,Gostaria de saber qual o termo utilizado para definir sequências de passos para completar uma tarefa?,regras
+70,70,Quem inventou o sistema de numeração binário?,Pode me explicar quem inventou o sistema de numeração binário?,regras
+71,71,Em que é utilizado o sistema de numeração binário?,Pode me explicar em que é utilizado o sistema de numeração binário?,regras
+72,72,Quais informações podem ser representadas por uns e zeros?,Pode me explicar quais informações podem ser representadas por uns e zeros?,regras
+73,73,Quando foi publicada a álgebra booleana?,Gostaria de saber em que data foi publicada a álgebra booleana?,regras
+74,74,O que indicavam as áreas não furadas no tear controlado por cartão perfurado?,Gostaria de saber o que indicavam as áreas não furadas no tear controlado por cartão perfurado?,regras
+75,75,O que foi ilustrado pelo tear controlado por cartão perfurado?,Tenho uma dúvida: o que foi ilustrado pelo tear controlado por cartão perfurado?,regras
+76,76,Com quem o computador moderno começou a ganhar forma?,Pode me explicar com quem o computador moderno começou a ganhar forma?,regras
+77,77,Quando o computador foi originalmente descrito?,Em que data o computador foi originalmente descrito?,regras
+78,78,Por que o dispositivo de Babbage se diferenciava de outros dispositivos?,Gostaria de saber por qual motivo o dispositivo de Babbage se diferenciava de outros dispositivos?,regras
+79,79,Quem é considerada a primeira programadora?,Quem seria considerada a primeira programadora?,regras
+80,80,A quem era associado o termo computador?,Gostaria de saber a quem era associado o termo computador?,regras
+81,81,Em que eram empregados os computadores antes da década de 1920?,Pode me explicar em que eram empregados os computadores antes da década de 1920?,regras
+82,82,A expressão máquina computacional se referia à quê?,Você poderia me dizer a expressão máquina computacional se referia à quê?,regras
+83,83,Quando o termo máquina computacional perdeu espaço para o termo computador?,Em que data o termo máquina computacional perdeu espaço para o termo computador?,regras
+84,84,Como é conhecido Alan Turing?,De que forma é conhecido Alan Turing?,regras
+85,85,Qual teorema levou a definição de conceitos como recursividade e cálculo lambda?,Gostaria de saber qual teorema levou a definição de conceitos como recursividade e cálculo lambda?,regras
+86,86,O que mostra o teorema da incompletude?,Gostaria de saber o que mostra o teorema da incompletude?,regras
+87,87,O que foi definido com a formalização de um algoritmo por Alan Turing e Alonzo Church?,Pode me explicar o que foi definido com a formalização de um algoritmo por Alan Turing e Alonzo Church?,regras
+88,88,O que diz a Tese de Church-Turing?,Você poderia me dizer o que diz a Tese de Church-Turing?,regras
+89,89,O que deve haver para que um cálculo possa ser realizado por um algoritmo sendo executado em um computador?,Pode me explicar o que deve haver para que um cálculo possa ser realizado por um algoritmo sendo executado em um computador?,regras
+90,90,Por que uma máquina que possui uma fita de tamanho infinito não pode ser construída?,Pode me explicar por qual motivo uma máquina que possui uma fita de tamanho infinito não pode ser construída?,regras
+91,91,Em que é utilizado o nome de Turing?,Tenho uma dúvida: em que é utilizado o nome de Turing?,regras
+92,92,À que Turing contribuiu?,Você poderia me dizer à que Turing contribuiu?,regras
+93,93,Quando Turing cometeu suicídio?,Em que data Turing cometeu suicídio?,regras
+94,94,Para que engenheiros eletricistas contruiam circuitos eletrônicos?,Você poderia me dizer para que engenheiros eletricistas contruiam circuitos eletrônicos?,regras
+95,95,O que Claude Shannon percebeu ao ser exposto ao trabalho de George Boole?,Tenho uma dúvida: o que Claude Shannon percebeu ao ser exposto ao trabalho de George Boole?,regras
+96,96,O que Claude Shannon desenvolveu no artigo A Mathematical Theory of Communication?,Tenho uma dúvida: o que Claude Shannon desenvolveu no artigo A Mathematical Theory of Communication?,regras
+97,97,Quais áreas são fundamentadas no conteúdo da teoria da informação?,Você poderia me dizer quais áreas são fundamentadas no conteúdo da teoria da informação?,regras
+98,98,Ao que a ciência da computação contribuiu?,Tenho uma dúvida: ao que a ciência da computação contribuiu?,regras
+99,99,O que é linguagem de programação?,Pode me explicar o que significa linguagem de programação?,regras
+100,100,O que originou a era da informação?,Você poderia me dizer o que originou a era da informação?,regras
+101,101,Quem deu suporte à revolução digital?,Tenho uma dúvida: quem deu suporte à revolução digital?,regras
+102,102,Por que existem várias definições alternativas para a ciência da computação?,Por qual motivo existem várias definições alternativas para a ciência da computação?,regras
+103,103,Para que várias pessoas estudam ciência da computação?,Gostaria de saber para que várias pessoas estudam ciência da computação?,regras
+104,104,Em que a maioria dos cientistas da computação estão interessados?,Você poderia me dizer em que a maioria dos cientistas da computação estão interessados?,regras
+105,105,Com o que estão relacionados as inovações e aspectos teóricos da computação?,Tenho uma dúvida: com o que estão relacionados as inovações e aspectos teóricos da computação?,regras
+106,106,"Quem é considerado o autor da frase ”Ciência da Computação tem tanto a ver com o computador como a astronomia com o telescópio […]""?","Quem seria considerado o autor da frase ”Ciência da Computação tem tanto a ver com o computador como a astronomia com o telescópio […]""?",regras
+107,107,Quais disciplinas estão fora do contexto da ciência da computação?,Gostaria de saber quais disciplinas estão fora do contexto da ciência da computação?,regras
+108,108,Qual a engenharia no qual o estudo do hardware faz parte?,Gostaria de saber qual a engenharia no qual o estudo do hardware faz parte?,regras
+109,109,De qual área o estudo de sistemas computacionais comerciais faz parte?,Tenho uma dúvida: de qual área o estudo de sistemas computacionais comerciais faz parte?,regras
+110,110,Por que a ciência da computação é criticada?,Por qual motivo a ciência da computação é criticada?,regras
+111,111,"A quem é credita a frase ""Ciência é para a Ciência da Computação assim como a hidrodinâmica é para a construção de encanamentos""?","Você poderia me dizer a quem é credita a frase ""Ciência é para a Ciência da Computação assim como a hidrodinâmica é para a construção de encanamentos""?",regras
+112,112,O que a ciência da computação é considerada a mais do que teórica?,Tenho uma dúvida: o que a ciência da computação é considerada a mais do que teórica?,regras
+113,113,Como a ciência da computação é chamada em francês?,Você poderia me dizer de que forma a ciência da computação é chamada em francês?,regras
+114,114,Para que é usado o termo informática no inglês e no português?,Tenho uma dúvida: para que é usado o termo informática no inglês e no português?,regras
+115,115,O termo informática é sinônimo de que em Portugal?,Tenho uma dúvida: o termo informática é sinônimo de que em Portugal?,regras
+116,116,O que os cientistas da computação estudam?,Gostaria de saber o que os cientistas da computação estudam?,regras
+117,117,O que o profissional de computação precisa ter?,Você poderia me dizer o que o profissional de computação precisa ter?,regras
+118,118,O que a área de ciência da computação sofre?,Gostaria de saber o que a área de ciência da computação sofre?,regras
+119,119,O que é rapidamente modificado com as transformações contínuas sofridas pela área da computação?,O que significa rapidamente modificado com as transformações contínuas sofridas pela área da computação?,regras
+120,120,Como o trabalho de conclusão de curso é utilizado?,De que forma o trabalho de conclusão de curso é utilizado?,regras
+121,121,O que o trabalho de conclusão de curso contempla?,Você poderia me dizer o que o trabalho de conclusão de curso contempla?,regras
+122,122,Como o TCC é compreendida em instituições?,De que forma o TCC é compreendida em instituições?,regras
+123,123,O que acontece se o aluno reprovar no TCC?,Você poderia me dizer o que acontece se o aluno reprovar no TCC?,regras
+124,124,O que envolve o TCC em cursos ligados à ciências?,Gostaria de saber o que envolve o TCC em cursos ligados à ciências?,regras
+125,125,Quantos professores compõem a banca examinadora?,Gostaria de saber quantos professores compõem a banca examinadora?,regras
+126,126,Qual tema de TCC é recomendado?,Pode me explicar qual tema de TCC é recomendado?,regras
+127,127,Quanto tempo o aluno passará escrevendo o TCC?,Gostaria de saber quanto tempo o aluno passará escrevendo o TCC?,regras
+128,128,Como o tema deve ser procurado?,Pode me explicar de que forma o tema deve ser procurado?,regras
+129,129,O que o tema do TCC deve atender?,Gostaria de saber o que o tema do TCC deve atender?,regras
+130,130,O ano letivo compreende quais períodos regulares de atividades?,Gostaria de saber o ano letivo compreende quais períodos regulares de atividades?,regras
+131,131,Quando são oferecidos os períodos letivos especiais?,Em que data são oferecidos os períodos letivos especiais?,regras
+132,132,Quantos dias os períodos regulares de um ano letivo abrangem?,Pode me explicar quantos dias os períodos regulares de um ano letivo abrangem?,regras
+133,133,Quem estabelece os prazos para a efetivação das atividades acadêmicas?,Tenho uma dúvida: quem estabelece os prazos para a efetivação das atividades acadêmicas?,regras
+134,134,O calendário acadêmico é aprovado por quem?,Pode me explicar o calendário acadêmico é aprovado por quem?,regras
+135,135,Qual a modalidade de curso de graduação que forma profissionais?,Pode me explicar qual a modalidade de curso de graduação que forma profissionais?,regras
+136,136,Onde está prevista a carga horária dos componentes curriculares?,Gostaria de saber em que local está prevista a carga horária dos componentes curriculares?,regras
+137,137,A matriz curricular do curso é composta pelo quê?,Você poderia me dizer a matriz curricular do curso é composta pelo quê?,regras
+138,138,Quem é excluído por jubilação perde o vínculo acadêmico com quem?,Gostaria de saber quem seria excluído por jubilação perde o vínculo acadêmico com quem?,regras
+139,139,Onde está calculado o tempo máximo para integralização curricular?,Em que local está calculado o tempo máximo para integralização curricular?,regras
+140,140,Onde são desenvolvidos os conteúdos de uma disciplina?,Você poderia me dizer em que local são desenvolvidos os conteúdos de uma disciplina?,regras
+141,141,Ocorre uma interação entre quem nas hora-aula?,Gostaria de saber ocorre uma interação entre quem nas hora-aula?,regras
+142,142,Para que serve a modalidade de graduação licenciatura?,Você poderia me dizer para que serve a modalidade de graduação licenciatura?,regras
+143,143,O regime de exercícios domiciliares substitui o quê?,Você poderia me dizer o regime de exercícios domiciliares substitui o quê?,regras
+144,144,Onde são realizadas as atividades dos acadêmicos em regime de exercícios domiciliares?,Em que local são realizadas as atividades dos acadêmicos em regime de exercícios domiciliares?,regras
+145,145,Quando o acadêmico em regime de exercícios domiciliares poderá prestar as provas que foram aplicadas durante o afastamento?,Gostaria de saber em que data o acadêmico em regime de exercícios domiciliares poderá prestar as provas que foram aplicadas durante o afastamento?,regras
+146,146,O que é Siscad?,Pode me explicar o que significa Siscad?,regras
+147,147,"O que o Siscad controla, acompanha e divulga?","Gostaria de saber o que o Siscad controla, acompanha e divulga?",regras
+148,148,Em que os profissionais formados em cursos de graduação tecnológicos ou superiores de tecnologias são especializados?,Gostaria de saber em que os profissionais formados em cursos de graduação tecnológicos ou superiores de tecnologias são especializados?,regras
+149,149,O que os cursos tecnológicos conferem ao diplomado?,Pode me explicar o que os cursos tecnológicos conferem ao diplomado?,regras
+150,150,O que o concluinte de cursos tecnológicos recebem?,Gostaria de saber o que o concluinte de cursos tecnológicos recebem?,regras
+151,151,O que o trabalho de conclusão de curso vincula?,Pode me explicar o que o trabalho de conclusão de curso vincula?,regras
+152,152,O que o trancamento de matrícula permite ao acadêmico?,Pode me explicar o que o trancamento de matrícula permite ao acadêmico?,regras
+153,153,Quem elabora os horários das aulas?,Gostaria de saber quem elabora os horários das aulas?,regras
+154,154,Quem a coordenação de curso consulta para elaborar o horário das aulas?,Você poderia me dizer quem a coordenação de curso consulta para elaborar o horário das aulas?,regras
+155,155,Onde são definidos os prazos para elaboração dos horários das aulas?,Pode me explicar em que local são definidos os prazos para elaboração dos horários das aulas?,regras
+156,156,O turno matutino compreende as atividades realizadas em quais horas?,Tenho uma dúvida: o turno matutino compreende as atividades realizadas em quais horas?,regras
+157,157,Para que o dia letivo deve ser considerado?,Pode me explicar para que o dia letivo deve ser considerado?,regras
+158,158,Qual a duração de um período letivo especial?,Pode me explicar qual a duração de um período letivo especial?,regras
+159,159,Qual o objetivo do período letivo especial?,Pode me explicar qual o objetivo do período letivo especial?,regras
+160,160,Qual o número mínimo de alunos para uma turma de período letivo especial?,Você poderia me dizer qual o número mínimo de alunos para uma turma de período letivo especial?,regras
+161,161,A quem a coordenação de curso deve solicitar o oferecimento das turmas?,Você poderia me dizer a quem a coordenação de curso deve solicitar o oferecimento das turmas?,regras
+162,162,Quantos dias no mínimo os lançamentos do período letivo especial no Siscad devem anteceder a data de matrícula do período letivo regular subsequente?,Você poderia me dizer quantos dias no mínimo os lançamentos do período letivo especial no Siscad devem anteceder a data de matrícula do período letivo regular subsequente?,regras
+163,163,O Colegiado de Curso poderá propor alterações na matriz curricular?,Pode me explicar o Colegiado de Curso poderá propor alterações na matriz curricular?,regras
+164,164,Quem elabora o plano de estudos do acadêmico quando ocorre migração para uma nova matriz curricular?,Tenho uma dúvida: quem elabora o plano de estudos do acadêmico quando ocorre migração para uma nova matriz curricular?,regras
+165,165,Qual a finalidade da elaboração do plano de estudos?,Você poderia me dizer qual a finalidade da elaboração do plano de estudos?,regras
+166,166,Com o que será completada a carga horária se for constatada a falta para integralização curricular?,Gostaria de saber com o que será completada a carga horária se for constatada a falta para integralização curricular?,regras
+167,167,Qual o prazo de aprovação do plano de ensino das disciplinas?,Gostaria de saber qual o prazo de aprovação do plano de ensino das disciplinas?,regras
+168,168,Quando os professores podem lançar no Siscad?,Pode me explicar em que data os professores podem lançar no Siscad?,regras
+169,169,O que o professor deve apresentar aos alunos na primeira aula?,Gostaria de saber o que o professor deve apresentar aos alunos na primeira aula?,regras
+170,170,Quantos alunos no mínimo as turmas devem ter nos períodos letivos regulares?,Pode me explicar quantos alunos no mínimo as turmas devem ter nos períodos letivos regulares?,regras
+171,171,Onde está mencionada a documentação que deve ser providenciada pelo candidato ingressante?,Pode me explicar em que local está mencionada a documentação que deve ser providenciada pelo candidato ingressante?,regras
+172,172,O que acontece caso o candidato não compareça no prazo estabelecido em edital para matrícula?,Gostaria de saber o que acontece caso o candidato não compareça no prazo estabelecido em edital para matrícula?,regras
+173,173,Em qual ano os alunos de colação de grau poderão ser matriculados em disciplinas sem que tenham cumprido todos os pré-requisitos?,Você poderia me dizer em qual ano os alunos de colação de grau poderão ser matriculados em disciplinas sem que tenham cumprido todos os pré-requisitos?,regras
+174,174,Quais as fases de renovação de matrícula?,Pode me explicar quais as fases de renovação de matrícula?,regras
+175,175,O que deve ser respeitado na inscrição das disciplinas?,Você poderia me dizer o que deve ser respeitado na inscrição das disciplinas?,regras
+176,176,Quem deve apresentar o formulário de inscrição na confirmação de matrícula?,Você poderia me dizer quem deve apresentar o formulário de inscrição na confirmação de matrícula?,regras
+177,177,Quem aprova a validação da matrícula?,Você poderia me dizer quem aprova a validação da matrícula?,regras
+178,178,Quando a renovação de matrícula é convertida em trancamento?,Em que data a renovação de matrícula é convertida em trancamento?,regras
+179,179,Quando os alunos especiais podem fazer matrícula em disciplinas isoladas?,Em que data os alunos especiais podem fazer matrícula em disciplinas isoladas?,regras
+180,180,A matrícula em disciplinas isoladas depende de quê?,Gostaria de saber a matrícula em disciplinas isoladas depende de quê?,regras
+181,181,Em quais matérias o aluno especial não pode se matricular?,Gostaria de saber em quais matérias o aluno especial não pode se matricular?,regras
+182,182,A quem deve ser solicitado o aproveitamento das disciplinas cursadas em outro curso de graduação?,Pode me explicar a quem deve ser solicitado o aproveitamento das disciplinas cursadas em outro curso de graduação?,regras
+183,183,Estudos realizados no exterior podem ser aproveitados?,Pode me explicar estudos realizados no exterior podem ser aproveitados?,regras
+184,184,O aproveitamento de estudos é feito de acordo com o quê?,Pode me explicar o aproveitamento de estudos é feito de acordo com o quê?,regras
+185,185,Por quanto tempo a matrícula pode ser trancada?,Gostaria de saber por quanto tempo a matrícula pode ser trancada?,regras
+186,186,Em quais casos o acadêmico pode trancar a matrícula nos dois primeiros períodos letivos?,Pode me explicar em quais casos o acadêmico pode trancar a matrícula nos dois primeiros períodos letivos?,regras
+187,187,Quem controla e registra a frequência das atividades acadêmicas?,Você poderia me dizer quem controla e registra a frequência das atividades acadêmicas?,regras
+188,188,Ao que o abono de faltas deve obedecer?,Gostaria de saber ao que o abono de faltas deve obedecer?,regras
+189,189,Quando o professor da disciplina deve divulgar o número de presenças?,Pode me explicar em que data o professor da disciplina deve divulgar o número de presenças?,regras
+190,190,Qual o prazo para a recontagem de frequência?,Tenho uma dúvida: qual o prazo para a recontagem de frequência?,regras
+191,191,Do que a aprovação nas disciplinas depende?,Pode me explicar do que a aprovação nas disciplinas depende?,regras
+192,192,Como será verificado o rendimento do acadêmico?,Pode me explicar de que forma será verificado o rendimento do acadêmico?,regras
+193,193,Quantas avaliações obrigatórias devem haver em cada disciplina?,Gostaria de saber quantas avaliações obrigatórias devem haver em cada disciplina?,regras
+194,194,Quantas avaliações optativas devem haver em cada disciplina?,Gostaria de saber quantas avaliações optativas devem haver em cada disciplina?,regras
+195,195,Qual o prazo mínimo para a divulgação das notas de todas as avaliações que comporão a média de aproveitamento?,Tenho uma dúvida: qual o prazo mínimo para a divulgação das notas de todas as avaliações que comporão a média de aproveitamento?,regras
+196,196,O que o professor deve consignar ao acadêmico?,Gostaria de saber o que o professor deve consignar ao acadêmico?,regras
+197,197,Onde devem ser lançadas as notas e as frequências?,Em que local devem ser lançadas as notas e as frequências?,regras
+198,198,Qual deve ser a frequência do acadêmico para que seja aprovado em uma disciplina?,Você poderia me dizer qual deve ser a frequência do acadêmico para que seja aprovado em uma disciplina?,regras
+199,199,Quem deve corrigir e previnir altos índices de reprovação?,Tenho uma dúvida: quem deve corrigir e previnir altos índices de reprovação?,regras
+200,200,A quem o acadêmico deve ir para revisar suas avaliações acadêmicas?,Você poderia me dizer a quem o acadêmico deve ir para revisar suas avaliações acadêmicas?,regras
+201,201,Qual o prazo para o acadêmico requisitar revisão da avaliação acadêmica?,Você poderia me dizer qual o prazo para o acadêmico requisitar revisão da avaliação acadêmica?,regras
+202,202,Por quantos docentes deve ser composta a comissão?,Pode me explicar por quantos docentes deve ser composta a comissão?,regras
+203,203,Quem será responsável por alterar a nota do aluno no Siscad?,Gostaria de saber quem será responsável por alterar a nota do aluno no Siscad?,regras
+204,204,Quais disciplinas possuem tratamento diferenciado quanto ao processo de verificação de aprendizagem?,Você poderia me dizer quais disciplinas possuem tratamento diferenciado quanto ao processo de verificação de aprendizagem?,regras
+205,205,Quais os resultados finais que devem ser registrados para trabalho de conclusão de curso?,Você poderia me dizer quais os resultados finais que devem ser registrados para trabalho de conclusão de curso?,regras
+206,206,Para quem ocorre a renovação de matrícula?,Gostaria de saber para quem ocorre a renovação de matrícula?,regras
+207,207,Quando ocorre a renovação de matrícula?,Você poderia me dizer em que data ocorre a renovação de matrícula?,regras
+208,208,Quando a participação do coordenador de curso é indispensável?,Em que data a participação do coordenador de curso é indispensável?,regras
+209,209,Quando é iniciado o cálculo do período de posicionamento do discente no curso?,Você poderia me dizer em que data é iniciado o cálculo do período de posicionamento do discente no curso?,regras
+210,210,Como é feito o cálculo do posicionamento do discente no curso?,De que forma é feito o cálculo do posicionamento do discente no curso?,regras
+211,211,Quando o período de posicionamento do discente é definido pelo coordenador de curso?,Em que data o período de posicionamento do discente é definido pelo coordenador de curso?,regras
+212,212,Quando as vagas nas disciplinas alocadas no período de posicionamento do discente não são garantidas?,Em que data as vagas nas disciplinas alocadas no período de posicionamento do discente não são garantidas?,regras
+213,213,Onde é feita a renovação de matrícula?,Você poderia me dizer em que local é feita a renovação de matrícula?,regras
+214,214,Do que consiste a validação de matrículas?,Pode me explicar do que consiste a validação de matrículas?,regras
+215,215,O que o discente deve fazer na seleção de disciplinas on-line?,Tenho uma dúvida: o que o discente deve fazer na seleção de disciplinas on-line?,regras
+216,216,Onde o aluno deve preencher o formulário eletrônico?,Em que local o aluno deve preencher o formulário eletrônico?,regras
+217,217,Quais disciplinas o acadêmico deve preencher no formulário eletrônico?,Gostaria de saber quais disciplinas o acadêmico deve preencher no formulário eletrônico?,regras
+218,218,O que o acadêmico deve respeitar na hora de escolher as disciplinas que deseja cursar?,Tenho uma dúvida: o que o acadêmico deve respeitar na hora de escolher as disciplinas que deseja cursar?,regras
+219,219,Como é calculado o rendimento acadêmico?,Pode me explicar de que forma é calculado o rendimento acadêmico?,regras
+220,220,Onde se encontram as médias de aproveitamento das disciplinas cursadas?,Tenho uma dúvida: em que local se encontram as médias de aproveitamento das disciplinas cursadas?,regras
+221,221,Como é calculada a carga horária total cursada?,Você poderia me dizer de que forma é calculada a carga horária total cursada?,regras
+222,222,Qual a condição para ocorrer a integralização curricular?,Você poderia me dizer qual a condição para ocorrer a integralização curricular?,regras
+223,223,Quais as condições para a matrícula em disciplinas obrigatórias?,Pode me explicar quais as condições para a matrícula em disciplinas obrigatórias?,regras
+224,224,Onde pode ser feita a matrícula em disciplinas optativas?,Em que local pode ser feita a matrícula em disciplinas optativas?,regras
+225,225,Qual a condição para matrícula em disciplinas optativas?,Você poderia me dizer qual a condição para matrícula em disciplinas optativas?,regras
+226,226,O que acontece se houver mais de uma turma ofertada para uma mesma disciplina?,Você poderia me dizer o que acontece se houver mais de uma turma ofertada para uma mesma disciplina?,regras
+227,227,Qual o critério de desempate caso o número de inscritos em uma turma seja maior que o de vagas?,Gostaria de saber qual o critério de desempate caso o número de inscritos em uma turma seja maior que o de vagas?,regras
+228,228,O que acontece com os alunos que não conseguiram vaga na turma pretendida?,Tenho uma dúvida: o que acontece com os alunos que não conseguiram vaga na turma pretendida?,regras
+229,229,Quem orienta e acompanha os alunos no ajuste de matrícula?,Gostaria de saber quem orienta e acompanha os alunos no ajuste de matrícula?,regras
+230,230,Em que o orientador de curso auxilia os alunos?,Tenho uma dúvida: em que o orientador de curso auxilia os alunos?,regras
+231,231,O que fazer caso o aluno perca o prazo de seleção de disciplinas online?,Você poderia me dizer o que fazer caso o aluno perca o prazo de seleção de disciplinas online?,regras
+232,232,Qual a condição para incluir disciplinas durante a etapa de ajustes de matrícula?,Gostaria de saber qual a condição para incluir disciplinas durante a etapa de ajustes de matrícula?,regras
+233,233,A quem deve ser requisitada a inclusão de disciplinas que não constam na estrutura curricular?,Tenho uma dúvida: a quem deve ser requisitada a inclusão de disciplinas que não constam na estrutura curricular?,regras
+234,234,Como pode ser requisitada a inclusão de disciplinas que não estão na estrutura curricular?,Pode me explicar de que forma pode ser requisitada a inclusão de disciplinas que não estão na estrutura curricular?,regras
+235,235,O que a Secretaria Acadêmica proíbe durante a etapa de validação de matrículas?,Tenho uma dúvida: o que a Secretaria Acadêmica proíbe durante a etapa de validação de matrículas?,regras
+236,236,O que acontece caso o aluno se ausente da renovação de matrícula?,Você poderia me dizer o que acontece caso o aluno se ausente da renovação de matrícula?,regras
+237,237,Quem deve identificar e registrar o motivo da ausência de renovação de matrícula sem justificativa?,Tenho uma dúvida: quem deve identificar e registrar o motivo da ausência de renovação de matrícula sem justificativa?,regras
+238,238,O que acontece caso o acadêmico não renove a matrícula e estiver impedido de trancar?,Você poderia me dizer o que acontece caso o acadêmico não renove a matrícula e estiver impedido de trancar?,regras
+239,239,O que é a FAPDF?,O que significa a FAPDF?,regras
+240,240,Qual a finalidade da FAPDF?,Gostaria de saber qual a finalidade da FAPDF?,regras
+241,241,O que a FAPDF visa?,Tenho uma dúvida: o que a FAPDF visa?,regras
+242,242,Quando a FAPDF foi implementada?,Você poderia me dizer em que data a FAPDF foi implementada?,regras
+243,243,Em que ano o Estatuto Social da FAPDF foi aprovado?,Gostaria de saber em que ano o Estatuto Social da FAPDF foi aprovado?,regras
+244,244,Qual lei alterou a lei da criação da fundação?,Tenho uma dúvida: qual lei alterou a lei da criação da fundação?,regras
+245,245,Qual foi a necessidade que fez a lei da criação da FAPDF ser alterada pela lei nº 3.652?,Tenho uma dúvida: qual foi a necessidade que fez a lei da criação da FAPDF ser alterada pela lei nº 3.652?,regras
+246,246,Quando foi constituída a FAPDF?,Em que data foi constituída a FAPDF?,regras
+247,247,"A FAPDF tem finalidade de estimular, apoiar e promover o desenvolvimento científico de qual âmbito?","Tenho uma dúvida: a FAPDF tem finalidade de estimular, apoiar e promover o desenvolvimento científico de qual âmbito?",regras
+248,248,A FAPDF financia projetos de pesquisa em parceria com quem?,Gostaria de saber a FAPDF financia projetos de pesquisa em parceria com quem?,regras
+249,249,Quem noticiou que o DF passou a ser um novo exemplo de como a sociedade deve valorizar a atividade científica?,Tenho uma dúvida: quem noticiou que o DF passou a ser um novo exemplo de como a sociedade deve valorizar a atividade científica?,regras
+250,250,O que foi implantado no distrito federal em cumprimento a lei número 347?,Pode me explicar o que foi implantado no distrito federal em cumprimento a lei número 347?,regras
+251,251,Em que ano a comunidade científica do distrito federal iniciou a criação de uma instituição dedicada ao incentivo da ciência e tecnologia?,Tenho uma dúvida: em que ano a comunidade científica do distrito federal iniciou a criação de uma instituição dedicada ao incentivo da ciência e tecnologia?,regras
+252,252,Quem é o ex-reitor da universidade de brasília?,Quem seria o ex-reitor da universidade de brasília?,regras
+253,253,O que é necessário assegurar para se alcançar uma ciência forte?,O que significa necessário assegurar para se alcançar uma ciência forte?,regras
+254,254,Por que países mais avançados em ciência hoje colem bons frutos nessa área?,Pode me explicar por qual motivo países mais avançados em ciência hoje colem bons frutos nessa área?,regras
+255,255,Quantos projetos foram apresentados no primeiro edital da FAPDF?,Tenho uma dúvida: quantos projetos foram apresentados no primeiro edital da FAPDF?,regras
+256,256,Quando foi publicado o primeiro edital da FAPDF?,Tenho uma dúvida: em que data foi publicado o primeiro edital da FAPDF?,regras
+257,257,Quem foi o primeiro presidente da instituição?,Gostaria de saber quem foi o primeiro presidente da instituição?,regras
+258,258,Onde foi publicado o artigo do primeiro diretor técnico científico da fundação?,Em que local foi publicado o artigo do primeiro diretor técnico científico da fundação?,regras
+259,259,Quantos consultores ad hoc consultaram os projetos?,Tenho uma dúvida: quantos consultores ad hoc consultaram os projetos?,regras
+260,260,Qual foi o primeiro projeto a receber apoio da instituição?,Gostaria de saber qual foi o primeiro projeto a receber apoio da instituição?,regras
+261,261,Onde a FAPDF se consolidou?,Em que local a FAPDF se consolidou?,regras
+262,262,"De quem foram as palavras “Há pouco tempo não passava de um sonho de idealistas, hoje é uma realidade irreversível. Mais do que isto é uma garantia de um futuro mais promissor, quando os resultados das pesquisas financiadas se constituírem-se em fatos que beneficiarão os moradores de Brasília”?","Pode me explicar de quem foram as palavras “Há pouco tempo não passava de um sonho de idealistas, hoje é uma realidade irreversível. Mais do que isto é uma garantia de um futuro mais promissor, quando os resultados das pesquisas financiadas se constituírem-se em fatos que beneficiarão os moradores de Brasília”?",regras
+263,263,Qual um motivo para fazer um curso de gradução?,Você poderia me dizer qual um motivo para fazer um curso de gradução?,regras
+264,264,O que a oportunidade de estudo proporciona a uma pessoa?,Você poderia me dizer o que a oportunidade de estudo proporciona a uma pessoa?,regras
+265,265,O ensino superior é composto por quais cursos?,Você poderia me dizer o ensino superior é composto por quais cursos?,regras
+266,266,Quem fiscaliza o ensino superior?,Gostaria de saber quem fiscaliza o ensino superior?,regras
+267,267,"Em que ano o ENEM registrou 9,2 milhões de escritos?","Você poderia me dizer em que ano o ENEM registrou 9,2 milhões de escritos?",regras
+268,268,Por que em 2019 o ENEM registrou um número bastante considerável de inscritos?,Por qual motivo em 2019 o ENEM registrou um número bastante considerável de inscritos?,regras
+269,269,Quais oportunidades a graduação proporciona?,Gostaria de saber quais oportunidades a graduação proporciona?,regras
+270,270,O que as etapas que montam um curso possuem?,Pode me explicar o que as etapas que montam um curso possuem?,regras
+271,271,O que quer dizer quando um professor opta por avaliar a sua matéria através de seminários ao invés de provas?,Gostaria de saber o que quer dizer quando um professor opta por avaliar a sua matéria através de seminários ao invés de provas?,regras
+272,272,Do que se tratam as atividades complementares?,Você poderia me dizer do que se tratam as atividades complementares?,regras
+273,273,Qual o objetivo das ativdades complementares?,Tenho uma dúvida: qual o objetivo das ativdades complementares?,regras
+274,274,Com o que as atividades complementares contribuem?,Tenho uma dúvida: com o que as atividades complementares contribuem?,regras
+275,275,Qual a quantidade máxima de horas de atividades complementares que um curso pode ter?,Você poderia me dizer qual a quantidade máxima de horas de atividades complementares que um curso pode ter?,regras
+276,276,Qual a principal vantagem das atividades complementares?,Tenho uma dúvida: qual a principal vantagem das atividades complementares?,regras
+277,277,O que significa conhecer outras coisas fora do ambiente de ensino acadêmico?,Gostaria de saber o que significa conhecer outras coisas fora do ambiente de ensino acadêmico?,regras
+278,278,Para que os alunos realizam atividades complementares?,Gostaria de saber para que os alunos realizam atividades complementares?,regras
+279,279,Em que as atividades complementares incentivam o aluno?,Você poderia me dizer em que as atividades complementares incentivam o aluno?,regras
+280,280,Qual uma semelhança entre o ensino médio e faculdade?,Tenho uma dúvida: qual uma semelhança entre o ensino médio e faculdade?,regras
+281,281,Qual a ideia da metodologia de auto-aprendizado?,Pode me explicar qual a ideia da metodologia de auto-aprendizado?,regras
+282,282,Como o aluno pode adquirir conhecimento sem o acompanhamento de um professor?,De que forma o aluno pode adquirir conhecimento sem o acompanhamento de um professor?,regras
+283,283,O que a metodologia da auto-aprendizagem proporciona ao aluno?,Gostaria de saber o que a metodologia da auto-aprendizagem proporciona ao aluno?,regras
+284,284,Qual o valor de um crédito na maioria das universidades?,Gostaria de saber qual o valor de um crédito na maioria das universidades?,regras
+285,285,Quantas horas de atividades extra-curriculares devem ser realizadas caso a faculdade exige 30 créditos?,Gostaria de saber quantas horas de atividades extra-curriculares devem ser realizadas caso a faculdade exige 30 créditos?,regras
+286,286,Ao que as cotas do estágio devem ser destinadas?,Gostaria de saber ao que as cotas do estágio devem ser destinadas?,regras
+287,287,O que é necessário apresentar para comprovar a participação em um evento?,O que significa necessário apresentar para comprovar a participação em um evento?,regras
+288,288,Por quem deve ser assinado o formulário de participação?,Você poderia me dizer por quem deve ser assinado o formulário de participação?,regras
+289,289,Quais algumas opções para preencher carga horária?,Gostaria de saber quais algumas opções para preencher carga horária?,regras
+290,290,Qual o objetivo das atividades complementares de extensão?,Tenho uma dúvida: qual o objetivo das atividades complementares de extensão?,regras
+291,291,Quais alguns exemplos de atividades de extensão?,Pode me explicar quais alguns exemplos de atividades de extensão?,regras
+292,292,Qual a mais famosa opção de atividade complementar de extensão?,Gostaria de saber qual a mais famosa opção de atividade complementar de extensão?,regras
+293,293,Por que o estágio é a mais procurada forma dentre as opções de atividade complementar de extensão?,Você poderia me dizer por qual motivo o estágio é a mais procurada forma dentre as opções de atividade complementar de extensão?,regras
+294,294,Quantas horas de atividade complementar os estudantes de licenciatura precisam realizar?,Pode me explicar quantas horas de atividade complementar os estudantes de licenciatura precisam realizar?,regras
+295,295,O que aprendemos de forma teórica em um curso?,Você poderia me dizer o que aprendemos de forma teórica em um curso?,regras
+296,296,"Por que aprender diversas metodologias, sistemas e análise e outros meios de guiar um estudo é tão importante?","Por qual motivo aprender diversas metodologias, sistemas e análise e outros meios de guiar um estudo é tão importante?",regras
+297,297,Compreender diferentes formas de pesquisa nos ajudam com o quê?,Gostaria de saber compreender diferentes formas de pesquisa nos ajudam com o quê?,regras
+298,298,A quem é destinado a pós-graduação?,Gostaria de saber a quem é destinado a pós-graduação?,regras
+299,299,Quais os tipos de cursos de pós-graduação?,Pode me explicar quais os tipos de cursos de pós-graduação?,regras
+300,300,Ao que são direcionados os cursos lato sensu?,Tenho uma dúvida: ao que são direcionados os cursos lato sensu?,regras
+301,301,Quais são os graduados no nível superior?,Tenho uma dúvida: quais são os graduados no nível superior?,regras
+302,302,Qual a carga horária máxima dos cursos de aperfeiçoamento lato sensu?,Gostaria de saber qual a carga horária máxima dos cursos de aperfeiçoamento lato sensu?,regras
+303,303,Onde os cursos designados como MBA são equiparáveis aos mestrados?,Gostaria de saber em que local os cursos designados como MBA são equiparáveis aos mestrados?,regras
+304,304,Ao que são ligados os cursos stricto sensu?,Pode me explicar ao que são ligados os cursos stricto sensu?,regras
+305,305,Qual a duração média de um doutorado?,Tenho uma dúvida: qual a duração média de um doutorado?,regras
+306,306,O doutorado possui duração média de quatro anos para a realização de quê?,Tenho uma dúvida: o doutorado possui duração média de quatro anos para a realização de quê?,regras
+307,307,Qual nível dos cursos de pós-graduação são regulados pela resolução CNE/CES nº 1?,Você poderia me dizer qual nível dos cursos de pós-graduação são regulados pela resolução CNE/CES nº 1?,regras
+308,308,O tempo além das 360 horas da especialização é destinado para o quê?,Tenho uma dúvida: o tempo além das 360 horas da especialização é destinado para o quê?,regras
+309,309,O mestrado em administração de negócios é considerado o que no Brasil?,Tenho uma dúvida: o mestrado em administração de negócios é considerado o que no Brasil?,regras
+310,310,As especializações são submetidas ao quê?,Pode me explicar as especializações são submetidas ao quê?,regras
+311,311,Quem faz a apreciação dos cursos de especialização no Brasil?,Tenho uma dúvida: quem faz a apreciação dos cursos de especialização no Brasil?,regras
+312,312,Qual a finalidade do mestrado?,Você poderia me dizer qual a finalidade do mestrado?,regras
+313,313,Que tipo de trabalho é desenvolvido nos cursos de mestrado?,Você poderia me dizer que tipo de trabalho é desenvolvido nos cursos de mestrado?,regras
+314,314,O que é esperado do aluno finalizante do curso de mestrado?,O que significa esperado do aluno finalizante do curso de mestrado?,regras
+315,315,Qual a principal característica do trabalho autônomo?,Tenho uma dúvida: qual a principal característica do trabalho autônomo?,regras
+316,316,O que evidencia a capacidade de redação de textos científicos do aluno nos trabalhos autônomos?,Gostaria de saber o que evidencia a capacidade de redação de textos científicos do aluno nos trabalhos autônomos?,regras
+317,317,O que o doutorando defende?,Tenho uma dúvida: o que o doutorando defende?,regras
+318,318,Ao que o mestrado é voltado?,Você poderia me dizer ao que o mestrado é voltado?,regras
+319,319,Quem concluiu que o Brasil já conta com cursos de doutorado de qualidade suficiente?,Você poderia me dizer quem concluiu que o Brasil já conta com cursos de doutorado de qualidade suficiente?,regras
+320,320,Qual fundação do estado de São Paulo concedem bolsas de doutorado no exterior?,Pode me explicar qual fundação do estado de São Paulo concedem bolsas de doutorado no exterior?,regras
+321,321,Em qual ano de curso se dá o estágio sanduíche?,Tenho uma dúvida: em qual ano de curso se dá o estágio sanduíche?,regras
+322,322,Em que ano foi reconhecido o mestrado profissional no Brasil?,Tenho uma dúvida: em que ano foi reconhecido o mestrado profissional no Brasil?,regras
+323,323,Quando o doutorado passou a admitir a modalidade profissional no Brasil?,Você poderia me dizer em que data o doutorado passou a admitir a modalidade profissional no Brasil?,regras
+324,324,Por que foram criados os cursos de pós-graduação profissionais?,Gostaria de saber por qual motivo foram criados os cursos de pós-graduação profissionais?,regras
+325,325,Qual é a utilidade dos cursos de pós-graduação profissionais para a sociedade?,Pode me explicar qual seria a utilidade dos cursos de pós-graduação profissionais para a sociedade?,regras
+326,326,Qual era o número de mestrados acadêmicos no Brasil em 2017?,Você poderia me dizer qual era o número de mestrados acadêmicos no Brasil em 2017?,regras
+327,327,Qual um dos modelos de pós-graduação do Brasil que se aproximam com o do norte-americano?,Gostaria de saber qual um dos modelos de pós-graduação do Brasil que se aproximam com o do norte-americano?,regras
+328,328,Como o mestrado acadêmico é caracterizado segundo a portaria?,Você poderia me dizer de que forma o mestrado acadêmico é caracterizado segundo a portaria?,regras
+329,329,Qual o trabalho acadêmico para obtenção do título de mestre?,Tenho uma dúvida: qual o trabalho acadêmico para obtenção do título de mestre?,regras
+330,330,Quando ocorrem as inscrições para cursar disciplinas do programa de mestrado sem passar pelo exame de seleção?,Em que data ocorrem as inscrições para cursar disciplinas do programa de mestrado sem passar pelo exame de seleção?,regras
+331,331,O candidato deve ter um vinculo efetivo com quem para se matricular sem passar pelo exame de seleção?,Você poderia me dizer o candidato deve ter um vinculo efetivo com quem para se matricular sem passar pelo exame de seleção?,regras
+332,332,O que acontece caso o Aluno Especial não requeira o aproveitamento das duas disciplinas cursadas até a data de matrícula?,Tenho uma dúvida: o que acontece caso o Aluno Especial não requeira o aproveitamento das duas disciplinas cursadas até a data de matrícula?,regras
+333,333,Quais as opções de faculdades os alunos brasileiros têm?,Tenho uma dúvida: quais as opções de faculdades os alunos brasileiros têm?,regras
+334,334,Qual programa do governo oferece bolsas integrais e parciais através da nota do Enem?,Pode me explicar qual programa do governo oferece bolsas integrais e parciais através da nota do Enem?,regras
+335,335,Onde o acadêmico pode solicitar aproveitamento dos estudos?,Tenho uma dúvida: em que local o acadêmico pode solicitar aproveitamento dos estudos?,regras
+336,336,Quantas vezes o aproveitamento de estudos pode ser solicitado?,Gostaria de saber quantas vezes o aproveitamento de estudos pode ser solicitado?,regras
+337,337,Onde estão os prazos para aproveitamento de estudos?,Pode me explicar em que local estão os prazos para aproveitamento de estudos?,regras
+338,338,Quais disciplinas não são aproveitáveis pelo aproveitamento de estudos?,Gostaria de saber quais disciplinas não são aproveitáveis pelo aproveitamento de estudos?,regras
+339,339,O que o coordenador de curso verifica na análise do currículo?,Tenho uma dúvida: o que o coordenador de curso verifica na análise do currículo?,regras
+340,340,Quem elabora o plano de estudos do aluno que está aproveitando os estudos?,Pode me explicar quem elabora o plano de estudos do aluno que está aproveitando os estudos?,regras
+341,341,O que determina o semestre de enquadramento do aluno?,Você poderia me dizer o que determina o semestre de enquadramento do aluno?,regras
+342,342,Quais os possíveis tipos de disciplinas dispensadas?,Tenho uma dúvida: quais os possíveis tipos de disciplinas dispensadas?,regras
+343,343,A hora-aula deve ser de quantos minutos caso o histórico escolar não a indicar explicitamente?,Tenho uma dúvida: a hora-aula deve ser de quantos minutos caso o histórico escolar não a indicar explicitamente?,regras
+344,344,Qual valor deve ser utilizado caso a hora-aula convertida não seja inteiro?,Gostaria de saber qual valor deve ser utilizado caso a hora-aula convertida não seja inteiro?,regras
+345,345,Como o acadêmico pode autenticar a fotocópia na Secretaria Acadêmica?,Tenho uma dúvida: de que forma o acadêmico pode autenticar a fotocópia na Secretaria Acadêmica?,regras
+346,346,O que o plano de ensino deve conter?,Pode me explicar o que o plano de ensino deve conter?,regras
+347,347,A quem o coordenador de curso deve consultar se necessário?,Pode me explicar a quem o coordenador de curso deve consultar se necessário?,regras
+348,348,O coordenador de curso deve elaborar o plano de estudos após a análise de quê?,Pode me explicar o coordenador de curso deve elaborar o plano de estudos após a análise de quê?,regras
+349,349,Em qual semestre o acadêmico deve ser enquadrado de preferência?,Gostaria de saber em qual semestre o acadêmico deve ser enquadrado de preferência?,regras
+350,350,Em qual semestre o acadêmico deve ser enquadrado no caso de existir pré-requisitos que o impeçam de se matricular no semestre mais próximo ao inicial em que apresentar maior carga horária de disciplinas a serem cursadas?,Pode me explicar em qual semestre o acadêmico deve ser enquadrado no caso de existir pré-requisitos que o impeçam de se matricular no semestre mais próximo ao inicial em que apresentar maior carga horária de disciplinas a serem cursadas?,regras
+351,351,Como deve ser complementada a carga horária faltante em caso de falta de cargha horária para integralização curricular?,De que forma deve ser complementada a carga horária faltante em caso de falta de cargha horária para integralização curricular?,regras
+352,352,O que deve ser incluído no plano de estudos referente ao curso na UFMS?,Gostaria de saber o que deve ser incluído no plano de estudos referente ao curso na UFMS?,regras
+353,353,Qual a carga horária em hora-aula para disciplinas dispensadas?,Você poderia me dizer qual a carga horária em hora-aula para disciplinas dispensadas?,regras
+354,354,Quem atribui o código DS nas disciplinas dispensadas no histórico escolar do aluno?,Tenho uma dúvida: quem atribui o código DS nas disciplinas dispensadas no histórico escolar do aluno?,regras
+355,355,A partir de qual momento o tempo cursado será contabilizado?,Tenho uma dúvida: a partir de qual momento o tempo cursado será contabilizado?,regras
+356,356,Por que a contagem do tempo cursado é feita a partir do ingresso do acadêmico na UFMS?,Gostaria de saber por qual motivo a contagem do tempo cursado é feita a partir do ingresso do acadêmico na UFMS?,regras
+357,357,O que é universidade?,O que significa universidade?,regras
+358,358,Quais níveis de educação uma universidade fornece?,Gostaria de saber quais níveis de educação uma universidade fornece?,regras
+359,359,Quando Eduba foi criada?,Em que data Eduba foi criada?,regras
+360,360,Qual foi a primeira universidade?,Gostaria de saber qual foi a primeira universidade?,regras
+361,361,O que Eduba ensinava?,Você poderia me dizer o que Eduba ensinava?,regras
+362,362,Quando foram fundadas as universidades mais próximas do conceito moderno?,Pode me explicar em que data foram fundadas as universidades mais próximas do conceito moderno?,regras
+363,363,Quem fundou a academia?,Você poderia me dizer quem fundou a academia?,regras
+364,364,Para que os pensadores fundavam escolas?,Pode me explicar para que os pensadores fundavam escolas?,regras
+365,365,Onde surgiu a primeira universidade moderna?,Gostaria de saber em que local surgiu a primeira universidade moderna?,regras
+366,366,Como ficou conhecida a primeira universidade moderna?,De que forma ficou conhecida a primeira universidade moderna?,regras
+367,367,Com quantos alunos a universidade de Nalanda contava?,Pode me explicar com quantos alunos a universidade de Nalanda contava?,regras
+368,368,Quais áreas a universidade de Nalanda envolvia?,Pode me explicar quais áreas a universidade de Nalanda envolvia?,regras
+369,369,Quem saqueou a universidade de Nalanda?,Pode me explicar quem saqueou a universidade de Nalanda?,regras
+370,370,Qual foi a causa do desaparecimento do antigo pensamento científico indiano?,Gostaria de saber qual foi a causa do desaparecimento do antigo pensamento científico indiano?,regras
+371,371,Onde iniciou-se o desenvolvimento da primeira universidade árabe?,Você poderia me dizer em que local iniciou-se o desenvolvimento da primeira universidade árabe?,regras
+372,372,Qual é a segunda universidade mais antiga do mundo?,Qual seria a segunda universidade mais antiga do mundo?,regras
+373,373,Quais matérias Al-Azhar envolvia?,Você poderia me dizer quais matérias Al-Azhar envolvia?,regras
+374,374,Quando o curso de medicina foi incluído em Al-Azhar,Em que data o curso de medicina foi incluído em Al-Azhar?,regras
+375,375,Onde se estudava direito em 1088 na Itália?,Pode me explicar em que local se estudava direito em 1088 na Itália?,regras
+376,376,Qual era a missão das universidades criadas após a universidade de Bolonha?,Você poderia me dizer qual era a missão das universidades criadas após a universidade de Bolonha?,regras
+377,377,Quais órgãos centrais são comuns em universidades?,Gostaria de saber quais órgãos centrais são comuns em universidades?,regras
+378,378,Quem tutela as universidades públicas?,Você poderia me dizer quem tutela as universidades públicas?,regras
+379,379,Quem é responsável pela alocação de fundos públicos às universidades?,Pode me explicar quem seria responsável pela alocação de fundos públicos às universidades?,regras
+380,380,Em quais áreas as universidades públicas possuem autonomia?,Tenho uma dúvida: em quais áreas as universidades públicas possuem autonomia?,regras
+381,381,Em relação ao que as universidades são independentes?,Pode me explicar em relação ao que as universidades são independentes?,regras
+382,382,Qual a principal fonte de renda das universidades particulares?,Pode me explicar qual a principal fonte de renda das universidades particulares?,regras
+383,383,Quais são as unidades orgânicas de ensino de uma universidade?,Pode me explicar quais são as unidades orgânicas de ensino de uma universidade?,regras
+384,384,Quando uma universidade pode construir uma federação de escolas?,Em que data uma universidade pode construir uma federação de escolas?,regras
+385,385,Como estão distribuídas as universidades e outras instituições de ensino superior nos EUA?,De que forma estão distribuídas as universidades e outras instituições de ensino superior nos EUA?,regras
+386,386,Quando as universidades se tornaram bastante comuns nos EUA?,Tenho uma dúvida: em que data as universidades se tornaram bastante comuns nos EUA?,regras
+387,387,O que as universidades públicas partilham em comum nos EUA?,Gostaria de saber o que as universidades públicas partilham em comum nos EUA?,regras
+388,388,O que é uma universidade de múltiplos campi?,O que significa uma universidade de múltiplos campi?,regras
+389,389,O que define a enfatização de uma universidade ao sistema?,Tenho uma dúvida: o que define a enfatização de uma universidade ao sistema?,regras
+390,390,Qual a universidade mais antiga do Brasil?,Pode me explicar qual a universidade mais antiga do Brasil?,regras
+391,391,Como a Universidade do Paraná é chamada hoje em dia?,De que forma a Universidade do Paraná é chamada hoje em dia?,regras
+392,392,Quando começou o ensino superior no Brasil?,Você poderia me dizer em que data começou o ensino superior no Brasil?,regras
+393,393,Qual foi uma das primeiras escolas superiores especializadas do Brasil?,Tenho uma dúvida: qual foi uma das primeiras escolas superiores especializadas do Brasil?,regras
+394,394,"Onde foi criada a Real Academia de Artilharia, Fortificação e Desenho?","Tenho uma dúvida: em que local foi criada a Real Academia de Artilharia, Fortificação e Desenho?",regras
+395,395,"Qual era o objetivo da Real Academia de Artilharia, Fortificação e Desenho?","Tenho uma dúvida: qual era o objetivo da Real Academia de Artilharia, Fortificação e Desenho?",regras
+396,396,A qual universidade era reservado o status de Universidade em Portugal?,Você poderia me dizer a qual universidade era reservado o status de Universidade em Portugal?,regras
+397,397,O que é análise de sistemas?,Gostaria de saber o que significa análise de sistemas?,regras
+398,398,O que os profissionais da área geram?,Pode me explicar o que os profissionais da área geram?,regras
+399,399,Onde são executados os softwares gerados pelos profissionais da área?,Em que local são executados os softwares gerados pelos profissionais da área?,regras
+400,400,Por quem são operados os softwares gerados pelos profissionais da área?,Gostaria de saber por quem são operados os softwares gerados pelos profissionais da área?,regras
+401,401,Em que se concentram as responsabilidades do analista de sistemas?,Você poderia me dizer em que se concentram as responsabilidades do analista de sistemas?,regras
+402,402,Quem é o responsável pelo levantamento de informações sobre uma empresa?,Tenho uma dúvida: quem seria o responsável pelo levantamento de informações sobre uma empresa?,regras
+403,403,Onde são utilizadas as informações levantadas sobre uma empresa?,Em que local são utilizadas as informações levantadas sobre uma empresa?,regras
+404,404,O que permite com que profissionais que não possuem educação superior compram o papel de analista de sistemas?,Pode me explicar o que permite com que profissionais que não possuem educação superior compram o papel de analista de sistemas?,regras
+405,405,Para o que o analista de sistemas deve servir?,Você poderia me dizer para o que o analista de sistemas deve servir?,regras
+406,406,Quem desenvolve o programa traduzido da necessidade do usuário pelo analista de sistemas?,Gostaria de saber quem desenvolve o programa traduzido da necessidade do usuário pelo analista de sistemas?,regras
+407,407,Por que o analista de sistemas deve traduzir a necessidade do usuário?,Por qual motivo o analista de sistemas deve traduzir a necessidade do usuário?,regras
+408,408,Em que deve ser formado um profissional em análise e desenvolvimento de sistemas?,Pode me explicar em que deve ser formado um profissional em análise e desenvolvimento de sistemas?,regras
+409,409,O que curso superior em análise e desenvolvimento de sistemas visa?,Você poderia me dizer o que curso superior em análise e desenvolvimento de sistemas visa?,regras
+410,410,Por quem foi designada a profissão de tecnólogo em análise e desenvolvimento de sistemas?,Pode me explicar por quem foi designada a profissão de tecnólogo em análise e desenvolvimento de sistemas?,regras
+411,411,Quem emite a carteira profissional dos analistas de sistemas?,Pode me explicar quem emite a carteira profissional dos analistas de sistemas?,regras
+412,412,Qual deve ser a ênfase do curso universitário dos analistas de sistemas?,Você poderia me dizer qual deve ser a ênfase do curso universitário dos analistas de sistemas?,regras
+413,413,Qual um componente indispensável nas organizações?,Tenho uma dúvida: qual um componente indispensável nas organizações?,regras
+414,414,O que as soluções tecnológicas automatizam?,Tenho uma dúvida: o que as soluções tecnológicas automatizam?,regras
+415,415,"Por que a preocupação com a coleta, armazenamento, processamento e transmissão da informação cresce?","Por qual motivo a preocupação com a coleta, armazenamento, processamento e transmissão da informação cresce?",regras
+416,416,Como pode ser definido um sistema de informação?,De que forma pode ser definido um sistema de informação?,regras
+417,417,Qual ferramenta é fundamental em qualquer atividade empresarial?,Pode me explicar qual ferramenta é fundamental em qualquer atividade empresarial?,regras
+418,418,Por onde estão difundidos os sistemas de informação?,Gostaria de saber por onde estão difundidos os sistemas de informação?,regras
+419,419,O que aumenta a procura por profissionais com conhecimento para desenvolver sistemas?,Pode me explicar o que aumenta a procura por profissionais com conhecimento para desenvolver sistemas?,regras
+420,420,Onde os profissionais em sistemas de informação devem atuar?,Pode me explicar em que local os profissionais em sistemas de informação devem atuar?,regras
+421,421,Qual ramo da engenharia que lida com a construção de computadores?,Pode me explicar qual ramo da engenharia que lida com a construção de computadores?,regras
+422,422,O que a engenharia de computação viabiliza?,Você poderia me dizer o que a engenharia de computação viabiliza?,regras
+423,423,Qual o sistema de computação mais conhecido?,Pode me explicar qual o sistema de computação mais conhecido?,regras
+424,424,Qual o foco de desenvolvimento do curso de Engenharia de Computação?,Tenho uma dúvida: qual o foco de desenvolvimento do curso de Engenharia de Computação?,regras
+425,425,Quanto o computador representa de todo o sistema de computação do mundo?,Pode me explicar quanto o computador representa de todo o sistema de computação do mundo?,regras
+426,426,Quanto dos sistemas de computação são conhecidos como “sistemas embarcados”?,Gostaria de saber quanto dos sistemas de computação são conhecidos como “sistemas embarcados”?,regras
+427,427,Por que grande parte dos eletroeletrônicos são sistemas de computação?,Por qual motivo grande parte dos eletroeletrônicos são sistemas de computação?,regras
+428,428,Como surgiu a maioria dos cursos de Engenharia de Computação?,De que forma surgiu a maioria dos cursos de Engenharia de Computação?,regras
+429,429,De qual curso são provenientes as disciplinas de engenharia da computação?,Você poderia me dizer de qual curso são provenientes as disciplinas de engenharia da computação?,regras
+430,430,Onde a engenharia elétrica ainda integra a engenharia da computação?,Em que local a engenharia elétrica ainda integra a engenharia da computação?,regras
+431,431,Desde quando o curso de engenharia de computação tem sido adicionado às universidades?,Você poderia me dizer desde quando o curso de engenharia de computação tem sido adicionado às universidades?,regras
+432,432,O que é MIT?,Pode me explicar o que significa MIT?,regras
+433,433,Onde fica o MIT?,Pode me explicar em que local fica o MIT?,regras
+434,434,Pelo que o MIT optou?,Gostaria de saber pelo que o MIT optou?,regras
+435,435,Qual foi o primeiro curso no Brasil a oferecer graduação em engenharia de computação?,Você poderia me dizer qual foi o primeiro curso no Brasil a oferecer graduação em engenharia de computação?,regras
+436,436,O que é UERJ?,Tenho uma dúvida: o que significa UERJ?,regras
+437,437,Quando o curso de Engenharia de Sistemas e Computação da UERJ começou a funcionar?,Tenho uma dúvida: em que data o curso de Engenharia de Sistemas e Computação da UERJ começou a funcionar?,regras
+438,438,Quem dominava a área de ensino de computação na época?,Tenho uma dúvida: quem dominava a área de ensino de computação na época?,regras
+439,439,Qual era o objetivo do curso de engenharia de sistemas e computação?,Pode me explicar qual era o objetivo do curso de engenharia de sistemas e computação?,regras
+440,440,Qual o objetivo da revisão do curso de engenharia de sistemas e computação?,Tenho uma dúvida: qual o objetivo da revisão do curso de engenharia de sistemas e computação?,regras
+441,441,Como o curso de engenharia de sistemas e computação passará a se chamar?,De que forma o curso de engenharia de sistemas e computação passará a se chamar?,regras
+442,442,Qual um exemplo recente de universidade que seguiu o modelo do MIT?,Pode me explicar qual um exemplo recente de universidade que seguiu o modelo do MIT?,regras
+443,443,O que a UFPE criou numa parceria com o Centro de Informática e o Departamento de Eletrônica e Sistemas?,Tenho uma dúvida: o que a UFPE criou numa parceria com o Centro de Informática e o Departamento de Eletrônica e Sistemas?,regras
+444,444,Quantas modalidades do curso de Ciência da Computação a UFSC possuia?,Você poderia me dizer quantas modalidades do curso de Ciência da Computação a UFSC possuia?,regras
+445,445,O que é UFSC?,Você poderia me dizer o que significa UFSC?,regras
+446,446,Em que foi transformado a modalidade do curso de Ciência da Computaçao com ênfase em hardware?,Tenho uma dúvida: em que foi transformado a modalidade do curso de Ciência da Computaçao com ênfase em hardware?,regras
+447,447,Como consta o curso de Engenharia de Computação da UFSC atualmente?,Você poderia me dizer de que forma consta o curso de Engenharia de Computação da UFSC atualmente?,regras
+448,448,O que é USP?,O que significa USP?,regras
+449,449,Dentro de qual escola foi criado o curso de Engenharia de Computação?,Você poderia me dizer dentro de qual escola foi criado o curso de Engenharia de Computação?,regras
+450,450,Quando se iniciou a primeira turma de engenheiros de computação?,Em que data se iniciou a primeira turma de engenheiros de computação?,regras
+451,451,Onde a primeira turma de engenheiros de computação se iniciou?,Em que local a primeira turma de engenheiros de computação se iniciou?,regras
+452,452,Qual curso foi criado através da parceria entre a Escola de Engenharia de São Carlos e o Instituto de Ciências Matemáticas e de Computação da Universidade de São Paulo?,Gostaria de saber qual curso foi criado através da parceria entre a Escola de Engenharia de São Carlos e o Instituto de Ciências Matemáticas e de Computação da Universidade de São Paulo?,regras
+453,453,O que é UFRG?,O que significa UFRG?,regras
+454,454,O que o curso de Engenharia da Computação da UFRG visa?,Gostaria de saber o que o curso de Engenharia da Computação da UFRG visa?,regras
+455,455,Onde a grade do curso de Engenharia da Computação da UFRG pode ser consultada?,Pode me explicar em que local a grade do curso de Engenharia da Computação da UFRG pode ser consultada?,regras
+456,456,Ao que o curso de Mestrado em Engenharia de Computação está associado?,Você poderia me dizer ao que o curso de Mestrado em Engenharia de Computação está associado?,regras
+457,457,O que é UNIVASF?,O que significa UNIVASF?,regras
+458,458,Quem autorizou o curso de Engenharia de Computação da UNIVASF?,Gostaria de saber quem autorizou o curso de Engenharia de Computação da UNIVASF?,regras
+459,459,Quando os primeiros docentes do curso de Engenharia de Computação da UNIVASF iniciaram suas atividades?,Tenho uma dúvida: em que data os primeiros docentes do curso de Engenharia de Computação da UNIVASF iniciaram suas atividades?,regras
+460,460,Quantos membros haviam no corpo docente do curso de Engenharia de Computação da UNIVASF em 2008?,Tenho uma dúvida: quantos membros haviam no corpo docente do curso de Engenharia de Computação da UNIVASF em 2008?,regras
+461,461,Qual metodologia vem sendo aplicada a cursos de engenharia de computação no Brasil?,Gostaria de saber qual metodologia vem sendo aplicada a cursos de engenharia de computação no Brasil?,regras
+462,462,O que é PBL?,O que significa PBL?,regras
+463,463,Qual o principal objetivo da PBL?,Você poderia me dizer qual o principal objetivo da PBL?,regras
+464,464,Quem foi a pioneira em PBL no Brasil?,Gostaria de saber quem foi a pioneira em PBL no Brasil?,regras
+465,465,O que é UEFS?,O que significa UEFS?,regras
+466,466,Em que a formação do profissional de engenharia de computação o capacita?,Você poderia me dizer em que a formação do profissional de engenharia de computação o capacita?,regras
+467,467,Quem é considerado engenheiro de computação no Brasil?,Quem seria considerado engenheiro de computação no Brasil?,regras
+468,468,O que é necessário para um engenheiro de computação exercer a profissão?,O que significa necessário para um engenheiro de computação exercer a profissão?,regras
+469,469,O que é CREA?,O que significa CREA?,regras
+470,470,Em que a rápida mudança promovida pelos computadores tornou a oferta de vagas para o profissional da engenharia de computação?,Pode me explicar em que a rápida mudança promovida pelos computadores tornou a oferta de vagas para o profissional da engenharia de computação?,regras
+471,471,Como geralmente surge o primeiro emprego do engenheiro de computação?,Gostaria de saber de que forma geralmente surge o primeiro emprego do engenheiro de computação?,regras
+472,472,Em quais empresas o engenheiro da computação pode atuar?,Você poderia me dizer em quais empresas o engenheiro da computação pode atuar?,regras
+473,473,Quando ocorre investimentos na linha de produção da indústra?,Em que data ocorre investimentos na linha de produção da indústra?,regras
+474,474,Para o que a engenharia de software é voltada?,Gostaria de saber para o que a engenharia de software é voltada?,regras
+475,475,O que a engenharia de software visa?,Você poderia me dizer o que a engenharia de software visa?,regras
+476,476,O que as tecnologias e práticas da engenharia de software englobam?,Tenho uma dúvida: o que as tecnologias e práticas da engenharia de software englobam?,regras
+477,477,O que os modelos utilizados pela engenharia de software permitem?,Você poderia me dizer o que os modelos utilizados pela engenharia de software permitem?,regras
+478,478,Qual a área que estuda e avalia os processos da engenharia de software?,Você poderia me dizer qual a área que estuda e avalia os processos da engenharia de software?,regras
+479,479,Quais os conceitos trazidos pelo significado de engenharia de software?,Tenho uma dúvida: quais os conceitos trazidos pelo significado de engenharia de software?,regras
+480,480,Em que a engenharia de software se concentra?,Pode me explicar em que a engenharia de software se concentra?,regras
+481,481,O que a ciência da computação estuda?,Tenho uma dúvida: o que a ciência da computação estuda?,regras
+482,482,Em que ano foi criado o termo engenharia de software?,Você poderia me dizer em que ano foi criado o termo engenharia de software?,regras
+483,483,Onde foi utilizado oficialmente o termo engenharia de software?,Em que local foi utilizado oficialmente o termo engenharia de software?,regras
+484,484,Em que o tratamento de engenharia tornaria o desenvolvimento de sistemas de software complexos?,Tenho uma dúvida: em que o tratamento de engenharia tornaria o desenvolvimento de sistemas de software complexos?,regras
+485,485,Onde deverão ser executados os sistemas de software complexo?,Pode me explicar em que local deverão ser executados os sistemas de software complexo?,regras
+486,486,O que os fundamentos científicos envolvem o uso?,Pode me explicar o que os fundamentos científicos envolvem o uso?,regras
+487,487,O que os modelos usados pelos fundamentos científicos da engenharia de software devem permitir ao engenheiro?,Você poderia me dizer o que os modelos usados pelos fundamentos científicos da engenharia de software devem permitir ao engenheiro?,regras
+488,488,Como muitas empresas desenvolvedoras são organizadas?,Tenho uma dúvida: de que forma muitas empresas desenvolvedoras são organizadas?,regras
+489,489,Por que a engenharia de sistemas é uma área ampla?,Por qual motivo a engenharia de sistemas é uma área ampla?,regras
+490,490,Qual a universidade pioneira no brasil em engenharia de software?,Pode me explicar qual a universidade pioneira no brasil em engenharia de software?,regras
+491,491,Qual termo é controverso nas ciências em geral?,Gostaria de saber qual termo é controverso nas ciências em geral?,regras
+492,492,Quais palavras são tratadas como sinônimas pelos autores?,Pode me explicar quais palavras são tratadas como sinônimas pelos autores?,regras
+493,493,Como é a forma mais adequada de dizer o que é uma metodologia?,Tenho uma dúvida: de que forma é a forma mais adequada de dizer o que é uma metodologia?,regras
+494,494,Qual ferramenta é utilizada pela análise estruturada e análise essencial para modelar o funcionamento do sistema?,Pode me explicar qual ferramenta é utilizada pela análise estruturada e análise essencial para modelar o funcionamento do sistema?,regras
+495,495,Onde existe um destaque para a engenharia de software?,Tenho uma dúvida: em que local existe um destaque para a engenharia de software?,regras
+496,496,Quem também utiliza a sigla WebE?,Tenho uma dúvida: quem também utiliza a sigla WebE?,regras
+497,497,Qual é o processo utilizado para criar WebApps?,Qual seria o processo utilizado para criar WebApps?,regras
+498,498,O que são WebApps?,Você poderia me dizer o que são WebApps?,regras
+499,499,Qual a arquitetura geralmente adotada no desenvolvimento de WebApps?,Tenho uma dúvida: qual a arquitetura geralmente adotada no desenvolvimento de WebApps?,regras
+500,500,O que é MVC?,O que significa MVC?,regras
+501,501,Para que a engenharia de software aplica técnicas de otimização matemática?,Gostaria de saber para que a engenharia de software aplica técnicas de otimização matemática?,regras
+502,502,Como é denominada a área de otimização matemática na engenharia de software?,De que forma é denominada a área de otimização matemática na engenharia de software?,regras
+503,503,Onde foi sediada a conferência internacional de engenharia de requisitos em 2013?,Em que local foi sediada a conferência internacional de engenharia de requisitos em 2013?,regras
+504,504,O que é o MEC?,O que significa o MEC?,regras
+505,505,Em qual decreto foi fundado o ministério da educação?,Tenho uma dúvida: em qual decreto foi fundado o ministério da educação?,regras
+506,506,Qual era o nome do Ministério da Educação anteriormente?,Você poderia me dizer qual era o nome do Ministério da Educação anteriormente?,regras
+507,507,Qual era o precursor do MEC?,Pode me explicar qual era o precursor do MEC?,regras
+508,508,"Em que ano foi criado o Ministério da Instrução Pública, Correios e Telégrafos?","Tenho uma dúvida: em que ano foi criado o Ministério da Instrução Pública, Correios e Telégrafos?",regras
+509,509,O Ministério da Instrução Pública passou a ser uma diretoria de onde após sua extinção durante o governo de Floriano Peixoto?,Gostaria de saber o Ministério da Instrução Pública passou a ser uma diretoria de onde após sua extinção durante o governo de Floriano Peixoto?,regras
+510,510,Como o Ministério dos Negócios da Educação e Saúde Pública passou a se chamar em 15 de janeiro de 1937?,Tenho uma dúvida: de que forma o Ministério dos Negócios da Educação e Saúde Pública passou a se chamar em 15 de janeiro de 1937?,regras
+511,511,Quais eram as atividades do Ministério da Educação e Saúde?,Tenho uma dúvida: quais eram as atividades do Ministério da Educação e Saúde?,regras
+512,512,Quem criou o Ministério da Saúde?,Tenho uma dúvida: quem criou o Ministério da Saúde?,regras
+513,513,Como o Ministério da Educação e Saúde passou a se chamar depois que o governo federal criou o Ministério da Saúde?,Tenho uma dúvida: de que forma o Ministério da Educação e Saúde passou a se chamar depois que o governo federal criou o Ministério da Saúde?,regras
+514,514,Quais atividades foram integradas ao MEC em 8 de novembro de 1990?,Você poderia me dizer quais atividades foram integradas ao MEC em 8 de novembro de 1990?,regras
+515,515,A teoria da computação é um subcampo de quais áreas?,Gostaria de saber a teoria da computação é um subcampo de quais áreas?,regras
+516,516,Qual a finalidade da teoria da computação?,Você poderia me dizer qual a finalidade da teoria da computação?,regras
+517,517,Como a computação pode ser definida formalmente?,Pode me explicar de que forma a computação pode ser definida formalmente?,regras
+518,518,Qual foi a máquina que formalizou o conceito de execução de uma tarefa com passos finitos?,Pode me explicar qual foi a máquina que formalizou o conceito de execução de uma tarefa com passos finitos?,regras
+519,519,Quem listou os maiores desafios no campo da matemática no século XX?,Gostaria de saber quem listou os maiores desafios no campo da matemática no século XX?,regras
+520,520,Qual o problema de Hilbert que fez os matemáticos se debruçarem tentanto descobrir quais problemas matemáticos poderiam ser resolvidos por um método efetivo?,Pode me explicar qual o problema de Hilbert que fez os matemáticos se debruçarem tentanto descobrir quais problemas matemáticos poderiam ser resolvidos por um método efetivo?,regras
+521,521,Do que os matemáticos precisavam para descobrir quais problemas matemáticos poderiam ser resolvidos por um método efetivo?,Pode me explicar do que os matemáticos precisavam para descobrir quais problemas matemáticos poderiam ser resolvidos por um método efetivo?,regras
+522,522,Qual modelo computacional propôs a construção de uma máquina universal capaz de operar com uma sequência de instruções?,Pode me explicar qual modelo computacional propôs a construção de uma máquina universal capaz de operar com uma sequência de instruções?,regras
+523,523,O que a máquina de turing utilizava para operar em um ponto da fita de cada vez?,Você poderia me dizer o que a máquina de turing utilizava para operar em um ponto da fita de cada vez?,regras
+524,524,Os modelos propostos são equivalentes ao quê?,Você poderia me dizer os modelos propostos são equivalentes ao quê?,regras
+525,525,Qual teoria investiga as questões relativas à possibilidade de realizar certos tipos de computação em determinados tipos de máquina?,Tenho uma dúvida: qual teoria investiga as questões relativas à possibilidade de realizar certos tipos de computação em determinados tipos de máquina?,regras
+526,526,Qual linguagens de programação empregam as expressões regulares?,Gostaria de saber qual linguagens de programação empregam as expressões regulares?,regras
+527,527,Qual um formalismo matematicamente equivalente às expressões regulares?,Pode me explicar qual um formalismo matematicamente equivalente às expressões regulares?,regras
+528,528,O que é especificado pelas gramáticas livres de contexto?,O que significa especificado pelas gramáticas livres de contexto?,regras
+529,529,O que a pesquisa constrói?,Tenho uma dúvida: o que a pesquisa constrói?,regras
+530,530,O que a pesquisa pode realizar para conhecimentos pré-existentes?,Tenho uma dúvida: o que a pesquisa pode realizar para conhecimentos pré-existentes?,regras
+531,531,Qual a definição de pesquisa como atividade regular?,Pode me explicar qual a definição de pesquisa como atividade regular?,regras
+532,532,O que é um pesquisador?,O que significa um pesquisador?,regras
+533,533,A pesquisa básica faz oposição ao quê?,Tenho uma dúvida: a pesquisa básica faz oposição ao quê?,regras
+534,534,O que significa R & D?,Pode me explicar o que significa R & D?,regras
+535,535,Para onde deve ser enviado o material recolhido nas pesquisas?,Tenho uma dúvida: para onde deve ser enviado o material recolhido nas pesquisas?,regras
+536,536,Qual a finalidade da triagem em uma pesquisa?,Tenho uma dúvida: qual a finalidade da triagem em uma pesquisa?,regras
+537,537,O que é a triagem?,O que significa a triagem?,regras
+538,538,Para que a triagem pode servir eventualmente?,Tenho uma dúvida: para que a triagem pode servir eventualmente?,regras
+539,539,Qual o objetivo da pesquisa bibliográfica?,Tenho uma dúvida: qual o objetivo da pesquisa bibliográfica?,regras
+540,540,A quais fases da pesquisa bibliográfica dá suporte?,Tenho uma dúvida: a quais fases da pesquisa bibliográfica dá suporte?,regras
+541,541,Qual o princípio da pesquisa descritiva?,Gostaria de saber qual o princípio da pesquisa descritiva?,regras
+542,542,Quais os meios utilizados pela pesquisa descritiva para melhorar as práticas?,Você poderia me dizer quais os meios utilizados pela pesquisa descritiva para melhorar as práticas?,regras
+543,543,Qual um órgão brasileiro que realiza pesquisas descritivas?,Gostaria de saber qual um órgão brasileiro que realiza pesquisas descritivas?,regras
+544,544,Qual a finalidade da pesquisa descritiva?,Tenho uma dúvida: qual a finalidade da pesquisa descritiva?,regras
+545,545,Qual o interesse do investigador nas pesquisas descritivas?,Você poderia me dizer qual o interesse do investigador nas pesquisas descritivas?,regras
+546,546,Com o que pesquisa laboratorial é confundido?,Gostaria de saber com o que pesquisa laboratorial é confundido?,regras
+547,547,Qual a principal característica da pesquisa de laboratório?,Gostaria de saber qual a principal característica da pesquisa de laboratório?,regras
+548,548,Quais os tipos de instrumento utilizados nas pesquisas experimentais?,Gostaria de saber quais os tipos de instrumento utilizados nas pesquisas experimentais?,regras
+549,549,O que é indispensável para pesquisas laboratoriais?,O que significa indispensável para pesquisas laboratoriais?,regras
+550,550,Por que aspectos fundamentais do comportamento humano nunca devem ser estudados e/ou reproduzidos no ambiente controlado do laboratório?,Tenho uma dúvida: por qual motivo aspectos fundamentais do comportamento humano nunca devem ser estudados e/ou reproduzidos no ambiente controlado do laboratório?,regras
+551,551,Como a pesquisa empírica ocorre?,De que forma a pesquisa empírica ocorre?,regras
+552,552,Em qual ambiente a pesquisa empírica é feita?,Gostaria de saber em qual ambiente a pesquisa empírica é feita?,regras
+553,553,Qual a finalidade da pesquisa empírica?,Tenho uma dúvida: qual a finalidade da pesquisa empírica?,regras
+554,554,Quem são os atores da pesquisa empírica?,Gostaria de saber quem são os atores da pesquisa empírica?,regras
+555,555,Qual a base da análise e interpretação dos dados coletados a partir da observação de fatos e fenômenos exatamente como ocorem realmente?,Tenho uma dúvida: qual a base da análise e interpretação dos dados coletados a partir da observação de fatos e fenômenos exatamente como ocorem realmente?,regras
+556,556,Qual o objetivo da análise e interpretação dos dados coletados?,Gostaria de saber qual o objetivo da análise e interpretação dos dados coletados?,regras
+557,557,Quais áreas de estudo usam frequentemente a pesquisa de campo?,Tenho uma dúvida: quais áreas de estudo usam frequentemente a pesquisa de campo?,regras
+558,558,Para que a Ciência usa a pesquisa de campo?,Você poderia me dizer para que a Ciência usa a pesquisa de campo?,regras
+559,559,Qual o objetivo da pesquisa de campo para a Ciência?,Gostaria de saber qual o objetivo da pesquisa de campo para a Ciência?,regras
+560,560,Por onde a pesquisa de campo se inicia?,Tenho uma dúvida: por onde a pesquisa de campo se inicia?,regras
+561,561,Quais as exigências da pesquisa de campo?,Você poderia me dizer quais as exigências da pesquisa de campo?,regras
+562,562,Quais os tipos de abordagem da pesquisa de campo?,Você poderia me dizer quais os tipos de abordagem da pesquisa de campo?,regras
+563,563,Qual o tipo de abordagem que ignora a complexidade da realidade social?,Tenho uma dúvida: qual o tipo de abordagem que ignora a complexidade da realidade social?,regras
+564,564,Por quem é conduzida a pesquisa acadêmica?,Gostaria de saber por quem é conduzida a pesquisa acadêmica?,regras
+565,565,Onde é realizada a pesquisa acadêmica?,Em que local é realizada a pesquisa acadêmica?,regras
+566,566,O que é a academia?,O que significa a academia?,regras
+567,567,A atividade universitária possui quantos pilares?,Você poderia me dizer a atividade universitária possui quantos pilares?,regras
+568,568,Qual o objetivo da pesquisa acadêmica?,Você poderia me dizer qual o objetivo da pesquisa acadêmica?,regras
+569,569,O que é Tecnologia da Informação?,O que significa Tecnologia da Informação?,regras
+570,570,O que é TI?,Pode me explicar o que significa TI?,regras
+571,571,Quais definições conseguem determinar a expressão TI?,Tenho uma dúvida: quais definições conseguem determinar a expressão TI?,regras
+572,572,O que trata a TI na área de informática?,Gostaria de saber o que trata a TI na área de informática?,regras
+573,573,Em que a tecnologia da informação pode contribuir?,Você poderia me dizer em que a tecnologia da informação pode contribuir?,regras
+574,574,A tecnologia da informação pode se tornar um instrumento de quê?,Tenho uma dúvida: a tecnologia da informação pode se tornar um instrumento de quê?,regras
+575,575,Em quais áreas a TI é uma grande força?,Pode me explicar em quais áreas a TI é uma grande força?,regras
+576,576,O que modificou as bibliotecas e os centros de documentação?,Você poderia me dizer o que modificou as bibliotecas e os centros de documentação?,regras
+577,577,O que o desenvolvimento cada vez mais rápido de novas tecnologias reduziu?,Você poderia me dizer o que o desenvolvimento cada vez mais rápido de novas tecnologias reduziu?,regras
+578,578,O que a difusão das novas tecnologias de informação trouxe além das facilidades?,Pode me explicar o que a difusão das novas tecnologias de informação trouxe além das facilidades?,regras
+579,579,Ao que os impasses e problemas trazidos pela difusão das novas tecnologias estão relacionados?,Pode me explicar ao que os impasses e problemas trazidos pela difusão das novas tecnologias estão relacionados?,regras
+580,580,Por que a difusão das novas tecnologias trouxe problemas relativos ao direito de informação dos indivíduos?,Você poderia me dizer por qual motivo a difusão das novas tecnologias trouxe problemas relativos ao direito de informação dos indivíduos?,regras
+581,581,Quem coleta informações sobre os indivíduos?,Gostaria de saber quem coleta informações sobre os indivíduos?,regras
+582,582,O que as tecnologias da informação incluem além dos componentes de máquina?,Gostaria de saber o que as tecnologias da informação incluem além dos componentes de máquina?,regras
+583,583,Qual um exemplo de tecnologias intelectuais usadas para lidar com o ciclo da informação?,Tenho uma dúvida: qual um exemplo de tecnologias intelectuais usadas para lidar com o ciclo da informação?,regras
+584,584,Onde os esquemas podem ser incluídos?,Gostaria de saber em que local os esquemas podem ser incluídos?,regras
+585,585,Desde quando existem as tecnologias de classificação e organização de informações?,Você poderia me dizer desde quando existem as tecnologias de classificação e organização de informações?,regras
+586,586,Qual quesito da gestão da tecnologia da informação não acompanha o mesmo ritmo das políticas de segurança?,Pode me explicar qual quesito da gestão da tecnologia da informação não acompanha o mesmo ritmo das políticas de segurança?,regras
+587,587,Do que os gestores esquecem com tantos recursos disponíveis?,Gostaria de saber do que os gestores esquecem com tantos recursos disponíveis?,regras
+588,588,O que pode acontecer caso uma empresa possua mais uma porta para o mundo aberta?,Pode me explicar o que pode acontecer caso uma empresa possua mais uma porta para o mundo aberta?,regras
+589,589,O que pode tornar a tecnologia da informação um risco?,Pode me explicar o que pode tornar a tecnologia da informação um risco?,regras
+590,590,Por que é importante ressaltar os problemas que a tecnologia traz para as empresas?,Por qual motivo é importante ressaltar os problemas que a tecnologia traz para as empresas?,regras
+591,591,O que nem sempre são pequenos na área de tecnologia?,Tenho uma dúvida: o que nem sempre são pequenos na área de tecnologia?,regras
+592,592,Do que consiste a aplicação da gestão do conhecimento?,Pode me explicar do que consiste a aplicação da gestão do conhecimento?,regras
+593,593,Em que os gestores devem se atentar para as empresas que fornecem os recursos tecnológicos?,Tenho uma dúvida: em que os gestores devem se atentar para as empresas que fornecem os recursos tecnológicos?,regras
+594,594,Do que a tomada de decisão no setor público de saúde é extremamente dependente?,Você poderia me dizer do que a tomada de decisão no setor público de saúde é extremamente dependente?,regras
+595,595,Em que os sistemas de informação de saúde são de extrema importância?,Você poderia me dizer em que os sistemas de informação de saúde são de extrema importância?,regras
+596,596,O que os computadores começaram a se tornar em 1960?,Gostaria de saber o que os computadores começaram a se tornar em 1960?,regras
+597,597,Com o que os computadores eram incompartíveis até 1960?,Gostaria de saber com o que os computadores eram incompartíveis até 1960?,regras
+598,598,Pelo que os avanços da informática eram puxados em 1960?,Tenho uma dúvida: pelo que os avanços da informática eram puxados em 1960?,regras
+599,599,Por que as aplicações eram construídas do zero em 1960?,Por qual motivo as aplicações eram construídas do zero em 1960?,regras
+600,600,O que ocorreu em 1970 que tornou as telecomunicações uma base tecnológica?,Gostaria de saber o que ocorreu em 1970 que tornou as telecomunicações uma base tecnológica?,regras
+601,601,O que a transformação das telecomunicações em uma base tecnológica levou as empresas a fazerem?,Gostaria de saber o que a transformação das telecomunicações em uma base tecnológica levou as empresas a fazerem?,regras
+602,602,Onde ocorria o tratamento das informações nas empresas?,Você poderia me dizer em que local ocorria o tratamento das informações nas empresas?,regras
+603,603,O que é CPDs?,Pode me explicar o que significa CPDs?,regras
+604,604,O que começou a abrir novas opções para a transformação de dados em informação?,Pode me explicar o que começou a abrir novas opções para a transformação de dados em informação?,regras
+605,605,O que a flexibilização do terminal permitiu ao computador?,Pode me explicar o que a flexibilização do terminal permitiu ao computador?,regras
+606,606,Como ficaram conhecidas a série de inovações trazidas pelos pacotes de software combinados com a flexibilidade dos terminais?,Gostaria de saber de que forma ficaram conhecidas a série de inovações trazidas pelos pacotes de software combinados com a flexibilidade dos terminais?,regras
+607,607,O que é SGBDs?,Tenho uma dúvida: o que significa SGBDs?,regras
+608,608,Em que os CPDs se transformaram com o surgimento dos SGBDs?,Pode me explicar em que os CPDs se transformaram com o surgimento dos SGBDs?,regras
+609,609,Quem mais resistiu às transformações dos CPDs?,Você poderia me dizer quem mais resistiu às transformações dos CPDs?,regras
+610,610,Quando o termo “Tecnologia da Informação” passou a ser mais usado?,Em que data o termo “Tecnologia da Informação” passou a ser mais usado?,regras
+611,611,O que liberou o uso da TI nas empresas do mundo todo?,Tenho uma dúvida: o que liberou o uso da TI nas empresas do mundo todo?,regras
+612,612,Para quem foi criado os programas de “consciencialização gerencial”?,Gostaria de saber para quem foi criado os programas de “consciencialização gerencial”?,regras
+613,613,Para que os usuários consultavam os CSU?,Pode me explicar para que os usuários consultavam os CSU?,regras
+614,614,O que é CSU?,Gostaria de saber o que significa CSU?,regras
+615,615,O que se tornou essencial nos departamentos de sistemas?,Gostaria de saber o que se tornou essencial nos departamentos de sistemas?,regras
+616,616,O que a integração tecnológica flexibilizou?,Tenho uma dúvida: o que a integração tecnológica flexibilizou?,regras
+617,617,O que é EDI?,O que significa EDI?,regras
+618,618,Qual elemento de TI é indispensável em uma organização?,Você poderia me dizer qual elemento de TI é indispensável em uma organização?,regras
+619,619,Quem atua nos segmentos relacionados a Tecnologia da Informação?,Você poderia me dizer quem atua nos segmentos relacionados a Tecnologia da Informação?,regras
+620,620,Para que cada profissional tem um papel nas organizações?,Gostaria de saber para que cada profissional tem um papel nas organizações?,regras
+621,621,Quem é responsável por criar e desenvolver novas tecnologias?,Quem seria responsável por criar e desenvolver novas tecnologias?,regras
+622,622,O que é regime de exercícios domiciliares?,O que significa regime de exercícios domiciliares?,regras
+623,623,O que o regime de exercícios domiciliares garante ao acadêmico?,Tenho uma dúvida: o que o regime de exercícios domiciliares garante ao acadêmico?,regras
+624,624,Gestantes poderão ser ajudadas pelo regime de exercícios a partir de qual mês de gestação?,Pode me explicar gestantes poderão ser ajudadas pelo regime de exercícios a partir de qual mês de gestação?,regras
+625,625,Por quantos meses a gestante poderá ser ajudada pelo regime de exercícios domiciliares?,Você poderia me dizer por quantos meses a gestante poderá ser ajudada pelo regime de exercícios domiciliares?,regras
+626,626,O que a gestante deve fazer para requisitar o regime de exercícios domiciliares?,Pode me explicar o que a gestante deve fazer para requisitar o regime de exercícios domiciliares?,regras
+627,627,O que deve ser anexado ao requerimento?,Tenho uma dúvida: o que deve ser anexado ao requerimento?,regras
+628,628,O que assistirá os portadores de traumatismos?,Pode me explicar o que assistirá os portadores de traumatismos?,regras
+629,629,Onde deve ser entregue o requerimento para comprovação de afecções?,Em que local deve ser entregue o requerimento para comprovação de afecções?,regras
+630,630,Ao que deve ser protocolizada a solicitação do regime de exercícios domiciliares?,Pode me explicar ao que deve ser protocolizada a solicitação do regime de exercícios domiciliares?,regras
+631,631,Quem defere o pedido de regime de exercícios domiciliares?,Pode me explicar quem defere o pedido de regime de exercícios domiciliares?,regras
+632,632,Qual o fundamento do pedido de regime de exercícios domiciliares?,Você poderia me dizer qual o fundamento do pedido de regime de exercícios domiciliares?,regras
+633,633,Quem deve ser consultado em caso de dúvidas quanto ao enquadramento do laudo médico?,Você poderia me dizer quem deve ser consultado em caso de dúvidas quanto ao enquadramento do laudo médico?,regras
+634,634,Quem deverá informar aos professores a relação dos acadêmicos que estiverem em regime de exercícios domiciliares?,Pode me explicar quem deverá informar aos professores a relação dos acadêmicos que estiverem em regime de exercícios domiciliares?,regras
+635,635,Quem irá definir as atividades que deverão ser cumpridas durante o regime de exercícios domiciliares?,Tenho uma dúvida: quem irá definir as atividades que deverão ser cumpridas durante o regime de exercícios domiciliares?,regras
+636,636,Onde os acadêmicos devem retirar e devolver as atividades?,Em que local os acadêmicos devem retirar e devolver as atividades?,regras
+637,637,O que acontece se o acadêmico não entregar as atividades na data estipulada?,Você poderia me dizer o que acontece se o acadêmico não entregar as atividades na data estipulada?,regras
+638,638,Para quem o professor deve entregar as atividades devolvidas pelo acadêmico?,Você poderia me dizer para quem o professor deve entregar as atividades devolvidas pelo acadêmico?,regras
+639,639,Quando o professor deve devolver as provas aos alunos?,Você poderia me dizer em que data o professor deve devolver as provas aos alunos?,regras
+640,640,Onde o professor irá lançar as provas?,Em que local o professor irá lançar as provas?,regras
+641,641,O que é Secac?,O que significa Secac?,regras
+642,642,O que deve ser encaminhado à Secac?,Tenho uma dúvida: o que deve ser encaminhado à Secac?,regras
+643,643,Onde será arquivado o Laudo Médico?,Em que local será arquivado o Laudo Médico?,regras
+644,644,Quem irá acompanhar o regime de exercícios domiciliares do acadêmico?,Gostaria de saber quem irá acompanhar o regime de exercícios domiciliares do acadêmico?,regras
+645,645,O que o acadêmico deve fazer em casos de atividades práticas em regime de exercícios domiciliares?,Pode me explicar o que o acadêmico deve fazer em casos de atividades práticas em regime de exercícios domiciliares?,regras
+646,646,O trancamento de matrícula deve ser feito caso o regime de exercícios domicilares for superior a quantos semestres?,Pode me explicar o trancamento de matrícula deve ser feito caso o regime de exercícios domicilares for superior a quantos semestres?,regras
+647,647,A resolução nº 342 torna recorre o quê?,Tenho uma dúvida: a resolução nº 342 torna recorre o quê?,regras
+648,648,De quando é a resolução nº 342?,Gostaria de saber de quando é a resolução nº 342?,regras
+649,649,O processo seletivo do programa de monitoria da resolução nº 342 tem qual finalidade?,Pode me explicar o processo seletivo do programa de monitoria da resolução nº 342 tem qual finalidade?,regras
+650,650,O programa de monitoria é recurso para qual finalidade?,Pode me explicar o programa de monitoria é recurso para qual finalidade?,regras
+651,651,Quanto é o montante do edital nº 163 para seleção de disciplinas que obterão monitores?,Você poderia me dizer quanto é o montante do edital nº 163 para seleção de disciplinas que obterão monitores?,regras
+652,652,Quantas bolsas serão concedidas para o edital nº 163?,Pode me explicar quantas bolsas serão concedidas para o edital nº 163?,regras
+653,653,A bolsa será concedida para quem?,Tenho uma dúvida: a bolsa será concedida para quem?,regras
+654,654,Qual é o valor da bolsa de monitoria?,Tenho uma dúvida: qual seria o valor da bolsa de monitoria?,regras
+655,655,Como foi distribuída as bolsas para cada unidade de administração setorial?,De que forma foi distribuída as bolsas para cada unidade de administração setorial?,regras
+656,656,O que quer dizer Total de Alunos Equivalentes da Graduação?,Gostaria de saber o que quer dizer Total de Alunos Equivalentes da Graduação?,regras
+657,657,O processo seletivo dos monitores será feita por quem?,Tenho uma dúvida: o processo seletivo dos monitores será feita por quem?,regras
+658,658,Quem encaminha o nome dos membros da Comissão do Processo Seletivo à Diap/CDA/Prograd?,Pode me explicar quem encaminha o nome dos membros da Comissão do Processo Seletivo à Diap/CDA/Prograd?,regras
+659,659,O que cabe ao presidente da Comissão do Processo Seletivo?,Pode me explicar o que cabe ao presidente da Comissão do Processo Seletivo?,regras
+660,660,Onde é feito a inscrição das disciplinas?,Pode me explicar em que local é feito a inscrição das disciplinas?,regras
+661,661,O que deve ser anexado no SigProj?,Você poderia me dizer o que deve ser anexado no SigProj?,regras
+662,662,Qual é a responsabilidade do docente?,Tenho uma dúvida: qual seria a responsabilidade do docente?,regras
+663,663,Ao que o docente responsável pelo monitor deve pertencer?,Tenho uma dúvida: ao que o docente responsável pelo monitor deve pertencer?,regras
+664,664,Professor voluntário pode requerer monitor para sua disciplina?,Tenho uma dúvida: professor voluntário pode requerer monitor para sua disciplina?,regras
+665,665,O que é computador?,Pode me explicar o que significa computador?,regras
+666,666,A quem foi aplicado o termo computador?,Você poderia me dizer a quem foi aplicado o termo computador?,regras
+667,667,Quem são os ícones da era da informação?,Pode me explicar quem são os ícones da era da informação?,regras
+668,668,Quais as formas mais comuns de computador em uso?,Pode me explicar quais as formas mais comuns de computador em uso?,regras
+669,669,Para que servem os sistemas embarcados?,Você poderia me dizer para que servem os sistemas embarcados?,regras
+670,670,Quais tipos de dispositivos os sistemas embarcados controlam?,Gostaria de saber quais tipos de dispositivos os sistemas embarcados controlam?,regras
+671,671,Quem inventou os logarítmos?,Tenho uma dúvida: quem inventou os logarítmos?,regras
+672,672,Como eram gravadas as tabelas de multiplicação de John Napier?,De que forma eram gravadas as tabelas de multiplicação de John Napier?,regras
+673,673,Quem construiu a primeira máquina de verdade?,Pode me explicar quem construiu a primeira máquina de verdade?,regras
+674,674,Quais eram as operações que a máquina construída por Wilhelm Schickard era capaz de fazer?,Pode me explicar quais eram as operações que a máquina construída por Wilhelm Schickard era capaz de fazer?,regras
+675,675,Quando a máquina de Schickard foi perdida?,Em que data a máquina de Schickard foi perdida?,regras
+676,676,Qual era o objetivo da máquina de pascal?,Gostaria de saber qual era o objetivo da máquina de pascal?,regras
+677,677,Quem inventou o cálculo?,Tenho uma dúvida: quem inventou o cálculo?,regras
+678,678,Qual era o sonho de Gottfried?,Gostaria de saber qual era o sonho de Gottfried?,regras
+679,679,Quem inventou o tear mecânico?,Tenho uma dúvida: quem inventou o tear mecânico?,regras
+680,680,O que inspirou Babbage a desenvolver a máquina de tecer números?,Pode me explicar o que inspirou Babbage a desenvolver a máquina de tecer números?,regras
+681,681,Como era controlada a máquina de tecer números de Babbage?,De que forma era controlada a máquina de tecer números de Babbage?,regras
+682,682,Qual é o nome dado à máquina que calcula polinômios por meio de diferenças?,Você poderia me dizer qual seria o nome dado à máquina que calcula polinômios por meio de diferenças?,regras
+683,683,O que era o calculador analítico?,Gostaria de saber o que era o calculador analítico?,regras
+684,684,O que Hollerith inventou?,Gostaria de saber o que Hollerith inventou?,regras
+685,685,Em que a máquina de Hollerith foi utilizada?,Tenho uma dúvida: em que a máquina de Hollerith foi utilizada?,regras
+686,686,Para quantos anos a máquina de Hollerith reduziu o tempo de processamento de dados?,Você poderia me dizer para quantos anos a máquina de Hollerith reduziu o tempo de processamento de dados?,regras
+687,687,Em que a máquina de Hollerith foi pioneira?,Pode me explicar em que a máquina de Hollerith foi pioneira?,regras
+688,688,Como é conhecida a empresa fundada por Hollerith atualmente?,Você poderia me dizer de que forma é conhecida a empresa fundada por Hollerith atualmente?,regras
+689,689,O que é IBM?,Você poderia me dizer o que significa IBM?,regras
+690,690,Como Zuse construiu o Z1?,De que forma Zuse construiu o Z1?,regras
+691,691,A quem Zuse tentou vender o Z1?,Gostaria de saber a quem Zuse tentou vender o Z1?,regras
+692,692,Por que o Z1 foi desprezado pelo governo alemão?,Tenho uma dúvida: por qual motivo o Z1 foi desprezado pelo governo alemão?,regras
+693,693,Quando nasceram os computadores atuais?,Em que data nasceram os computadores atuais?,regras
+694,694,Quem criou o Mark I?,Tenho uma dúvida: quem criou o Mark I?,regras
+695,695,Em que foi baseado o Mark I?,Pode me explicar em que foi baseado o Mark I?,regras
+696,696,Em quantos segundos o Mark I conseguia multiplicar dois números de dez dígitos?,Pode me explicar em quantos segundos o Mark I conseguia multiplicar dois números de dez dígitos?,regras
+697,697,Qual foi o primeiro computador a válvulas?,Pode me explicar qual foi o primeiro computador a válvulas?,regras
+698,698,Para que servia o ENIAC?,Gostaria de saber para que servia o ENIAC?,regras
+699,699,Até quando o ENIAC foi mantido em segredo?,Pode me explicar até quando o ENIAC foi mantido em segredo?,regras
+700,700,De quando eram os primeiros computadores?,Gostaria de saber de quando eram os primeiros computadores?,regras
+701,701,Por quem foi proposta a arquitetura de von Neumann?,Pode me explicar por quem foi proposta a arquitetura de von Neumann?,regras
+702,702,Quantas sessões principais o computador possui?,Gostaria de saber quantas sessões principais o computador possui?,regras
+703,703,Quais são os principais setores do computador?,Gostaria de saber quais são os principais setores do computador?,regras
+704,704,O que interconecta os setores do computador?,Você poderia me dizer o que interconecta os setores do computador?,regras
+705,705,Quais são os componentes da CPU?,Tenho uma dúvida: quais são os componentes da CPU?,regras
+706,706,Qual as tarefas do processador?,Pode me explicar qual as tarefas do processador?,regras
+707,707,Como os primeiros processadores eram construídos?,Tenho uma dúvida: de que forma os primeiros processadores eram construídos?,regras
+708,708,Desde quando os processadores vêm sendo construídos em um único circuito integrado?,Você poderia me dizer desde quando os processadores vêm sendo construídos em um único circuito integrado?,regras
+709,709,O que é a unidade lógica e aritmética?,Tenho uma dúvida: o que significa a unidade lógica e aritmética?,regras
+710,710,O que a unidade lógica e aritmética faz?,Pode me explicar o que a unidade lógica e aritmética faz?,regras
+711,711,Quais são os parâmetros da ULA?,Gostaria de saber quais são os parâmetros da ULA?,regras
+712,712,Para que servem os pontos flutuantes?,Pode me explicar para que servem os pontos flutuantes?,regras
+713,713,O que é armazenado na unidade de controle?,O que significa armazenado na unidade de controle?,regras
+714,714,O que a unidade de controle informa à ULA?,Tenho uma dúvida: o que a unidade de controle informa à ULA?,regras
+715,715,Onde a unidade de controle busca a informação que a ULA precisa?,Pode me explicar em que local a unidade de controle busca a informação que a ULA precisa?,regras
+716,716,Onde geralmente fica a próxima instrução?,Tenho uma dúvida: em que local geralmente fica a próxima instrução?,regras
+717,717,Como é chamada a memória da CPU?,De que forma é chamada a memória da CPU?,regras
+718,718,Para que servem os registradores?,Gostaria de saber para que servem os registradores?,regras
+719,719,Qual a utilidade da memória?,Pode me explicar qual a utilidade da memória?,regras
+720,720,Onde é feita parte da memória do computador?,Pode me explicar em que local é feita parte da memória do computador?,regras
+721,721,Quantos bits as posições de memória nos computadores modernos armazena?,Você poderia me dizer quantos bits as posições de memória nos computadores modernos armazena?,regras
+722,722,Quantos números um byte representa?,Tenho uma dúvida: quantos números um byte representa?,regras
+723,723,Quais números um byte representa?,Pode me explicar quais números um byte representa?,regras
+724,724,Como podemos armazenar números maiores na memória?,De que forma podemos armazenar números maiores na memória?,regras
+725,725,Quantos bytes em sequência geralmente são utilizados para armazenar números maiores?,Pode me explicar quantos bytes em sequência geralmente são utilizados para armazenar números maiores?,regras
+726,726,Como é dividida a memória do computador?,Gostaria de saber de que forma é dividida a memória do computador?,regras
+727,727,O que são dispositivos de entrada e saída?,Pode me explicar o que são dispositivos de entrada e saída?,regras
+728,728,Quais são os dispositivos de entrada mais comuns em computadores pessoais modernos?,Você poderia me dizer quais são os dispositivos de entrada mais comuns em computadores pessoais modernos?,regras
+729,729,Quantas fases o processamento de dados de um sistema de computadores digital possui?,Gostaria de saber quantas fases o processamento de dados de um sistema de computadores digital possui?,regras
+730,730,Como os dispositivos da placa-mãe são conectados?,De que forma os dispositivos da placa-mãe são conectados?,regras
+731,731,Quais tipos de interface o barramento pode utilizar?,Tenho uma dúvida: quais tipos de interface o barramento pode utilizar?,regras
+732,732,Para que serve a fonte de energia?,Você poderia me dizer para que serve a fonte de energia?,regras
+733,733,Qual a principal característica dos computadores de hoje em dia?,Pode me explicar qual a principal característica dos computadores de hoje em dia?,regras
+734,734,O que distingue o computador de outras máquinas?,Você poderia me dizer o que distingue o computador de outras máquinas?,regras
+735,735,Como são representadas as instruções no computador?,De que forma são representadas as instruções no computador?,regras
+736,736,O que é linguagem de máquina?,Gostaria de saber o que significa linguagem de máquina?,regras
+737,737,Como a linguagem de programação é traduzida para a linguagem de máquina?,Gostaria de saber de que forma a linguagem de programação é traduzida para a linguagem de máquina?,regras
+738,738,Qual linguagem de programação é parecida com a linguagem de máquina?,Você poderia me dizer qual linguagem de programação é parecida com a linguagem de máquina?,regras
+739,739,Em que o prolog é baseado?,Pode me explicar em que o prolog é baseado?,regras
+740,740,O que são programas?,Tenho uma dúvida: o que são programas?,regras
+741,741,Quem executa os programas?,Tenho uma dúvida: quem executa os programas?,regras
+742,742,Quantas instruções dos programas de computador possuem?,Pode me explicar quantas instruções dos programas de computador possuem?,regras
+743,743,Como as instruções geralmente são executadas?,De que forma as instruções geralmente são executadas?,regras
+744,744,Quem escreve as instruções para o computador?,Tenho uma dúvida: quem escreve as instruções para o computador?,regras
+745,745,Por quem as instruções escritas podem ser utilizadas?,Pode me explicar por quem as instruções escritas podem ser utilizadas?,regras
+746,746,Como a CPU executa as instruções de um programa?,De que forma a CPU executa as instruções de um programa?,regras
+747,747,O que o compartilhamento de tempo da CPU gera?,Pode me explicar o que o compartilhamento de tempo da CPU gera?,regras
+748,748,Por quem geralmente é prestado o estágio?,Você poderia me dizer por quem geralmente é prestado o estágio?,regras
+749,749,Onde o estágio pode ser prestado?,Em que local o estágio pode ser prestado?,regras
+750,750,Qual o objetivo do estágio?,Gostaria de saber qual o objetivo do estágio?,regras
+751,751,Quem celebra o contrato do estágio?,Tenho uma dúvida: quem celebra o contrato do estágio?,regras
+752,752,Pelo que a instituição de ensino zela com a interveniência da celebração do contrato?,Gostaria de saber pelo que a instituição de ensino zela com a interveniência da celebração do contrato?,regras
+753,753,Qual a função do estágio?,Você poderia me dizer qual a função do estágio?,regras
+754,754,O que o estágio possibilita?,Pode me explicar o que o estágio possibilita?,regras
+755,755,Qual lei rege o estágio de estudantes na lei brasileira?,Você poderia me dizer qual lei rege o estágio de estudantes na lei brasileira?,regras
+756,756,Quantos dias remunerados o estagiário possui de recesso?,Você poderia me dizer quantos dias remunerados o estagiário possui de recesso?,regras
+757,757,Após quantos anos de estágio o estagiário tem direito a recesso remunerado?,Pode me explicar após quantos anos de estágio o estagiário tem direito a recesso remunerado?,regras
+758,758,Qual o objetivo do contrato de estágio?,Gostaria de saber qual o objetivo do contrato de estágio?,regras
+759,759,Por que a contratação de estágio tem sofrido críticas?,Por qual motivo a contratação de estágio tem sofrido críticas?,regras
+760,760,Quando haverá transmutação da espécie para a de vínculo empregatício?,Em que data haverá transmutação da espécie para a de vínculo empregatício?,regras
+761,761,Como é chamada a lei 11.788/2008?,Você poderia me dizer de que forma é chamada a lei 11.788/2008?,regras
+762,762,Quantas horas diárias de estágio são garantidas para estudantes de educação especial?,Tenho uma dúvida: quantas horas diárias de estágio são garantidas para estudantes de educação especial?,regras
+763,763,Quantas horas semanais são garantidas para estudantes do ensino superior?,Tenho uma dúvida: quantas horas semanais são garantidas para estudantes do ensino superior?,regras
+764,764,O que é monografia?,Gostaria de saber o que significa monografia?,regras
+765,765,Quantas pessoas geralmente escrevem a monografia?,Gostaria de saber quantas pessoas geralmente escrevem a monografia?,regras
+766,766,Qual o principal tipo de texto científico?,Pode me explicar qual o principal tipo de texto científico?,regras
+767,767,Qual tipo de estudo é geralmente feito em uma monografia?,Gostaria de saber qual tipo de estudo é geralmente feito em uma monografia?,regras
+768,768,Qual geralmente é a base de uma monografia?,Gostaria de saber qual geralmente é a base de uma monografia?,regras
+769,769,O que a monografia visa?,Gostaria de saber o que a monografia visa?,regras
+770,770,Em que a monografia é usada?,Você poderia me dizer em que a monografia é usada?,regras
+771,771,O que é a monografia segundo o dicionário Aurélio?,O que significa a monografia segundo o dicionário Aurélio?,regras
+772,772,O que as inúmeras regras da monografia visam?,Pode me explicar o que as inúmeras regras da monografia visam?,regras
+773,773,A monografia é construída a partir do quê?,Gostaria de saber a monografia é construída a partir do quê?,regras
+774,774,O que pode ensinar um professor?,Pode me explicar o que pode ensinar um professor?,regras
+775,775,O que um professor precisa para exercer a profissão?,Gostaria de saber o que um professor precisa para exercer a profissão?,regras
+776,776,Por que é necessário que um professor tenha qualificações acadêmicas e pedagógicas?,Tenho uma dúvida: por qual motivo é necessário que um professor tenha qualificações acadêmicas e pedagógicas?,regras
+777,777,Qual obra alertava para a importância do papel do professor na formação do cidadão?,Pode me explicar qual obra alertava para a importância do papel do professor na formação do cidadão?,regras
+778,778,Qual o dia mundial dos professores?,Tenho uma dúvida: qual o dia mundial dos professores?,regras
+779,779,Quem é profissional que ministra aulas ou cursos em todos os níveis educacionais no Brasil?,Quem seria profissional que ministra aulas ou cursos em todos os níveis educacionais no Brasil?,regras
+780,780,Quais são os níveis educacionais?,Pode me explicar quais são os níveis educacionais?,regras
+781,781,Pelo que é responsável o ministério da educação em Portugal?,Tenho uma dúvida: pelo que é responsável o ministério da educação em Portugal?,regras
+782,782,Qual a maior federação sindical docente de Portugal?,Gostaria de saber qual a maior federação sindical docente de Portugal?,regras
+783,783,A quem é reservado o título de professor no Estados Unidos?,Você poderia me dizer a quem é reservado o título de professor no Estados Unidos?,regras
+784,784,Onde uma pessoa deve ministrar aula para ser considerada professor nos Estados Unidos?,Tenho uma dúvida: em que local uma pessoa deve ministrar aula para ser considerada professor nos Estados Unidos?,regras
+785,785,Como são chamados os professores de ensino fundamental ou médio nos EUA?,De que forma são chamados os professores de ensino fundamental ou médio nos EUA?,regras
+786,786,Qual a principal atividade dos professores nos EUA?,Tenho uma dúvida: qual a principal atividade dos professores nos EUA?,regras
+787,787,Qual o grau acadêmico exigido para o ingresso na carreira de professor?,Pode me explicar qual o grau acadêmico exigido para o ingresso na carreira de professor?,regras
+788,788,Qual professores possuem uma cátedra pessoal?,Tenho uma dúvida: qual professores possuem uma cátedra pessoal?,regras
+789,789,Como é chamado o iniciante na carreira acadêmica nas universidades britânicas?,Tenho uma dúvida: de que forma é chamado o iniciante na carreira acadêmica nas universidades britânicas?,regras
+790,790,O que os professors no Reino Unido geralmente são?,Gostaria de saber o que os professors no Reino Unido geralmente são?,regras
+791,791,Lecturers são equivalentes ao que nos EUA?,Pode me explicar lecturers são equivalentes ao que nos EUA?,regras
+792,792,Qual a exigência para a promoção ao nível de professor na Alemanha?,Pode me explicar qual a exigência para a promoção ao nível de professor na Alemanha?,regras
+793,793,O que é necessário para que um indivíduo se qualifique para obter a habilitação de professor nos países europeus?,Pode me explicar o que significa necessário para que um indivíduo se qualifique para obter a habilitação de professor nos países europeus?,regras
+794,794,Pelo que passam os membros do corpo docente antes de serem designados Maître de conférences?,Tenho uma dúvida: pelo que passam os membros do corpo docente antes de serem designados Maître de conférences?,regras
+795,795,Junior professor é equivalente ao que nos EUA?,Tenho uma dúvida: junior professor é equivalente ao que nos EUA?,regras
+796,796,Quando foi implantado o curso de Ciência da Computação na UFMS?,Em que data foi implantado o curso de Ciência da Computação na UFMS?,regras
+797,797,Quem foram os pioneiros da ciência da computação na UFMS?,Tenho uma dúvida: quem foram os pioneiros da ciência da computação na UFMS?,regras
+798,798,O que ocorreu com a implantação do curso?,Você poderia me dizer o que ocorreu com a implantação do curso?,regras
+799,799,Quando o DCT da UFMS foi criado?,Em que data o DCT da UFMS foi criado?,regras
+800,800,O que foi criado com a subdivisão do Departamento de Matemática da UFMS?,Pode me explicar o que foi criado com a subdivisão do Departamento de Matemática da UFMS?,regras
+801,801,Quando foi criado o curso de Análise de Sistemas?,Você poderia me dizer em que data foi criado o curso de Análise de Sistemas?,regras
+802,802,Com qual intuito foi criado o curso de Análise de Sistemas?,Pode me explicar com qual intuito foi criado o curso de Análise de Sistemas?,regras
+803,803,Qual a prioridade do curso de Análise de Sistemas?,Tenho uma dúvida: qual a prioridade do curso de Análise de Sistemas?,regras
+804,804,Quando a área de computação foi solidificada na UFMS?,Em que data a área de computação foi solidificada na UFMS?,regras
+805,805,Quem aprovou a criação do Doutorado em Ciência da Computação da UFMS?,Gostaria de saber quem aprovou a criação do Doutorado em Ciência da Computação da UFMS?,regras
+806,806,Quando a primeira turma de Engenharia da Computação entrou?,Em que data a primeira turma de Engenharia da Computação entrou?,regras
+807,807,Há quantas vagas anualmente para cursos de graduação na Facom?,Tenho uma dúvida: há quantas vagas anualmente para cursos de graduação na Facom?,regras
+808,808,Qual a ênfase do mestrado profissional em computação aplicada?,Gostaria de saber qual a ênfase do mestrado profissional em computação aplicada?,regras
+809,809,Com quem a Facom possui parceria para atender à necessidade regional de formação de recursos humanos na área de computação aplicada?,Gostaria de saber com quem a Facom possui parceria para atender à necessidade regional de formação de recursos humanos na área de computação aplicada?,regras
+810,810,Por que a FACOM mantém parceria com diversas empresas?,Por qual motivo a FACOM mantém parceria com diversas empresas?,regras
+811,811,Por quem é administrado o POP da RNP em Mato Grosso do Sul?,Gostaria de saber por quem é administrado o POP da RNP em Mato Grosso do Sul?,regras
+812,812,Onde é sediado o POP da RNP em Mato Grosso do Sul?,Em que local é sediado o POP da RNP em Mato Grosso do Sul?,regras
+813,813,O que é a Redecomep?,O que significa a Redecomep?,regras
+814,814,Qual o objetivo do Redecomep?,Você poderia me dizer qual o objetivo do Redecomep?,regras
+815,815,Quais atividades estão inclusas nas atividades complementares?,Tenho uma dúvida: quais atividades estão inclusas nas atividades complementares?,regras
+816,816,Qual a carga horária das atividades complementares?,Pode me explicar qual a carga horária das atividades complementares?,regras
+817,817,Em qual semestre as atividades complementares podem ser feitas?,Você poderia me dizer em qual semestre as atividades complementares podem ser feitas?,regras
+818,818,Quais tipos de eventos científicos podem ser utilizados para integralização da carga horária das atividades complementares?,Tenho uma dúvida: quais tipos de eventos científicos podem ser utilizados para integralização da carga horária das atividades complementares?,regras
+819,819,O que deve conter no certificado de participação em eventos científicos?,Gostaria de saber o que deve conter no certificado de participação em eventos científicos?,regras
+820,820,Como deve ser comprovada a monitoria de ensino?,Tenho uma dúvida: de que forma deve ser comprovada a monitoria de ensino?,regras
+821,821,Quem emite a declaração de realização de monitoria?,Tenho uma dúvida: quem emite a declaração de realização de monitoria?,regras
+822,822,Onde deve constar a carga horária para comprovação da realização da atividade?,Em que local deve constar a carga horária para comprovação da realização da atividade?,regras
+823,823,Qual a carga horária para publicação de trabalhos?,Gostaria de saber qual a carga horária para publicação de trabalhos?,regras
+824,824,Como é computada a carga horária de participação em órgãos colegiados?,Tenho uma dúvida: de que forma é computada a carga horária de participação em órgãos colegiados?,regras
+825,825,Quantas horas conta cada reunião de participação em órgãos colegiados?,Tenho uma dúvida: quantas horas conta cada reunião de participação em órgãos colegiados?,regras
+826,826,Quanto do questionário deve ser respondido para que a carga horária de resposta ao questionário do estudante da Comissão Própria de Avaliação da UFMS seja válida?,Gostaria de saber quanto do questionário deve ser respondido para que a carga horária de resposta ao questionário do estudante da Comissão Própria de Avaliação da UFMS seja válida?,regras
+827,827,Como deve ser feito o pedido de aproveitamento das atividades complementares?,Pode me explicar de que forma deve ser feito o pedido de aproveitamento das atividades complementares?,regras
+828,828,Onde deve ser entregue o pedido de aproveitamento das atividades complementares?,Em que local deve ser entregue o pedido de aproveitamento das atividades complementares?,regras
+829,829,O que deve ser anexado ao pedido de aproveitamento das atividades complementares?,Tenho uma dúvida: o que deve ser anexado ao pedido de aproveitamento das atividades complementares?,regras
+830,830,Quando devem ser encaminhados os pedidos de aproveitamento de atividades complementares?,Em que data devem ser encaminhados os pedidos de aproveitamento de atividades complementares?,regras
+831,831,É necessário que a cópia dos documentos comprobatórios seja autenticada?,Tenho uma dúvida: é necessário que a cópia dos documentos comprobatórios seja autenticada?,regras
+832,832,O que deve ser feito para que a carga horária das atividades complementares sejam computadas?,Você poderia me dizer o que deve ser feito para que a carga horária das atividades complementares sejam computadas?,regras
+833,833,Quais os possíveis resultados finais para as atividades complementares?,Pode me explicar quais os possíveis resultados finais para as atividades complementares?,regras
+834,834,Atividades complementares não previstas no edital podem ser computadas?,Você poderia me dizer atividades complementares não previstas no edital podem ser computadas?,regras
+835,835,o que o acadêmico deve preencher?,Gostaria de saber o que o acadêmico deve preencher?,regras
+836,836,onde deve constar o conteúdo a ser avaliado?,Em que local deve constar o conteúdo a ser avaliado?,regras
+837,837,por quantos docentes deve ser composta a banca examinadora?,Gostaria de saber por quantos docentes deve ser composta a banca examinadora?,regras
+838,838,qual a nota mínima para o acadêmico que requisitou abreviação de curso ser aprovado?,Pode me explicar qual a nota mínima para o acadêmico que requisitou abreviação de curso ser aprovado?,regras
+839,839,qual o limite de dias para o acadêmico que requisitou abreviação de curso ser informado do conteúdo?,Tenho uma dúvida: qual o limite de dias para o acadêmico que requisitou abreviação de curso ser informado do conteúdo?,regras
+840,840,quem deve fazer o registro no siscad?,Você poderia me dizer quem deve fazer o registro no siscad?,regras
+841,841,quem dá a nota final ao acadêmico?,Pode me explicar quem dá a nota final ao acadêmico?,regras
+842,842,até quando o acadêmico deverá frequentar regularmente as disciplinas após solicitar dispensa por abreviação de curso?,Você poderia me dizer até quando o acadêmico deverá frequentar regularmente as disciplinas após solicitar dispensa por abreviação de curso?,regras
+843,843,por quem o pedido de avaliação é analisado?,Tenho uma dúvida: por quem o pedido de avaliação é analisado?,regras
+844,844,quais as condições para solicitar dispensa para fins de abreviação de curso?,Você poderia me dizer quais as condições para solicitar dispensa para fins de abreviação de curso?,regras
+845,845,"na solicitação de abreviação de curso, quais disciplinas o acadêmico não pode solicitar dispensa?","Pode me explicar na solicitação de abreviação de curso, quais disciplinas o acadêmico não pode solicitar dispensa?",regras
+846,846,o que o acadêmico pode solicitar caso este apresente extraordinário rendimento acadêmico?,Tenho uma dúvida: o que o acadêmico pode solicitar caso este apresente extraordinário rendimento acadêmico?,regras
+847,847,onde o acadêmico deve requisitar dispensa por extraordinário rendimento acadêmico?,Em que local o acadêmico deve requisitar dispensa por extraordinário rendimento acadêmico?,regras
+848,848,quem avaliará a proposta para projeto pedagógico de curso?,Tenho uma dúvida: quem avaliará a proposta para projeto pedagógico de curso?,regras
+849,849,como é realizada a seleção de alunos para uma disciplina cujo número de inscritos exceda o número de vagas?,De que forma é realizada a seleção de alunos para uma disciplina cujo número de inscritos exceda o número de vagas?,regras
+850,850,onde é realizada a matrícula em disciplinas obrigatórias?,Em que local é realizada a matrícula em disciplinas obrigatórias?,regras
+851,851,onde está definido o prazo para renovação de matrícula?,Em que local está definido o prazo para renovação de matrícula?,regras
+852,852,o que acontece com o acadêmico com vínculo trancado em caso de não renovação de sua matrícula no semestre seguinte?,Você poderia me dizer o que acontece com o acadêmico com vínculo trancado em caso de não renovação de sua matrícula no semestre seguinte?,regras
+853,853,como deve ser distribuidas as disciplinas que o acadêmico está apto a cursar?,De que forma deve ser distribuidas as disciplinas que o acadêmico está apto a cursar?,regras
+854,854,o que deve constar no formulário de inscrição?,Pode me explicar o que deve constar no formulário de inscrição?,regras
+855,855,o que o acadêmico deve preencher na fase de inscrição?,Você poderia me dizer o que o acadêmico deve preencher na fase de inscrição?,regras
+856,856,quais incisos os acadêmicos deve cumprir?,Tenho uma dúvida: quais incisos os acadêmicos deve cumprir?,regras
+857,857,quais são as fases da renovação de matrícula?,Gostaria de saber quais são as fases da renovação de matrícula?,regras
+858,858,a partir de quando o semestre de posicionamento é contado?,Você poderia me dizer a partir de quando o semestre de posicionamento é contado?,regras
+859,859,qual ordem a distribuição das vagas disponíveis deve seguir?,Pode me explicar qual ordem a distribuição das vagas disponíveis deve seguir?,regras
+860,860,quem define o semestre de posicionamento?,Tenho uma dúvida: quem define o semestre de posicionamento?,regras
+861,861,o que os membros do nde devem assegurar?,Pode me explicar o que os membros do nde devem assegurar?,regras
+862,862,por meio de quem as instituições de ensino superior devem definir as atribuições e os critérios de constituição do nde?,Você poderia me dizer por meio de quem as instituições de ensino superior devem definir as atribuições e os critérios de constituição do nde?,regras
+863,863,quais os critérios de constituição do nde?,Gostaria de saber quais os critérios de constituição do nde?,regras
+864,864,quantos dos membros do nde devem possuir titulação acadêmica obtidas em programas de pósgraduação?,Você poderia me dizer quantos dos membros do nde devem possuir titulação acadêmica obtidas em programas de pósgraduação?,regras
+865,865,o que os membros do nde devem exercer?,Você poderia me dizer o que os membros do nde devem exercer?,regras
+866,866,o que é nde?,Pode me explicar o que significa nde?,regras
+867,867,quais são as atribuições acadêmicas do nde?,Você poderia me dizer quais são as atribuições acadêmicas do nde?,regras
+868,868,qual a constituição do núcleo docente estruturante (nde)?,Você poderia me dizer qual a constituição do núcleo docente estruturante (nde)?,regras
+869,869,o que deve o núcleo docente estruturante zelar?,Gostaria de saber o que deve o núcleo docente estruturante zelar?,regras
+870,870,como deve ser elaborado o projeto pedagógico?,De que forma deve ser elaborado o projeto pedagógico?,regras
+871,871,como fica a componente curricular não disciplinar no siscad?,Pode me explicar de que forma fica a componente curricular não disciplinar no siscad?,regras
+872,872,quais são as componentes curriculares não disciplinares no projeto pedagógico de um curso de gradução?,Tenho uma dúvida: quais são as componentes curriculares não disciplinares no projeto pedagógico de um curso de gradução?,regras
+873,873,quem avalia a solicitação de regime de exercícios domiciliares?,Pode me explicar quem avalia a solicitação de regime de exercícios domiciliares?,regras
+874,874,o que é regime de exercícios domiciliares?,O que significa regime de exercícios domiciliares?,regras
+875,875,onde entrego o requerimento?,Em que local entrego o requerimento?,regras
+876,876,quais são as atividades para o regime de exercícios domiciliares?,Pode me explicar quais são as atividades para o regime de exercícios domiciliares?,regras
+877,877,o que acontece com a grade curricular do curso para alunos veteranos quando a mesma é alterada pelo orgão competente?,Você poderia me dizer o que acontece com a grade curricular do curso para alunos veteranos quando a mesma é alterada pelo orgão competente?,regras
+878,878,quantas vezes posso solicitar aproveitamento de estudos?,Pode me explicar quantas vezes posso solicitar aproveitamento de estudos?,regras
+879,879,o que deverá conter o plano de estudos?,Pode me explicar o que deverá conter o plano de estudos?,regras
+880,880,por quem será aprovado o plano de estudos?,Tenho uma dúvida: por quem será aprovado o plano de estudos?,regras
+881,881,quem é responsável pela apuração de atitudes inadequadas de alunos e aplicação de medidas corretivas?,Tenho uma dúvida: quem seria responsável pela apuração de atitudes inadequadas de alunos e aplicação de medidas corretivas?,regras
+882,882,quem compôe a comissão de sindicância?,Gostaria de saber quem compôe a comissão de sindicância?,regras
+883,883,o que compete ao reitor?,Pode me explicar o que compete ao reitor?,regras
+884,884,a aprovação nas disciplinas depende do que?,Pode me explicar a aprovação nas disciplinas depende do que?,regras
+885,885,qual o número mínimo de alunos para se ter uma disciplina regular?,Gostaria de saber qual o número mínimo de alunos para se ter uma disciplina regular?,regras
+886,886,quem é responsável pela verificação do cumprimento das atividades complementares?,Quem seria responsável pela verificação do cumprimento das atividades complementares?,regras
+887,887,qual a frequência mínima exigida para aprovação em uma disciplina?,Você poderia me dizer qual a frequência mínima exigida para aprovação em uma disciplina?,regras
+888,888,como o acadêmico solicita revisão de avaliação de disciplina?,De que forma o acadêmico solicita revisão de avaliação de disciplina?,regras
+889,889,como é organizada a estruta curricular para acadêmicos ingressantes com aproveitamento de crédito ou disciplinas?,Tenho uma dúvida: de que forma é organizada a estruta curricular para acadêmicos ingressantes com aproveitamento de crédito ou disciplinas?,regras
+890,890,como o aluno deve solicitar a revisão de sua frequência em uma disciplina?,Tenho uma dúvida: de que forma o aluno deve solicitar a revisão de sua frequência em uma disciplina?,regras
+891,891,em quantas discplinas o acadêmico poderá inscrever-se durante o período letivo especial?,Gostaria de saber em quantas discplinas o acadêmico poderá inscrever-se durante o período letivo especial?,regras
+892,892,qual o período maximo de duração do trancamento?,Você poderia me dizer qual o período maximo de duração do trancamento?,regras
+893,893,como faço para não perder o vínculo acadêmico?,De que forma faço para não perder o vínculo acadêmico?,regras
+894,894,qual a carga horária mínima do encontro presencial?,Pode me explicar qual a carga horária mínima do encontro presencial?,regras
+895,895,de quando é a resolução no 401?,Você poderia me dizer de quando é a resolução no 401?,regras
+896,896,o que a resolução no 401 estabelece?,Gostaria de saber o que a resolução no 401 estabelece?,regras
+897,897,existe lei sobre a transferência compulsória?,Você poderia me dizer existe lei sobre a transferência compulsória?,regras
