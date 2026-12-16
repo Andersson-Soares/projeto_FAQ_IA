@@ -1,0 +1,44 @@
+abordagem,id_top1_incorreto,pergunta_top1_incorreta,frequencia
+TF-IDF,174,Quais as fases de renovação de matrícula?,1
+TF-IDF,191,Do que a aprovação nas disciplinas depende?,1
+TF-IDF,206,Para quem ocorre a renovação de matrícula?,1
+TF-IDF,451,Onde a primeira turma de engenheiros de computação se iniciou?,1
+Word2Vec IDF,878,quantas vezes posso solicitar aproveitamento de estudos?,15
+Word2Vec IDF,682,Qual é o nome dado à máquina que calcula polinômios por meio de diferenças?,4
+Word2Vec IDF,534,O que significa R & D?,3
+Word2Vec IDF,840,quem deve fazer o registro no siscad?,3
+Word2Vec IDF,83,Quando o termo máquina computacional perdeu espaço para o termo computador?,2
+Word2Vec IDF,493,Como é a forma mais adequada de dizer o que é uma metodologia?,2
+Word2Vec IDF,89,O que deve haver para que um cálculo possa ser realizado por um algoritmo sendo executado em um computador?,1
+Word2Vec IDF,191,Do que a aprovação nas disciplinas depende?,1
+Word2Vec IDF,206,Para quem ocorre a renovação de matrícula?,1
+Word2Vec IDF,237,Quem deve identificar e registrar o motivo da ausência de renovação de matrícula sem justificativa?,1
+Word2Vec IDF,441,Como o curso de engenharia de sistemas e computação passará a se chamar?,1
+Word2Vec IDF,571,Quais definições conseguem determinar a expressão TI?,1
+Word2Vec IDF,588,O que pode acontecer caso uma empresa possua mais uma porta para o mundo aberta?,1
+Word2Vec IDF,590,Por que é importante ressaltar os problemas que a tecnologia traz para as empresas?,1
+Word2Vec IDF,645,O que o acadêmico deve fazer em casos de atividades práticas em regime de exercícios domiciliares?,1
+Word2Vec IDF,648,De quando é a resolução nº 342?,1
+Word2Vec IDF,719,Qual a utilidade da memória?,1
+Word2Vec IDF,737,Como a linguagem de programação é traduzida para a linguagem de máquina?,1
+Word2Vec IDF,749,Onde o estágio pode ser prestado?,1
+Word2Vec IDF,774,O que pode ensinar um professor?,1
+Word2Vec Mean,840,quem deve fazer o registro no siscad?,5
+Word2Vec Mean,534,O que significa R & D?,4
+Word2Vec Mean,271,O que quer dizer quando um professor opta por avaliar a sua matéria através de seminários ao invés de provas?,2
+Word2Vec Mean,32,Qual o objetivo do POSCOMP?,1
+Word2Vec Mean,83,Quando o termo máquina computacional perdeu espaço para o termo computador?,1
+Word2Vec Mean,89,O que deve haver para que um cálculo possa ser realizado por um algoritmo sendo executado em um computador?,1
+Word2Vec Mean,174,Quais as fases de renovação de matrícula?,1
+Word2Vec Mean,175,O que deve ser respeitado na inscrição das disciplinas?,1
+Word2Vec Mean,191,Do que a aprovação nas disciplinas depende?,1
+Word2Vec Mean,206,Para quem ocorre a renovação de matrícula?,1
+Word2Vec Mean,237,Quem deve identificar e registrar o motivo da ausência de renovação de matrícula sem justificativa?,1
+Word2Vec Mean,325,Qual é a utilidade dos cursos de pós-graduação profissionais para a sociedade?,1
+Word2Vec Mean,588,O que pode acontecer caso uma empresa possua mais uma porta para o mundo aberta?,1
+Word2Vec Mean,612,Para quem foi criado os programas de “consciencialização gerencial”?,1
+Word2Vec Mean,648,De quando é a resolução nº 342?,1
+Word2Vec Mean,682,Qual é o nome dado à máquina que calcula polinômios por meio de diferenças?,1
+Word2Vec Mean,685,Em que a máquina de Hollerith foi utilizada?,1
+Word2Vec Mean,737,Como a linguagem de programação é traduzida para a linguagem de máquina?,1
+Word2Vec Mean,878,quantas vezes posso solicitar aproveitamento de estudos?,1

@@ -1,0 +1,45 @@
+{
+    "python": "3.12.8",
+    "sistema_operacional": "Windows-11-10.0.26100-SP0",
+    "processador": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.10.0",
+    "threads_bibliotecas_numericas": 1,
+    "modelo": "NILC Word2Vec Skip-gram 100d",
+    "dimensionalidade": 100,
+    "vocabulario_word2vec": 929606,
+    "carregamento_word2vec_ms": 1239.2313005402684,
+    "backend": "nltk",
+    "remover_acentos": false,
+    "lematizar": false,
+    "stopwords_preservadas": [
+        "não",
+        "nem",
+        "sem",
+        "como",
+        "quando",
+        "onde",
+        "qual",
+        "quais",
+        "quem",
+        "quanto",
+        "quantos",
+        "quanta",
+        "quantas"
+    ],
+    "repeticoes": 5,
+    "warmup": 20,
+    "seed": 42,
+    "k_values": [
+        1,
+        3,
+        5
+    ],
+    "k_mrr": 10,
+    "k_busca": 10,
+    "ids_equivalentes": [
+        622,
+        874
+    ]
+}

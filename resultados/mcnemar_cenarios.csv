@@ -1,0 +1,4 @@
+﻿abordagem,n_consultas,ambos_corretos,apenas_a,apenas_b,ambos_incorretos,p_valor,p_valor_bonferroni,significativo_5pct
+TF-IDF,100,26,73,0,1,2.117582368135751e-22,6.352747104407253e-22,True
+Word2Vec Mean,100,36,64,0,0,1.0842021724855044e-19,3.2526065174565133e-19,True
+Word2Vec IDF,100,35,64,0,1,1.0842021724855044e-19,3.2526065174565133e-19,True

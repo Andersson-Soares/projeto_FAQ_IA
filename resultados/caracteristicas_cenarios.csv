@@ -1,0 +1,201 @@
+﻿cenario,id_amostra,id_faq,pergunta_original,pergunta_alternativa,jaccard,preservacao_lexical,n_tokens_original,n_tokens_alternativa,n_tokens_oov,taxa_oov,tokens_oov,consulta_vazia,consulta_totalmente_oov
+A_regras,1,23,Onde se localiza a CBC?,Em que local se localiza a CBC?,0.5,0.6666666666666666,3,3,0,0.0,[],0,0
+A_regras,2,30,Onde o POSCOMP é aplicado?,Em que local o POSCOMP é aplicado?,0.5,0.6666666666666666,3,3,0,0.0,[],0,0
+A_regras,3,39,O canditado do POSCOMP pode pleitear vaga em quais programas de pós-graduação?,Você poderia me dizer o canditado do POSCOMP pode pleitear vaga em quais programas de pós-graduação?,0.8181818181818182,1.0,9,11,0,0.0,[],0,0
+A_regras,4,44,Para quem é informado o resultado do exame?,Você poderia me dizer para quem é informado o resultado do exame?,0.6666666666666666,1.0,4,6,0,0.0,[],0,0
+A_regras,5,63,Quem inventou o logaritmo?,Gostaria de saber quem inventou o logaritmo?,0.6,1.0,3,5,0,0.0,[],0,0
+A_regras,6,66,Quem foi o primeiro a explicar o uso do 0?,Pode me explicar quem foi o primeiro a explicar o uso do 0?,0.8333333333333334,1.0,5,7,0,0.0,[],0,0
+A_regras,7,67,Quem foi responsável pela difusão do sistema de numeração hindu-arábico no Oriente Médio?,Tenho uma dúvida: quem foi responsável pela difusão do sistema de numeração hindu-arábico no Oriente Médio?,0.9,1.0,9,10,0,0.0,[],0,0
+A_regras,8,70,Quem inventou o sistema de numeração binário?,Pode me explicar quem inventou o sistema de numeração binário?,0.7142857142857143,1.0,5,7,0,0.0,[],0,0
+A_regras,9,72,Quais informações podem ser representadas por uns e zeros?,Pode me explicar quais informações podem ser representadas por uns e zeros?,0.75,1.0,6,8,0,0.0,[],0,0
+A_regras,10,76,Com quem o computador moderno começou a ganhar forma?,Pode me explicar com quem o computador moderno começou a ganhar forma?,0.75,1.0,6,8,0,0.0,[],0,0
+A_regras,11,86,O que mostra o teorema da incompletude?,Gostaria de saber o que mostra o teorema da incompletude?,0.6,1.0,3,5,0,0.0,[],0,0
+A_regras,12,110,Por que a ciência da computação é criticada?,Por qual motivo a ciência da computação é criticada?,0.6,1.0,3,5,0,0.0,[],0,0
+A_regras,13,120,Como o trabalho de conclusão de curso é utilizado?,De que forma o trabalho de conclusão de curso é utilizado?,0.6666666666666666,0.8,5,5,0,0.0,[],0,0
+A_regras,14,136,Onde está prevista a carga horária dos componentes curriculares?,Gostaria de saber em que local está prevista a carga horária dos componentes curriculares?,0.5555555555555556,0.8333333333333334,6,8,0,0.0,[],0,0
+A_regras,15,137,A matriz curricular do curso é composta pelo quê?,Você poderia me dizer a matriz curricular do curso é composta pelo quê?,0.6666666666666666,1.0,4,6,0,0.0,[],0,0
+A_regras,16,141,Ocorre uma interação entre quem nas hora-aula?,Gostaria de saber ocorre uma interação entre quem nas hora-aula?,0.7142857142857143,1.0,5,7,0,0.0,[],0,0
+A_regras,17,165,Qual a finalidade da elaboração do plano de estudos?,Você poderia me dizer qual a finalidade da elaboração do plano de estudos?,0.7142857142857143,1.0,5,7,0,0.0,[],0,0
+A_regras,18,168,Quando os professores podem lançar no Siscad?,Pode me explicar em que data os professores podem lançar no Siscad?,0.5,0.8,5,7,1,0.14285714285714285,"[""siscad""]",0,0
+A_regras,19,174,Quais as fases de renovação de matrícula?,Pode me explicar quais as fases de renovação de matrícula?,0.6666666666666666,1.0,4,6,0,0.0,[],0,0
+A_regras,20,192,Como será verificado o rendimento do acadêmico?,Pode me explicar de que forma será verificado o rendimento do acadêmico?,0.42857142857142855,0.75,4,6,0,0.0,[],0,0
+A_regras,21,196,O que o professor deve consignar ao acadêmico?,Gostaria de saber o que o professor deve consignar ao acadêmico?,0.6666666666666666,1.0,4,6,0,0.0,[],0,0
+A_regras,22,198,Qual deve ser a frequência do acadêmico para que seja aprovado em uma disciplina?,Você poderia me dizer qual deve ser a frequência do acadêmico para que seja aprovado em uma disciplina?,0.75,1.0,6,8,0,0.0,[],0,0
+A_regras,23,204,Quais disciplinas possuem tratamento diferenciado quanto ao processo de verificação de aprendizagem?,Você poderia me dizer quais disciplinas possuem tratamento diferenciado quanto ao processo de verificação de aprendizagem?,0.8181818181818182,1.0,9,11,0,0.0,[],0,0
+A_regras,24,208,Quando a participação do coordenador de curso é indispensável?,Em que data a participação do coordenador de curso é indispensável?,0.6666666666666666,0.8,5,5,0,0.0,[],0,0
+A_regras,25,210,Como é feito o cálculo do posicionamento do discente no curso?,De que forma é feito o cálculo do posicionamento do discente no curso?,0.7142857142857143,0.8333333333333334,6,6,0,0.0,[],0,0
+A_regras,26,211,Quando o período de posicionamento do discente é definido pelo coordenador de curso?,Em que data o período de posicionamento do discente é definido pelo coordenador de curso?,0.75,0.8571428571428571,7,7,0,0.0,[],0,0
+A_regras,27,215,O que o discente deve fazer na seleção de disciplinas on-line?,Tenho uma dúvida: o que o discente deve fazer na seleção de disciplinas on-line?,0.875,1.0,7,8,0,0.0,[],0,0
+A_regras,28,227,Qual o critério de desempate caso o número de inscritos em uma turma seja maior que o de vagas?,Gostaria de saber qual o critério de desempate caso o número de inscritos em uma turma seja maior que o de vagas?,0.8181818181818182,1.0,9,11,0,0.0,[],0,0
+A_regras,29,235,O que a Secretaria Acadêmica proíbe durante a etapa de validação de matrículas?,Tenho uma dúvida: o que a Secretaria Acadêmica proíbe durante a etapa de validação de matrículas?,0.875,1.0,7,8,0,0.0,[],0,0
+A_regras,30,244,Qual lei alterou a lei da criação da fundação?,Tenho uma dúvida: qual lei alterou a lei da criação da fundação?,0.8333333333333334,1.0,6,7,0,0.0,[],0,0
+A_regras,31,254,Por que países mais avançados em ciência hoje colem bons frutos nessa área?,Pode me explicar por qual motivo países mais avançados em ciência hoje colem bons frutos nessa área?,0.6923076923076923,1.0,9,13,0,0.0,[],0,0
+A_regras,32,259,Quantos consultores ad hoc consultaram os projetos?,Tenho uma dúvida: quantos consultores ad hoc consultaram os projetos?,0.8571428571428571,1.0,6,7,0,0.0,[],0,0
+A_regras,33,265,O ensino superior é composto por quais cursos?,Você poderia me dizer o ensino superior é composto por quais cursos?,0.7142857142857143,1.0,5,7,0,0.0,[],0,0
+A_regras,34,275,Qual a quantidade máxima de horas de atividades complementares que um curso pode ter?,Você poderia me dizer qual a quantidade máxima de horas de atividades complementares que um curso pode ter?,0.8181818181818182,1.0,9,11,0,0.0,[],0,0
+A_regras,35,280,Qual uma semelhança entre o ensino médio e faculdade?,Tenho uma dúvida: qual uma semelhança entre o ensino médio e faculdade?,0.8333333333333334,1.0,5,6,0,0.0,[],0,0
+A_regras,36,281,Qual a ideia da metodologia de auto-aprendizado?,Pode me explicar qual a ideia da metodologia de auto-aprendizado?,0.7142857142857143,1.0,5,7,0,0.0,[],0,0
+A_regras,37,286,Ao que as cotas do estágio devem ser destinadas?,Gostaria de saber ao que as cotas do estágio devem ser destinadas?,0.6666666666666666,1.0,4,6,0,0.0,[],0,0
+A_regras,38,291,Quais alguns exemplos de atividades de extensão?,Pode me explicar quais alguns exemplos de atividades de extensão?,0.7142857142857143,1.0,5,7,0,0.0,[],0,0
+A_regras,39,296,"Por que aprender diversas metodologias, sistemas e análise e outros meios de guiar um estudo é tão importante?","Por qual motivo aprender diversas metodologias, sistemas e análise e outros meios de guiar um estudo é tão importante?",0.8461538461538461,1.0,11,13,0,0.0,[],0,0
+A_regras,40,300,Ao que são direcionados os cursos lato sensu?,Tenho uma dúvida: ao que são direcionados os cursos lato sensu?,0.8,1.0,4,5,0,0.0,[],0,0
+A_regras,41,302,Qual a carga horária máxima dos cursos de aperfeiçoamento lato sensu?,Gostaria de saber qual a carga horária máxima dos cursos de aperfeiçoamento lato sensu?,0.8,1.0,8,10,0,0.0,[],0,0
+A_regras,42,312,Qual a finalidade do mestrado?,Você poderia me dizer qual a finalidade do mestrado?,0.6,1.0,3,5,0,0.0,[],0,0
+A_regras,43,326,Qual era o número de mestrados acadêmicos no Brasil em 2017?,Você poderia me dizer qual era o número de mestrados acadêmicos no Brasil em 2017?,0.75,1.0,6,8,1,0.125,"[""2017""]",0,0
+A_regras,44,327,Qual um dos modelos de pós-graduação do Brasil que se aproximam com o do norte-americano?,Gostaria de saber qual um dos modelos de pós-graduação do Brasil que se aproximam com o do norte-americano?,0.8,1.0,8,10,0,0.0,[],0,0
+A_regras,45,331,O candidato deve ter um vinculo efetivo com quem para se matricular sem passar pelo exame de seleção?,Você poderia me dizer o candidato deve ter um vinculo efetivo com quem para se matricular sem passar pelo exame de seleção?,0.8461538461538461,1.0,11,13,0,0.0,[],0,0
+A_regras,46,334,Qual programa do governo oferece bolsas integrais e parciais através da nota do Enem?,Pode me explicar qual programa do governo oferece bolsas integrais e parciais através da nota do Enem?,0.8333333333333334,1.0,10,12,0,0.0,[],0,0
+A_regras,47,342,Quais os possíveis tipos de disciplinas dispensadas?,Tenho uma dúvida: quais os possíveis tipos de disciplinas dispensadas?,0.8333333333333334,1.0,5,6,0,0.0,[],0,0
+A_regras,48,344,Qual valor deve ser utilizado caso a hora-aula convertida não seja inteiro?,Gostaria de saber qual valor deve ser utilizado caso a hora-aula convertida não seja inteiro?,0.8333333333333334,1.0,10,12,0,0.0,[],0,0
+A_regras,49,350,Em qual semestre o acadêmico deve ser enquadrado no caso de existir pré-requisitos que o impeçam de se matricular no semestre mais próximo ao inicial em que apresentar maior carga horária de disciplinas a serem cursadas?,Pode me explicar em qual semestre o acadêmico deve ser enquadrado no caso de existir pré-requisitos que o impeçam de se matricular no semestre mais próximo ao inicial em que apresentar maior carga horária de disciplinas a serem cursadas?,0.9090909090909091,1.0,21,23,0,0.0,[],0,0
+A_regras,50,351,Como deve ser complementada a carga horária faltante em caso de falta de cargha horária para integralização curricular?,De que forma deve ser complementada a carga horária faltante em caso de falta de cargha horária para integralização curricular?,0.8333333333333334,0.9090909090909091,12,12,1,0.08333333333333333,"[""cargha""]",0,0
+A_regras,51,361,O que Eduba ensinava?,Você poderia me dizer o que Eduba ensinava?,0.5,1.0,2,4,1,0.25,"[""eduba""]",0,0
+A_regras,52,362,Quando foram fundadas as universidades mais próximas do conceito moderno?,Pode me explicar em que data foram fundadas as universidades mais próximas do conceito moderno?,0.5555555555555556,0.8333333333333334,6,8,0,0.0,[],0,0
+A_regras,53,363,Quem fundou a academia?,Você poderia me dizer quem fundou a academia?,0.6,1.0,3,5,0,0.0,[],0,0
+A_regras,54,367,Com quantos alunos a universidade de Nalanda contava?,Pode me explicar com quantos alunos a universidade de Nalanda contava?,0.7142857142857143,1.0,5,7,0,0.0,[],0,0
+A_regras,55,375,Onde se estudava direito em 1088 na Itália?,Pode me explicar em que local se estudava direito em 1088 na Itália?,0.5,0.8,5,7,1,0.14285714285714285,"[""1088""]",0,0
+A_regras,56,380,Em quais áreas as universidades públicas possuem autonomia?,Tenho uma dúvida: em quais áreas as universidades públicas possuem autonomia?,0.8571428571428571,1.0,6,7,0,0.0,[],0,0
+A_regras,57,409,O que curso superior em análise e desenvolvimento de sistemas visa?,Você poderia me dizer o que curso superior em análise e desenvolvimento de sistemas visa?,0.75,1.0,6,8,0,0.0,[],0,0
+A_regras,58,425,Quanto o computador representa de todo o sistema de computação do mundo?,Pode me explicar quanto o computador representa de todo o sistema de computação do mundo?,0.7777777777777778,1.0,7,9,0,0.0,[],0,0
+A_regras,59,428,Como surgiu a maioria dos cursos de Engenharia de Computação?,De que forma surgiu a maioria dos cursos de Engenharia de Computação?,0.7142857142857143,0.8333333333333334,6,6,0,0.0,[],0,0
+A_regras,60,446,Em que foi transformado a modalidade do curso de Ciência da Computaçao com ênfase em hardware?,Tenho uma dúvida: em que foi transformado a modalidade do curso de Ciência da Computaçao com ênfase em hardware?,0.875,1.0,7,8,0,0.0,[],0,0
+A_regras,61,448,O que é USP?,O que significa USP?,0.5,1.0,1,2,0,0.0,[],0,0
+A_regras,62,449,Dentro de qual escola foi criado o curso de Engenharia de Computação?,Você poderia me dizer dentro de qual escola foi criado o curso de Engenharia de Computação?,0.7777777777777778,1.0,7,9,0,0.0,[],0,0
+A_regras,63,450,Quando se iniciou a primeira turma de engenheiros de computação?,Em que data se iniciou a primeira turma de engenheiros de computação?,0.7142857142857143,0.8333333333333334,6,6,0,0.0,[],0,0
+A_regras,64,467,Quem é considerado engenheiro de computação no Brasil?,Quem seria considerado engenheiro de computação no Brasil?,1.0,1.0,5,5,0,0.0,[],0,0
+A_regras,65,473,Quando ocorre investimentos na linha de produção da indústra?,Em que data ocorre investimentos na linha de produção da indústra?,0.7142857142857143,0.8333333333333334,6,6,0,0.0,[],0,0
+A_regras,66,495,Onde existe um destaque para a engenharia de software?,Tenho uma dúvida: em que local existe um destaque para a engenharia de software?,0.5714285714285714,0.8,5,6,0,0.0,[],0,0
+A_regras,67,513,Como o Ministério da Educação e Saúde passou a se chamar depois que o governo federal criou o Ministério da Saúde?,Tenho uma dúvida: de que forma o Ministério da Educação e Saúde passou a se chamar depois que o governo federal criou o Ministério da Saúde?,0.7272727272727273,0.8888888888888888,11,12,0,0.0,[],0,0
+A_regras,68,523,O que a máquina de turing utilizava para operar em um ponto da fita de cada vez?,Você poderia me dizer o que a máquina de turing utilizava para operar em um ponto da fita de cada vez?,0.8,1.0,8,10,0,0.0,[],0,0
+A_regras,69,529,O que a pesquisa constrói?,Tenho uma dúvida: o que a pesquisa constrói?,0.6666666666666666,1.0,2,3,0,0.0,[],0,0
+A_regras,70,534,O que significa R & D?,Pode me explicar o que significa R & D?,0.6,1.0,3,5,0,0.0,[],0,0
+A_regras,71,541,Qual o princípio da pesquisa descritiva?,Gostaria de saber qual o princípio da pesquisa descritiva?,0.6666666666666666,1.0,4,6,0,0.0,[],0,0
+A_regras,72,543,Qual um órgão brasileiro que realiza pesquisas descritivas?,Gostaria de saber qual um órgão brasileiro que realiza pesquisas descritivas?,0.75,1.0,6,8,0,0.0,[],0,0
+A_regras,73,576,O que modificou as bibliotecas e os centros de documentação?,Você poderia me dizer o que modificou as bibliotecas e os centros de documentação?,0.6666666666666666,1.0,4,6,0,0.0,[],0,0
+A_regras,74,581,Quem coleta informações sobre os indivíduos?,Gostaria de saber quem coleta informações sobre os indivíduos?,0.7142857142857143,1.0,5,7,0,0.0,[],0,0
+A_regras,75,587,Do que os gestores esquecem com tantos recursos disponíveis?,Gostaria de saber do que os gestores esquecem com tantos recursos disponíveis?,0.7142857142857143,1.0,5,7,0,0.0,[],0,0
+A_regras,76,588,O que pode acontecer caso uma empresa possua mais uma porta para o mundo aberta?,Pode me explicar o que pode acontecer caso uma empresa possua mais uma porta para o mundo aberta?,0.8888888888888888,1.0,8,10,0,0.0,[],0,0
+A_regras,77,596,O que os computadores começaram a se tornar em 1960?,Gostaria de saber o que os computadores começaram a se tornar em 1960?,0.6666666666666666,1.0,4,6,1,0.16666666666666666,"[""1960""]",0,0
+A_regras,78,611,O que liberou o uso da TI nas empresas do mundo todo?,Tenho uma dúvida: o que liberou o uso da TI nas empresas do mundo todo?,0.8571428571428571,1.0,6,7,0,0.0,[],0,0
+A_regras,79,622,O que é regime de exercícios domiciliares?,O que significa regime de exercícios domiciliares?,0.75,1.0,3,4,0,0.0,[],0,0
+A_regras,80,629,Onde deve ser entregue o requerimento para comprovação de afecções?,Em que local deve ser entregue o requerimento para comprovação de afecções?,0.7142857142857143,0.8333333333333334,6,6,0,0.0,[],0,0
+A_regras,81,638,Para quem o professor deve entregar as atividades devolvidas pelo acadêmico?,Você poderia me dizer para quem o professor deve entregar as atividades devolvidas pelo acadêmico?,0.7777777777777778,1.0,7,9,0,0.0,[],0,0
+A_regras,82,650,O programa de monitoria é recurso para qual finalidade?,Pode me explicar o programa de monitoria é recurso para qual finalidade?,0.7142857142857143,1.0,5,7,0,0.0,[],0,0
+A_regras,83,656,O que quer dizer Total de Alunos Equivalentes da Graduação?,Gostaria de saber o que quer dizer Total de Alunos Equivalentes da Graduação?,0.75,1.0,6,8,0,0.0,[],0,0
+A_regras,84,662,Qual é a responsabilidade do docente?,Tenho uma dúvida: qual seria a responsabilidade do docente?,0.75,1.0,3,4,0,0.0,[],0,0
+A_regras,85,720,Onde é feita parte da memória do computador?,Pode me explicar em que local é feita parte da memória do computador?,0.5,0.8,5,7,0,0.0,[],0,0
+A_regras,86,728,Quais são os dispositivos de entrada mais comuns em computadores pessoais modernos?,Você poderia me dizer quais são os dispositivos de entrada mais comuns em computadores pessoais modernos?,0.7777777777777778,1.0,7,9,0,0.0,[],0,0
+A_regras,87,734,O que distingue o computador de outras máquinas?,Você poderia me dizer o que distingue o computador de outras máquinas?,0.6666666666666666,1.0,4,6,0,0.0,[],0,0
+A_regras,88,742,Quantas instruções dos programas de computador possuem?,Pode me explicar quantas instruções dos programas de computador possuem?,0.7142857142857143,1.0,5,7,0,0.0,[],0,0
+A_regras,89,743,Como as instruções geralmente são executadas?,De que forma as instruções geralmente são executadas?,0.6,0.75,4,4,0,0.0,[],0,0
+A_regras,90,772,O que as inúmeras regras da monografia visam?,Pode me explicar o que as inúmeras regras da monografia visam?,0.6666666666666666,1.0,4,6,0,0.0,[],0,0
+A_regras,91,798,O que ocorreu com a implantação do curso?,Você poderia me dizer o que ocorreu com a implantação do curso?,0.6,1.0,3,5,0,0.0,[],0,0
+A_regras,92,807,Há quantas vagas anualmente para cursos de graduação na Facom?,Tenho uma dúvida: há quantas vagas anualmente para cursos de graduação na Facom?,0.8571428571428571,1.0,6,7,0,0.0,[],0,0
+A_regras,93,825,Quantas horas conta cada reunião de participação em órgãos colegiados?,Tenho uma dúvida: quantas horas conta cada reunião de participação em órgãos colegiados?,0.8888888888888888,1.0,8,9,0,0.0,[],0,0
+A_regras,94,832,O que deve ser feito para que a carga horária das atividades complementares sejam computadas?,Você poderia me dizer o que deve ser feito para que a carga horária das atividades complementares sejam computadas?,0.7777777777777778,1.0,7,9,0,0.0,[],0,0
+A_regras,95,840,quem deve fazer o registro no siscad?,Você poderia me dizer quem deve fazer o registro no siscad?,0.7142857142857143,1.0,5,7,1,0.14285714285714285,"[""siscad""]",0,0
+A_regras,96,842,até quando o acadêmico deverá frequentar regularmente as disciplinas após solicitar dispensa por abreviação de curso?,Você poderia me dizer até quando o acadêmico deverá frequentar regularmente as disciplinas após solicitar dispensa por abreviação de curso?,0.8461538461538461,1.0,11,13,0,0.0,[],0,0
+A_regras,97,847,onde o acadêmico deve requisitar dispensa por extraordinário rendimento acadêmico?,Em que local o acadêmico deve requisitar dispensa por extraordinário rendimento acadêmico?,0.75,0.8571428571428571,8,8,0,0.0,[],0,0
+A_regras,98,853,como deve ser distribuidas as disciplinas que o acadêmico está apto a cursar?,De que forma deve ser distribuidas as disciplinas que o acadêmico está apto a cursar?,0.75,0.8571428571428571,7,7,0,0.0,[],0,0
+A_regras,99,880,por quem será aprovado o plano de estudos?,Tenho uma dúvida: por quem será aprovado o plano de estudos?,0.8,1.0,4,5,0,0.0,[],0,0
+A_regras,100,893,como faço para não perder o vínculo acadêmico?,De que forma faço para não perder o vínculo acadêmico?,0.7142857142857143,0.8333333333333334,6,6,0,0.0,[],0,0
+B_semantico,1,23,Onde se localiza a CBC?,Em que cidade fica a CBC?,0.2,0.3333333333333333,3,3,0,0.0,[],0,0
+B_semantico,2,30,Onde o POSCOMP é aplicado?,Em que partes do país é possível realizar a prova do POSCOMP?,0.125,0.3333333333333333,3,6,0,0.0,[],0,0
+B_semantico,3,39,O canditado do POSCOMP pode pleitear vaga em quais programas de pós-graduação?,A quais programas de formação pós-graduada alguém que presta o POSCOMP pode concorrer?,0.35714285714285715,0.5555555555555556,9,10,0,0.0,[],0,0
+B_semantico,4,44,Para quem é informado o resultado do exame?,Quem recebe a comunicação com o desempenho obtido no exame?,0.25,0.5,4,6,0,0.0,[],0,0
+B_semantico,5,63,Quem inventou o logaritmo?,A quem se atribui a criação dos logaritmos?,0.16666666666666666,0.3333333333333333,3,4,0,0.0,[],0,0
+B_semantico,6,66,Quem foi o primeiro a explicar o uso do 0?,Quem apresentou pela primeira vez uma explicação sobre a utilização do zero?,0.08333333333333333,0.2,5,8,0,0.0,[],0,0
+B_semantico,7,67,Quem foi responsável pela difusão do sistema de numeração hindu-arábico no Oriente Médio?,A quem se atribui a disseminação da notação numérica hindu-arábica entre os povos do Oriente Médio?,0.26666666666666666,0.4444444444444444,9,10,0,0.0,[],0,0
+B_semantico,8,70,Quem inventou o sistema de numeração binário?,A quem se atribui a criação da representação numérica em base dois?,0.09090909090909091,0.2,5,7,0,0.0,[],0,0
+B_semantico,9,72,Quais informações podem ser representadas por uns e zeros?,Que tipos de dados podem ser codificados em formato binário?,0.09090909090909091,0.16666666666666666,6,6,0,0.0,[],0,0
+B_semantico,10,76,Com quem o computador moderno começou a ganhar forma?,Qual pessoa deu os primeiros passos na concepção dos computadores modernos?,0.0,0.0,6,8,0,0.0,[],0,0
+B_semantico,11,86,O que mostra o teorema da incompletude?,O que se pode concluir a partir do teorema da incompletude?,0.3333333333333333,0.6666666666666666,3,5,0,0.0,[],0,0
+B_semantico,12,110,Por que a ciência da computação é criticada?,Por qual motivo a área de computação recebe críticas?,0.125,0.3333333333333333,3,6,0,0.0,[],0,0
+B_semantico,13,120,Como o trabalho de conclusão de curso é utilizado?,De que maneira se faz uso do TCC?,0.0,0.0,5,4,0,0.0,[],0,0
+B_semantico,14,136,Onde está prevista a carga horária dos componentes curriculares?,Em qual documento do curso se estabelece o número de horas de cada componente curricular?,0.0,0.0,6,9,0,0.0,[],0,0
+B_semantico,15,137,A matriz curricular do curso é composta pelo quê?,Quais elementos integram a estrutura curricular da graduação?,0.1111111111111111,0.25,4,6,0,0.0,[],0,0
+B_semantico,16,141,Ocorre uma interação entre quem nas hora-aula?,Quais pessoas interagem durante uma aula?,0.1111111111111111,0.2,5,5,0,0.0,[],0,0
+B_semantico,17,165,Qual a finalidade da elaboração do plano de estudos?,Para que serve preparar um plano de estudos?,0.2857142857142857,0.4,5,4,0,0.0,[],0,0
+B_semantico,18,168,Quando os professores podem lançar no Siscad?,A partir de que momento o docente está autorizado a efetuar registros no Siscad?,0.09090909090909091,0.2,5,7,1,0.14285714285714285,"[""siscad""]",0,0
+B_semantico,19,174,Quais as fases de renovação de matrícula?,Por quais etapas passa o processo de rematrícula?,0.125,0.25,4,5,0,0.0,[],0,0
+B_semantico,20,192,Como será verificado o rendimento do acadêmico?,De que maneira se avalia o desempenho do estudante?,0.0,0.0,4,4,0,0.0,[],0,0
+B_semantico,21,196,O que o professor deve consignar ao acadêmico?,O que cabe ao docente atribuir ao estudante?,0.0,0.0,4,4,0,0.0,[],0,0
+B_semantico,22,198,Qual deve ser a frequência do acadêmico para que seja aprovado em uma disciplina?,Qual percentual mínimo de presença nas aulas é exigido para passar em uma matéria?,0.07692307692307693,0.16666666666666666,6,8,0,0.0,[],0,0
+B_semantico,23,204,Quais disciplinas possuem tratamento diferenciado quanto ao processo de verificação de aprendizagem?,Em quais componentes curriculares a avaliação da aprendizagem segue regras especiais?,0.13333333333333333,0.2222222222222222,9,8,0,0.0,[],0,0
+B_semantico,24,208,Quando a participação do coordenador de curso é indispensável?,Em que ocasião é essencial o envolvimento da coordenação do curso?,0.1111111111111111,0.2,5,5,0,0.0,[],0,0
+B_semantico,25,210,Como é feito o cálculo do posicionamento do discente no curso?,De que maneira se determina o período em que o aluno está situado na graduação?,0.0,0.0,6,6,0,0.0,[],0,0
+B_semantico,26,211,Quando o período de posicionamento do discente é definido pelo coordenador de curso?,Em que circunstâncias cabe à coordenação determinar a etapa do curso em que o aluno se encontra?,0.07142857142857142,0.14285714285714285,7,8,0,0.0,[],0,0
+B_semantico,27,215,O que o discente deve fazer na seleção de disciplinas on-line?,Que procedimento o aluno precisa realizar para escolher matérias pela internet?,0.0,0.0,7,7,0,0.0,[],0,0
+B_semantico,28,227,Qual o critério de desempate caso o número de inscritos em uma turma seja maior que o de vagas?,"Se houver mais candidatos do que lugares disponíveis numa turma, como se decide quem tem prioridade?",0.0625,0.1111111111111111,9,8,0,0.0,[],0,0
+B_semantico,29,235,O que a Secretaria Acadêmica proíbe durante a etapa de validação de matrículas?,Que alterações na escolha de matérias são vedadas enquanto a Secretaria Acadêmica valida a matrícula?,0.14285714285714285,0.2857142857142857,7,9,0,0.0,[],0,0
+B_semantico,30,244,Qual lei alterou a lei da criação da fundação?,Qual norma modificou a legislação que instituiu a fundação?,0.2222222222222222,0.4,6,6,0,0.0,[],0,0
+B_semantico,31,254,Por que países mais avançados em ciência hoje colem bons frutos nessa área?,A que se deve o sucesso científico atual das nações mais desenvolvidas nesse campo?,0.0,0.0,9,8,0,0.0,[],0,0
+B_semantico,32,259,Quantos consultores ad hoc consultaram os projetos?,Qual foi o número de avaliadores ad hoc encarregados de examinar as propostas?,0.16666666666666666,0.3333333333333333,6,8,0,0.0,[],0,0
+B_semantico,33,265,O ensino superior é composto por quais cursos?,Que tipos de formação compõem a educação superior?,0.1111111111111111,0.2,5,5,0,0.0,[],0,0
+B_semantico,34,275,Qual a quantidade máxima de horas de atividades complementares que um curso pode ter?,Qual é o limite de carga horária que pode ser reservado às atividades complementares na graduação?,0.2857142857142857,0.4444444444444444,9,9,0,0.0,[],0,0
+B_semantico,35,280,Qual uma semelhança entre o ensino médio e faculdade?,Em que aspecto a escola de nível médio e a universidade se parecem?,0.1,0.2,5,6,0,0.0,[],0,0
+B_semantico,36,281,Qual a ideia da metodologia de auto-aprendizado?,Em que consiste a proposta de estudar de maneira autônoma?,0.0,0.0,5,5,0,0.0,[],0,0
+B_semantico,37,286,Ao que as cotas do estágio devem ser destinadas?,Para que tipo de atividade devem ser reservadas as cotas de estágio?,0.42857142857142855,0.75,4,6,0,0.0,[],0,0
+B_semantico,38,291,Quais alguns exemplos de atividades de extensão?,Que ações podem ser citadas como exemplos de extensão universitária?,0.2,0.4,5,7,0,0.0,[],0,0
+B_semantico,39,296,"Por que aprender diversas metodologias, sistemas e análise e outros meios de guiar um estudo é tão importante?",Por que é relevante dominar diferentes métodos e ferramentas de investigação?,0.0,0.0,11,6,0,0.0,[],0,0
+B_semantico,40,300,Ao que são direcionados os cursos lato sensu?,Qual é a finalidade das especializações lato sensu?,0.2857142857142857,0.5,4,5,0,0.0,[],0,0
+B_semantico,41,302,Qual a carga horária máxima dos cursos de aperfeiçoamento lato sensu?,Até quantas horas pode durar um curso lato sensu de aperfeiçoamento?,0.23076923076923078,0.375,8,8,0,0.0,[],0,0
+B_semantico,42,312,Qual a finalidade do mestrado?,Para que serve a formação em nível de mestrado?,0.16666666666666666,0.3333333333333333,3,4,0,0.0,[],0,0
+B_semantico,43,326,Qual era o número de mestrados acadêmicos no Brasil em 2017?,Quantos cursos brasileiros de mestrado acadêmico existiam no ano de 2017?,0.07692307692307693,0.16666666666666666,6,8,1,0.125,"[""2017""]",0,0
+B_semantico,44,327,Qual um dos modelos de pós-graduação do Brasil que se aproximam com o do norte-americano?,Que modalidade brasileira de formação pós-graduada se assemelha ao padrão dos Estados Unidos?,0.0625,0.125,8,9,0,0.0,[],0,0
+B_semantico,45,331,O candidato deve ter um vinculo efetivo com quem para se matricular sem passar pelo exame de seleção?,Com que tipo de instituição o interessado precisa manter vínculo efetivo para ingressar sem prova seletiva?,0.1,0.18181818181818182,11,11,0,0.0,[],0,0
+B_semantico,46,334,Qual programa do governo oferece bolsas integrais e parciais através da nota do Enem?,Por meio de qual iniciativa governamental o desempenho no Enem permite obter bolsas de estudo totais ou parciais?,0.2222222222222222,0.4,10,12,0,0.0,[],0,0
+B_semantico,47,342,Quais os possíveis tipos de disciplinas dispensadas?,De quais categorias de componentes curriculares o estudante pode obter dispensa?,0.08333333333333333,0.2,5,8,0,0.0,[],0,0
+B_semantico,48,344,Qual valor deve ser utilizado caso a hora-aula convertida não seja inteiro?,Como arredondar o resultado da conversão de horas-aula quando ele apresenta parte fracionária?,0.05263157894736842,0.1,10,10,0,0.0,[],0,0
+B_semantico,49,350,Em qual semestre o acadêmico deve ser enquadrado no caso de existir pré-requisitos que o impeçam de se matricular no semestre mais próximo ao inicial em que apresentar maior carga horária de disciplinas a serem cursadas?,Em que período deve ser situado o aluno quando os pré-requisitos impedem sua inscrição no semestre mais próximo do início com maior carga horária de disciplinas pendentes?,0.32142857142857145,0.45,21,17,0,0.0,[],0,0
+B_semantico,50,351,Como deve ser complementada a carga horária faltante em caso de falta de cargha horária para integralização curricular?,De que maneira o aluno pode completar as horas que ainda faltam para concluir o currículo?,0.0,0.0,12,9,0,0.0,[],0,0
+B_semantico,51,361,O que Eduba ensinava?,Quais matérias eram ministradas na escola Eduba?,0.16666666666666666,0.5,2,5,1,0.2,"[""eduba""]",0,0
+B_semantico,52,362,Quando foram fundadas as universidades mais próximas do conceito moderno?,Em que época surgiram as instituições universitárias que mais se assemelham às atuais?,0.0,0.0,6,6,0,0.0,[],0,0
+B_semantico,53,363,Quem fundou a academia?,A quem se atribui a criação da Academia?,0.4,0.6666666666666666,3,4,0,0.0,[],0,0
+B_semantico,54,367,Com quantos alunos a universidade de Nalanda contava?,Qual era o tamanho do corpo discente de Nalanda?,0.1111111111111111,0.2,5,5,0,0.0,[],0,0
+B_semantico,55,375,Onde se estudava direito em 1088 na Itália?,Em qual instituição italiana era possível cursar estudos jurídicos no ano de 1088?,0.07692307692307693,0.2,5,9,1,0.1111111111111111,"[""1088""]",0,0
+B_semantico,56,380,Em quais áreas as universidades públicas possuem autonomia?,Em quais aspectos as instituições universitárias públicas podem atuar de maneira independente?,0.15384615384615385,0.3333333333333333,6,9,0,0.0,[],0,0
+B_semantico,57,409,O que curso superior em análise e desenvolvimento de sistemas visa?,Qual é o objetivo formativo da graduação em análise e desenvolvimento de sistemas?,0.3,0.5,6,7,0,0.0,[],0,0
+B_semantico,58,425,Quanto o computador representa de todo o sistema de computação do mundo?,Que parcela dos sistemas computacionais existentes no mundo corresponde aos computadores?,0.07692307692307693,0.14285714285714285,7,7,0,0.0,[],0,0
+B_semantico,59,428,Como surgiu a maioria dos cursos de Engenharia de Computação?,Qual foi a origem da maior parte das graduações em Engenharia de Computação?,0.18181818181818182,0.3333333333333333,6,7,0,0.0,[],0,0
+B_semantico,60,446,Em que foi transformado a modalidade do curso de Ciência da Computaçao com ênfase em hardware?,Que graduação resultou da transformação da vertente de Ciência da Computação voltada ao hardware?,0.15384615384615385,0.2857142857142857,7,8,0,0.0,[],0,0
+B_semantico,61,448,O que é USP?,A que instituição corresponde a sigla USP?,0.25,1.0,1,4,0,0.0,[],0,0
+B_semantico,62,449,Dentro de qual escola foi criado o curso de Engenharia de Computação?,Em qual unidade de ensino teve origem a graduação em Engenharia de Computação?,0.2727272727272727,0.42857142857142855,7,7,0,0.0,[],0,0
+B_semantico,63,450,Quando se iniciou a primeira turma de engenheiros de computação?,Em que ano começaram os estudos da primeira turma de Engenharia de Computação?,0.3,0.5,6,7,0,0.0,[],0,0
+B_semantico,64,467,Quem é considerado engenheiro de computação no Brasil?,Quais pessoas são reconhecidas como engenheiros de computação em território brasileiro?,0.08333333333333333,0.2,5,8,0,0.0,[],0,0
+B_semantico,65,473,Quando ocorre investimentos na linha de produção da indústra?,Em que situações a indústria destina recursos às suas linhas produtivas?,0.0,0.0,6,6,0,0.0,[],0,0
+B_semantico,66,495,Onde existe um destaque para a engenharia de software?,Em qual ambiente a engenharia de software tem especial relevância?,0.2222222222222222,0.4,5,6,0,0.0,[],0,0
+B_semantico,67,513,Como o Ministério da Educação e Saúde passou a se chamar depois que o governo federal criou o Ministério da Saúde?,Que nome recebeu o antigo Ministério da Educação e Saúde após a criação de uma pasta exclusiva para a saúde?,0.1875,0.3333333333333333,11,11,0,0.0,[],0,0
+B_semantico,68,523,O que a máquina de turing utilizava para operar em um ponto da fita de cada vez?,Que mecanismo permitia à máquina de Turing acessar uma posição da fita por vez?,0.3333333333333333,0.5,8,8,0,0.0,[],0,0
+B_semantico,69,529,O que a pesquisa constrói?,Qual é o produto da atividade de investigação científica?,0.0,0.0,2,5,0,0.0,[],0,0
+B_semantico,70,534,O que significa R & D?,Qual é o significado da abreviação R & D?,0.3333333333333333,0.6666666666666666,3,5,0,0.0,[],0,0
+B_semantico,71,541,Qual o princípio da pesquisa descritiva?,Em que se fundamenta a abordagem descritiva de investigação?,0.14285714285714285,0.25,4,4,0,0.0,[],0,0
+B_semantico,72,543,Qual um órgão brasileiro que realiza pesquisas descritivas?,Que instituição nacional pode ser citada como exemplo de realização de estudos descritivos?,0.0,0.0,6,9,0,0.0,[],0,0
+B_semantico,73,576,O que modificou as bibliotecas e os centros de documentação?,Qual fator provocou mudanças nas bibliotecas e nos centros de documentação?,0.375,0.75,4,7,0,0.0,[],0,0
+B_semantico,74,581,Quem coleta informações sobre os indivíduos?,Que tipos de organizações reúnem dados pessoais?,0.0,0.0,5,5,0,0.0,[],0,0
+B_semantico,75,587,Do que os gestores esquecem com tantos recursos disponíveis?,O que passa despercebido aos responsáveis pela gestão diante de tantos recursos disponíveis?,0.3,0.6,5,8,0,0.0,[],0,0
+B_semantico,76,588,O que pode acontecer caso uma empresa possua mais uma porta para o mundo aberta?,Qual risco uma organização corre ao deixar aberta essa via adicional de acesso ao exterior?,0.058823529411764705,0.125,8,10,0,0.0,[],0,0
+B_semantico,77,596,O que os computadores começaram a se tornar em 1960?,Que importância os computadores passaram a ter para as organizações a partir de 1960?,0.2222222222222222,0.5,4,7,1,0.14285714285714285,"[""1960""]",0,0
+B_semantico,78,611,O que liberou o uso da TI nas empresas do mundo todo?,Quais avanços permitiram disseminar a tecnologia da informação entre empresas de diversos países?,0.07142857142857142,0.16666666666666666,6,9,0,0.0,[],0,0
+B_semantico,79,622,O que é regime de exercícios domiciliares?,Em que consiste o regime acadêmico de exercícios domiciliares?,0.6,1.0,3,5,0,0.0,[],0,0
+B_semantico,80,629,Onde deve ser entregue o requerimento para comprovação de afecções?,A qual setor o estudante deve encaminhar o pedido de comprovação de problemas de saúde?,0.15384615384615385,0.3333333333333333,6,9,0,0.0,[],0,0
+B_semantico,81,638,Para quem o professor deve entregar as atividades devolvidas pelo acadêmico?,A quem cabe receber do docente as tarefas que o estudante devolveu?,0.07692307692307693,0.14285714285714285,7,7,0,0.0,[],0,0
+B_semantico,82,650,O programa de monitoria é recurso para qual finalidade?,Que objetivo educacional é atendido pela iniciativa de monitoria?,0.1111111111111111,0.2,5,5,0,0.0,[],0,0
+B_semantico,83,656,O que quer dizer Total de Alunos Equivalentes da Graduação?,O que representa o indicador Total de Alunos Equivalentes da Graduação?,0.5,0.6666666666666666,6,6,0,0.0,[],0,0
+B_semantico,84,662,Qual é a responsabilidade do docente?,Que obrigação cabe ao professor no procedimento de inscrição previsto no edital?,0.0,0.0,3,7,0,0.0,[],0,0
+B_semantico,85,720,Onde é feita parte da memória do computador?,Em qual componente do computador se implementa uma parte da memória?,0.375,0.6,5,6,0,0.0,[],0,0
+B_semantico,86,728,Quais são os dispositivos de entrada mais comuns em computadores pessoais modernos?,Quais periféricos de entrada são mais utilizados nos PCs atuais?,0.18181818181818182,0.2857142857142857,7,6,0,0.0,[],0,0
+B_semantico,87,734,O que distingue o computador de outras máquinas?,Qual característica diferencia os computadores das demais máquinas?,0.1111111111111111,0.25,4,6,0,0.0,[],0,0
+B_semantico,88,742,Quantas instruções dos programas de computador possuem?,Qual é a quantidade de comandos que os programas computacionais costumam conter?,0.09090909090909091,0.2,5,7,0,0.0,[],0,0
+B_semantico,89,743,Como as instruções geralmente são executadas?,De que maneira os comandos de um programa costumam ser executados?,0.0,0.0,4,5,0,0.0,[],0,0
+B_semantico,90,772,O que as inúmeras regras da monografia visam?,Qual objetivo se pretende alcançar com as diversas normas de elaboração de uma monografia?,0.09090909090909091,0.25,4,8,0,0.0,[],0,0
+B_semantico,91,798,O que ocorreu com a implantação do curso?,Que acontecimento se deu com o estabelecimento do curso?,0.16666666666666666,0.3333333333333333,3,4,0,0.0,[],0,0
+B_semantico,92,807,Há quantas vagas anualmente para cursos de graduação na Facom?,Qual é a oferta anual de lugares nas graduações da Facom?,0.09090909090909091,0.16666666666666666,6,6,0,0.0,[],0,0
+B_semantico,93,825,Quantas horas conta cada reunião de participação em órgãos colegiados?,Qual carga horária é atribuída a cada reunião em que o estudante participa de um colegiado?,0.13333333333333333,0.25,8,9,0,0.0,[],0,0
+B_semantico,94,832,O que deve ser feito para que a carga horária das atividades complementares sejam computadas?,Que providência é necessária para contabilizar as horas das atividades complementares?,0.18181818181818182,0.2857142857142857,7,6,0,0.0,[],0,0
+B_semantico,95,840,quem deve fazer o registro no siscad?,Quem fica encarregado de efetuar o lançamento no Siscad?,0.2222222222222222,0.4,5,6,1,0.16666666666666666,"[""siscad""]",0,0
+B_semantico,96,842,até quando o acadêmico deverá frequentar regularmente as disciplinas após solicitar dispensa por abreviação de curso?,Até que etapa do procedimento de abreviação do curso o estudante que pediu dispensa precisa continuar assistindo às aulas normalmente?,0.15,0.2727272727272727,11,12,0,0.0,[],0,0
+B_semantico,97,847,onde o acadêmico deve requisitar dispensa por extraordinário rendimento acadêmico?,A qual setor o estudante deve encaminhar o pedido de dispensa fundamentado em desempenho acadêmico excepcional?,0.2,0.42857142857142855,8,11,0,0.0,[],0,0
+B_semantico,98,853,como deve ser distribuidas as disciplinas que o acadêmico está apto a cursar?,De que forma devem ser organizadas no formulário de inscrição as matérias que o estudante pode frequentar?,0.0,0.0,7,9,0,0.0,[],0,0
+B_semantico,99,880,por quem será aprovado o plano de estudos?,A qual instância compete homologar o plano de estudos?,0.25,0.5,4,6,0,0.0,[],0,0
+B_semantico,100,893,como faço para não perder o vínculo acadêmico?,Que procedimentos permitem manter minha condição de aluno regularmente vinculado à instituição?,0.0,0.0,6,8,0,0.0,[],0,0

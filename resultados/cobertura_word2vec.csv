@@ -1,0 +1,5 @@
+configuracao,conjunto,n_textos,total_tokens,tokens_encontrados,tokens_oov,cobertura_tokens_pct,taxa_oov_pct,vocabulario_unico,vocabulario_encontrado,cobertura_vocabulario_pct,textos_vazios,textos_totalmente_oov
+sem_remocao_acentos,perguntas_canonicas,898,5015,4944,71,98.58424725822532,1.415752741774676,1773,1733,97.74393683023125,0,4
+sem_remocao_acentos,perguntas_alternativas,898,6426,6355,71,98.89511360099596,1.104886399004046,1778,1738,97.75028121484814,0,0
+com_remocao_acentos,perguntas_canonicas,898,5015,4708,307,93.87836490528414,6.121635094715852,1767,1637,92.64289756649688,0,4
+com_remocao_acentos,perguntas_alternativas,898,6426,6119,307,95.22253345782758,4.777466542172425,1772,1642,92.66365688487585,0,0
