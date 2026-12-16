@@ -1,0 +1,47 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cache de testes e ferramentas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Configuracoes locais de IDEs
+.idea/
+.vscode/
+
+# Modelos pre-treinados
+models/
+
+# Caches locais
+.cache/
+
+# Credenciais e variaveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Arquivos temporarios do LaTeX
+*.aux
+*.log
+*.out
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.toc
+
+# Arquivos temporarios do sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
