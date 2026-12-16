@@ -38,10 +38,23 @@ class BuscadorTFIDF:
         return TfidfVectorizer(**kw)
 
     def _topk(self, scores: np.ndarray, k: int):
-        k = min(k, scores.size)
-        idx = np.argpartition(-scores, k - 1)[:k]
-        idx = idx[np.lexsort((idx, -scores[idx]))]
-        return [(int(self.ids[i]), float(scores[i])) for i in idx if scores[i] > 0]
+
+        if (
+                isinstance(k, bool)
+                or not isinstance(k, (int, np.integer))
+                or k <= 0
+        ):
+            raise ValueError(
+                "k deve ser um inteiro positivo."
+            )
+
+        idx = np.argsort(-scores, kind="stable")
+
+        return [
+            (int(self.ids[i]), float(scores[i]))
+            for i in idx[:k]
+            if scores[i] > 0
+        ]
 
     # ------------------------------------------------------------------ API
     def fit(self, textos, ids):
