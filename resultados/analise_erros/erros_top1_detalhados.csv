@@ -1,0 +1,75 @@
+abordagem,id_teste,id_faq_original,consulta,id_top1_incorreto,pergunta_top1_incorreta,score_top1,posicao_primeiro_relevante,score_primeiro_relevante,relevante_ausente_top10
+TF-IDF,207,207,Você poderia me dizer em que data ocorre a renovação de matrícula?,206,Para quem ocorre a renovação de matrícula?,0.6727120969373797,2.0,0.656278395892837,0
+TF-IDF,450,450,Em que data se iniciou a primeira turma de engenheiros de computação?,451,Onde a primeira turma de engenheiros de computação se iniciou?,0.851447699433854,2.0,0.8502130087551482,0
+TF-IDF,857,857,Gostaria de saber quais são as fases da renovação de matrícula?,174,Quais as fases de renovação de matrícula?,1.0,2.0,1.0,0
+TF-IDF,884,884,Pode me explicar a aprovação nas disciplinas depende do que?,191,Do que a aprovação nas disciplinas depende?,0.7752335538458985,2.0,0.7752335538458985,0
+Word2Vec Mean,99,99,Pode me explicar o que significa linguagem de programação?,737,Como a linguagem de programação é traduzida para a linguagem de máquina?,0.7938496176772492,2.0,0.750847334979502,0
+Word2Vec Mean,146,146,Pode me explicar o que significa Siscad?,840,quem deve fazer o registro no siscad?,0.6463581356881977,,,1
+Word2Vec Mean,207,207,Você poderia me dizer em que data ocorre a renovação de matrícula?,206,Para quem ocorre a renovação de matrícula?,0.8558485224490385,2.0,0.8441298011841548,0
+Word2Vec Mean,213,213,Você poderia me dizer em que local é feita a renovação de matrícula?,237,Quem deve identificar e registrar o motivo da ausência de renovação de matrícula sem justificativa?,0.8185503915363851,2.0,0.8052934051805076,0
+Word2Vec Mean,239,239,O que significa a FAPDF?,534,O que significa R & D?,0.4756800503918965,,,1
+Word2Vec Mean,324,324,Gostaria de saber por qual motivo foram criados os cursos de pós-graduação profissionais?,325,Qual é a utilidade dos cursos de pós-graduação profissionais para a sociedade?,0.8469051549242963,2.0,0.8461382833904558,0
+Word2Vec Mean,397,397,Gostaria de saber o que significa análise de sistemas?,271,O que quer dizer quando um professor opta por avaliar a sua matéria através de seminários ao invés de provas?,0.6952614009807113,5.0,0.6428476892806656,0
+Word2Vec Mean,432,432,Pode me explicar o que significa MIT?,83,Quando o termo máquina computacional perdeu espaço para o termo computador?,0.6005454940383735,,,1
+Word2Vec Mean,453,453,O que significa UFRG?,534,O que significa R & D?,0.4756800503918965,,,1
+Word2Vec Mean,498,498,Você poderia me dizer o que são WebApps?,840,quem deve fazer o registro no siscad?,0.6936562056723707,,,1
+Word2Vec Mean,570,570,Pode me explicar o que significa TI?,840,quem deve fazer o registro no siscad?,0.6240306992178039,,,1
+Word2Vec Mean,597,597,Gostaria de saber com o que os computadores eram incompartíveis até 1960?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.6107162271400662,3.0,0.5614232395692195,0
+Word2Vec Mean,603,603,Pode me explicar o que significa CPDs?,840,quem deve fazer o registro no siscad?,0.6577462958715093,,,1
+Word2Vec Mean,607,607,Tenho uma dúvida: o que significa SGBDs?,682,Qual é o nome dado à máquina que calcula polinômios por meio de diferenças?,0.4911554092306442,,,1
+Word2Vec Mean,641,641,O que significa Secac?,534,O que significa R & D?,0.4756800503918965,,,1
+Word2Vec Mean,660,660,Pode me explicar em que local é feito a inscrição das disciplinas?,175,O que deve ser respeitado na inscrição das disciplinas?,0.8297292554693874,2.0,0.8113357580432735,0
+Word2Vec Mean,665,665,Pode me explicar o que significa computador?,89,O que deve haver para que um cálculo possa ser realizado por um algoritmo sendo executado em um computador?,0.754233404278775,,,1
+Word2Vec Mean,687,687,Pode me explicar em que a máquina de Hollerith foi pioneira?,685,Em que a máquina de Hollerith foi utilizada?,0.8541438190496686,2.0,0.8458132607684304,0
+Word2Vec Mean,689,689,Você poderia me dizer o que significa IBM?,588,O que pode acontecer caso uma empresa possua mais uma porta para o mundo aberta?,0.5928806856265062,,,1
+Word2Vec Mean,740,740,Tenho uma dúvida: o que são programas?,612,Para quem foi criado os programas de “consciencialização gerencial”?,0.6096704363572459,2.0,0.6042747740637626,0
+Word2Vec Mean,764,764,Gostaria de saber o que significa monografia?,271,O que quer dizer quando um professor opta por avaliar a sua matéria através de seminários ao invés de provas?,0.5793532734002271,,,1
+Word2Vec Mean,813,813,O que significa a Redecomep?,534,O que significa R & D?,0.48249237999746464,,,1
+Word2Vec Mean,814,814,Você poderia me dizer qual o objetivo do Redecomep?,32,Qual o objetivo do POSCOMP?,0.7828458717891076,2.0,0.7782620055096151,0
+Word2Vec Mean,857,857,Gostaria de saber quais são as fases da renovação de matrícula?,174,Quais as fases de renovação de matrícula?,0.814579872700086,2.0,0.814579872700086,0
+Word2Vec Mean,866,866,Pode me explicar o que significa nde?,840,quem deve fazer o registro no siscad?,0.601496151202619,,,1
+Word2Vec Mean,884,884,Pode me explicar a aprovação nas disciplinas depende do que?,191,Do que a aprovação nas disciplinas depende?,0.8787796196409822,2.0,0.8787796196409822,0
+Word2Vec Mean,895,895,Você poderia me dizer de quando é a resolução no 401?,648,De quando é a resolução nº 342?,0.7377482486801643,2.0,0.7377482486801643,0
+Word2Vec IDF,25,25,Você poderia me dizer por quem foi desenvolvido o Pergamum?,89,O que deve haver para que um cálculo possa ser realizado por um algoritmo sendo executado em um computador?,0.6621924847169733,2.0,0.6503013993435587,0
+Word2Vec IDF,32,32,Você poderia me dizer qual o objetivo do POSCOMP?,840,quem deve fazer o registro no siscad?,0.6757074915638158,2.0,0.6713392036930697,0
+Word2Vec IDF,99,99,Pode me explicar o que significa linguagem de programação?,737,Como a linguagem de programação é traduzida para a linguagem de máquina?,0.797903552005584,2.0,0.7644579496540009,0
+Word2Vec IDF,146,146,Pode me explicar o que significa Siscad?,682,Qual é o nome dado à máquina que calcula polinômios por meio de diferenças?,0.5783318993522273,,,1
+Word2Vec IDF,180,180,Gostaria de saber a matrícula em disciplinas isoladas depende de quê?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.760707268199022,2.0,0.7337452977209455,0
+Word2Vec IDF,206,206,Gostaria de saber para quem ocorre a renovação de matrícula?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.6833613472535236,8.0,0.6042962153739536,0
+Word2Vec IDF,207,207,Você poderia me dizer em que data ocorre a renovação de matrícula?,206,Para quem ocorre a renovação de matrícula?,0.8017237353099342,2.0,0.7897820218126153,0
+Word2Vec IDF,213,213,Você poderia me dizer em que local é feita a renovação de matrícula?,237,Quem deve identificar e registrar o motivo da ausência de renovação de matrícula sem justificativa?,0.7491898136538931,4.0,0.7214631692037342,0
+Word2Vec IDF,239,239,O que significa a FAPDF?,534,O que significa R & D?,0.4565271114334534,,,1
+Word2Vec IDF,240,240,Gostaria de saber qual a finalidade da FAPDF?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.6842245317150426,5.0,0.5270915134545936,0
+Word2Vec IDF,336,336,Gostaria de saber quantas vezes o aproveitamento de estudos pode ser solicitado?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.888543095543037,2.0,0.8572452388535601,0
+Word2Vec IDF,360,360,Gostaria de saber qual foi a primeira universidade?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.6334853260051027,3.0,0.5378053807649815,0
+Word2Vec IDF,361,361,Você poderia me dizer o que Eduba ensinava?,774,O que pode ensinar um professor?,0.691591155141762,2.0,0.6852789132777513,0
+Word2Vec IDF,397,397,Gostaria de saber o que significa análise de sistemas?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.6834455184079157,,,1
+Word2Vec IDF,432,432,Pode me explicar o que significa MIT?,83,Quando o termo máquina computacional perdeu espaço para o termo computador?,0.6003538352373504,5.0,0.5808571689111861,0
+Word2Vec IDF,453,453,O que significa UFRG?,534,O que significa R & D?,0.4565271114334534,,,1
+Word2Vec IDF,474,474,Gostaria de saber para o que a engenharia de software é voltada?,441,Como o curso de engenharia de sistemas e computação passará a se chamar?,0.708141509086503,2.0,0.6998104878125638,0
+Word2Vec IDF,498,498,Você poderia me dizer o que são WebApps?,840,quem deve fazer o registro no siscad?,0.5922073479880288,,,1
+Word2Vec IDF,570,570,Pode me explicar o que significa TI?,571,Quais definições conseguem determinar a expressão TI?,0.5899753539809035,,,1
+Word2Vec IDF,597,597,Gostaria de saber com o que os computadores eram incompartíveis até 1960?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.657228123284816,,,1
+Word2Vec IDF,603,603,Pode me explicar o que significa CPDs?,682,Qual é o nome dado à máquina que calcula polinômios por meio de diferenças?,0.623906591595132,,,1
+Word2Vec IDF,607,607,Tenho uma dúvida: o que significa SGBDs?,719,Qual a utilidade da memória?,0.47994017815689266,,,1
+Word2Vec IDF,614,614,Gostaria de saber o que significa CSU?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.5578857821172715,2.0,0.470563576944912,0
+Word2Vec IDF,641,641,O que significa Secac?,534,O que significa R & D?,0.4565271114334534,,,1
+Word2Vec IDF,648,648,Gostaria de saber de quando é a resolução nº 342?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.6362938915220554,2.0,0.6098738130312034,0
+Word2Vec IDF,665,665,Pode me explicar o que significa computador?,83,Quando o termo máquina computacional perdeu espaço para o termo computador?,0.6793620428016958,,,1
+Word2Vec IDF,689,689,Você poderia me dizer o que significa IBM?,588,O que pode acontecer caso uma empresa possua mais uma porta para o mundo aberta?,0.5736350150628388,8.0,0.5025395517556618,0
+Word2Vec IDF,700,700,Gostaria de saber de quando eram os primeiros computadores?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.6205848501108358,2.0,0.6127417311175658,0
+Word2Vec IDF,711,711,Gostaria de saber quais são os parâmetros da ULA?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.6803057054447303,3.0,0.6456499252103965,0
+Word2Vec IDF,736,736,Gostaria de saber o que significa linguagem de máquina?,493,Como é a forma mais adequada de dizer o que é uma metodologia?,0.634501819548295,3.0,0.6170976392426563,0
+Word2Vec IDF,740,740,Tenho uma dúvida: o que são programas?,590,Por que é importante ressaltar os problemas que a tecnologia traz para as empresas?,0.5343853845537203,,,1
+Word2Vec IDF,748,748,Você poderia me dizer por quem geralmente é prestado o estágio?,749,Onde o estágio pode ser prestado?,0.8127930140741794,2.0,0.7775930705816776,0
+Word2Vec IDF,750,750,Gostaria de saber qual o objetivo do estágio?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.6755709816669215,2.0,0.628298421263928,0
+Word2Vec IDF,764,764,Gostaria de saber o que significa monografia?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.6265989897079025,,,1
+Word2Vec IDF,768,768,Gostaria de saber qual geralmente é a base de uma monografia?,493,Como é a forma mais adequada de dizer o que é uma metodologia?,0.6527880689816394,4.0,0.6261943604398715,0
+Word2Vec IDF,813,813,O que significa a Redecomep?,682,Qual é o nome dado à máquina que calcula polinômios por meio de diferenças?,0.4752615103674663,,,1
+Word2Vec IDF,814,814,Você poderia me dizer qual o objetivo do Redecomep?,840,quem deve fazer o registro no siscad?,0.6737777047910409,3.0,0.6612571973560558,0
+Word2Vec IDF,835,835,Gostaria de saber o que o acadêmico deve preencher?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.7000586249454335,6.0,0.6391251016539391,0
+Word2Vec IDF,857,857,Gostaria de saber quais são as fases da renovação de matrícula?,878,quantas vezes posso solicitar aproveitamento de estudos?,0.7347402380441335,3.0,0.6703960287644659,0
+Word2Vec IDF,866,866,Pode me explicar o que significa nde?,682,Qual é o nome dado à máquina que calcula polinômios por meio de diferenças?,0.5613736531842212,,,1
+Word2Vec IDF,876,876,Pode me explicar quais são as atividades para o regime de exercícios domiciliares?,645,O que o acadêmico deve fazer em casos de atividades práticas em regime de exercícios domiciliares?,0.9153590990468664,2.0,0.9021979551512541,0
+Word2Vec IDF,884,884,Pode me explicar a aprovação nas disciplinas depende do que?,191,Do que a aprovação nas disciplinas depende?,0.8855267078474339,2.0,0.8855267078474339,0
+Word2Vec IDF,895,895,Você poderia me dizer de quando é a resolução no 401?,648,De quando é a resolução nº 342?,0.6446811993176418,2.0,0.6446811993176418,0
