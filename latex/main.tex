@@ -1,0 +1,119 @@
+
+\documentclass[conference]{IEEEtran}
+
+% Pacotes de idioma e codificação
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+
+% Pacotes matemáticos
+\usepackage{amsmath,amssymb,amsfonts}
+
+% Figuras e tabelas
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+
+% Citações e referências
+\usepackage{cite}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figuras_artigo/}}
+
+\begin{document}
+	
+	\title{Avaliação de Representações Vetoriais
+		Baseadas em Word2Vec para Recuperação
+		Semântica de Perguntas Frequentes em Português}
+	
+	\author{
+		\IEEEauthorblockN{
+			Kenneth Yan Santana Oliveira
+		}
+		\IEEEauthorblockA{
+			Universidade Federal do Agreste de Pernambuco\\
+			UFAPE\\
+			Garanhuns, Pernambuco, Brasil
+		}
+		\and
+		\IEEEauthorblockN{
+			José Andersson Soares da Silva
+		}
+		\IEEEauthorblockA{
+			Universidade Federal do Agreste de Pernambuco\\
+			UFAPE\\
+			Garanhuns, Pernambuco, Brasil\\
+		}
+	}
+	
+	\maketitle
+	
+	
+	\begin{abstract}
+		A recuperação de perguntas frequentes apresenta
+		desafios relacionados à diversidade de formulações
+		linguísticas utilizadas para expressar uma mesma
+		intenção informacional. Este trabalho avalia a
+		eficácia e a eficiência computacional de
+		representações vetoriais baseadas em Word2Vec
+		para a recuperação de perguntas frequentes em
+		português. São comparadas três abordagens:
+		TF-IDF, Word2Vec com média simples dos
+		embeddings e Word2Vec com média ponderada
+		pela frequência inversa dos documentos.
+		A avaliação utiliza uma base de 898 perguntas
+		canônicas construída a partir do FaQuAD e
+		compreende dois experimentos complementares.
+		No primeiro, são utilizadas consultas geradas
+		por regras linguísticas, enquanto o segundo
+		considera conjuntos pareados de 100 consultas
+		por cenário, com diferentes níveis de
+		sobreposição lexical. No experimento principal,
+		o TF-IDF apresentou a maior eficácia de
+		recuperação, atingindo uma taxa de acertos
+		na primeira posição de 99,55\%, enquanto
+		as abordagens Word2Vec apresentaram menores
+		latências médias. No cenário de menor
+		sobreposição lexical, a média simples e a
+		média ponderada atingiram taxas de acerto
+		de 36\% e 35\%, respectivamente, em
+		comparação com 26\% para o TF-IDF.
+		Entretanto, essas diferenças não foram
+		estatisticamente significativas.
+		A ponderação dos embeddings não proporcionou
+		benefícios consistentes nas condições avaliadas.
+		Os resultados evidenciam a importância das
+		características dos conjuntos de consultas
+		na avaliação comparativa dos métodos e
+		indicam que avaliações fundamentadas
+		exclusivamente em consultas com elevada
+		preservação lexical podem fornecer uma
+		caracterização incompleta da eficácia
+		da recuperação.
+	\end{abstract}
+	
+	\renewcommand{\IEEEkeywordsname}{Palavras-chave}
+	
+	\begin{IEEEkeywords}
+		Perguntas frequentes,
+		processamento de linguagem natural,
+		recuperação da informação,
+		representações vetoriais,
+		TF-IDF,
+		Word2Vec.
+	\end{IEEEkeywords}
+	
+	% Seções do artigo
+	\input{secoes/01_introducao}
+	\input{secoes/02_trabalhos_relacionados}
+	\input{secoes/03_metodologia}
+	\input{secoes/04_configuracao_experimental}
+	\input{secoes/05_resultados_discussao}
+	\input{secoes/06_conclusao}
+	
+	% Referências bibliográficas
+	\bibliographystyle{IEEEtran}
+	\bibliography{referencias}
+	
+\end{document}

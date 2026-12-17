@@ -1,0 +1,423 @@
+\section{Configuração experimental}
+\label{sec:configuracao_experimental}
+
+A avaliação foi organizada em dois experimentos complementares. O principal compara a eficácia de recuperação e a eficiência computacional dos métodos com consultas geradas por regras linguísticas. O complementar investiga a eficácia dos mesmos métodos em dois cenários pareados, caracterizados por diferentes níveis de sobreposição lexical com as perguntas canônicas.
+
+\subsection{Ambiente computacional}
+\label{subsec:ambiente_computacional}
+
+Os experimentos foram executados localmente, em CPU, com implementações em Python. Utilizaram-se NumPy para operações numéricas, pandas para manipulação dos dados, scikit-learn para a representação TF-IDF e NLTK para o pré-processamento textual. A Tabela~\ref{tab:ambiente_computacional} apresenta as características do ambiente.
+
+\begin{table}[!t]
+    \caption{Configuração do ambiente computacional}
+    \label{tab:ambiente_computacional}
+    \centering
+    \footnotesize
+    \begin{tabular}{lc}
+        \hline
+        \textbf{Componente} & \textbf{Especificação}\\
+        \hline
+        Processador & AMD Ryzen 5 3500U\\
+        Núcleos físicos & 4\\
+        Processadores lógicos & 8\\
+        Memória RAM reconhecida & 9,88 GiB\\
+        Sistema operacional & Windows 11 (26100)\\
+        Python & 3.12.8\\
+        NumPy & 2.5.5\\
+        pandas & 3.1.2\\
+        scikit-learn & 1.10.0\\
+        Threads numéricas & 1\\
+        Semente aleatória & 42\\
+        \hline
+    \end{tabular}
+\end{table}
+
+Para reduzir a influência do paralelismo interno das bibliotecas numéricas, sua execução foi limitada a uma thread mediante o pacote \texttt{threadpoolctl}. A seleção da amostra, a geração por regras e a ordenação pseudoaleatória das consultas utilizaram a semente 42.
+
+Os índices foram construídos antes da execução das consultas. O carregamento do modelo Word2Vec pré-treinado, a indexação e a recuperação foram medidos separadamente. A eficiência computacional foi avaliada exclusivamente no experimento principal; o complementar concentrou-se na eficácia de recuperação e na caracterização lexical.
+
+\subsection{Cenários de avaliação}
+\label{subsec:cenarios_avaliacao}
+
+\subsubsection{Experimento principal}
+
+Após a adaptação descrita na Subseção~\ref{subsec:base_faq}, obteve-se uma base de 898 perguntas canônicas. Para cada pergunta, gerou-se uma consulta alternativa por regras linguísticas, resultando em 898 consultas.
+
+O gerador empregou sete regras de substituição de expressões interrogativas e quatro possibilidades de frases introdutórias. Quando uma substituição era aplicável, acrescentava-se uma frase introdutória com probabilidade de 0,5; caso contrário, uma introdução era sempre inserida. A seleção das frases utilizou a semente 42.
+
+Durante a inspeção da coleção, foram identificadas duas perguntas equivalentes, de identificadores 622 e 874, mantidas na base devido a diferenças de capitalização. Assim, o conjunto de identificadores relevantes para uma consulta $q$ foi definido por
+
+\begin{equation}
+    \mathcal{G}(q) =
+    \begin{cases}
+        \{622,874\}, & i_q\in\{622,874\},\\
+        \{i_q\}, & \text{caso contrário}.
+    \end{cases}
+    \label{eq:conjunto_relevancia}
+\end{equation}
+
+\noindent em que $i_q$ é o identificador da pergunta canônica de origem. Esse critério operacional de relevância foi mantido nos dois experimentos. As três abordagens foram avaliadas sobre a mesma base e as mesmas consultas, totalizando 2.694 rankings no experimento principal.
+
+\subsubsection{Experimento complementar}
+
+Como as consultas geradas por regras tendem a preservar o vocabulário das perguntas originais, foi conduzido um experimento com dois cenários pareados para investigar o comportamento dos métodos diante de reformulações lexicais e sintáticas mais abrangentes.
+
+Selecionou-se uma amostra aleatória sem reposição de 100 perguntas canônicas, com semente 42, a partir de 897 registros elegíveis. Para evitar a inclusão do par de perguntas equivalentes, eliminou-se uma duplicata por comparação textual sem distinção entre maiúsculas e minúsculas, apenas para a amostragem. As 898 perguntas permaneceram na base de recuperação.
+
+Seja $\mathcal{S}$ o conjunto de identificadores selecionados:
+
+\begin{equation}
+    \mathcal{S}\subseteq\{0,\ldots,N-1\},
+    \qquad |\mathcal{S}|=100.
+    \label{eq:amostra_semantica}
+\end{equation}
+
+Foram definidos os seguintes cenários:
+\begin{itemize}
+    \item \textbf{Cenário A (regras):} consultas selecionadas do conjunto do experimento principal, geradas pelas regras linguísticas.
+    \item \textbf{Cenário B (semântico):} consultas reformuladas lexical e sintaticamente, com o objetivo de preservar a intenção informacional das perguntas canônicas.
+\end{itemize}
+
+Os conjuntos de consultas dos dois cenários são
+
+\begin{equation}
+    \mathcal{Q}_A=\{q_i^A:i\in\mathcal{S}\},
+    \label{eq:cenario_a}
+\end{equation}
+
+\begin{equation}
+    \mathcal{Q}_B=\{q_i^B:i\in\mathcal{S}\},
+    \label{eq:cenario_b}
+\end{equation}
+
+\noindent em que cada consulta de um cenário possui uma correspondente no outro, com o mesmo conjunto de relevância:
+
+\begin{equation}
+    \mathcal{G}(q_i^A)=\mathcal{G}(q_i^B),
+    \qquad \forall i\in\mathcal{S}.
+    \label{eq:pareamento_cenarios}
+\end{equation}
+
+As paráfrases do cenário B foram geradas com auxílio de um modelo de linguagem de grande escala (ChatGPT, GPT-6.2, conforme registrado nos dados), buscando reformulações que não se limitassem à troca de expressões interrogativas ou à inserção de frases introdutórias. As propostas foram submetidas à revisão humana individual assistida por IA, considerando a pergunta original, a resposta de referência e o contexto disponível. Das 100 propostas, 84 foram aprovadas sem alterações e 16 foram corrigidas e posteriormente aprovadas, de modo que todas as consultas finais receberam aprovação humana. A revisão foi conduzida por um único revisor, sem aferição de concordância entre avaliadores.
+
+A validação automática verificou a consistência dos identificadores, a integridade dos registros e a presença de consultas vazias, duplicadas ou idênticas às perguntas originais. Não foi imposto um limiar de sobreposição lexical como critério de aceitação das paráfrases. As características lexicais foram quantificadas posteriormente. As paráfrases finais foram registradas em arquivo CSV, permitindo repetir a avaliação sem uma nova geração pelo modelo de linguagem.
+
+Para cada método, utilizou-se o mesmo índice nos cenários A e B. O experimento complementar compreendeu 100 pares de consultas e 600 rankings, considerando as três abordagens. Como o cenário A é um subconjunto do experimento principal, os resultados desses dois conjuntos não constituem avaliações independentes.
+
+\subsubsection{Caracterização da sobreposição lexical}
+
+A sobreposição entre uma consulta e sua pergunta canônica foi quantificada pelo índice de Jaccard e pela taxa de preservação lexical. Seja $\mathcal{U}(t)$ o conjunto de tokens distintos do texto $t$ após o pré-processamento:
+
+\begin{equation}
+    \mathcal{U}(t)=\{w_j:j=1,\ldots,L_t\}.
+    \label{eq:tokens_distintos}
+\end{equation}
+
+O índice de Jaccard é definido por
+
+\begin{equation}
+    J(q,p_i)=
+    \frac{|\mathcal{U}(q)\cap\mathcal{U}(p_i)|}
+         {|\mathcal{U}(q)\cup\mathcal{U}(p_i)|},
+    \label{eq:jaccard}
+\end{equation}
+
+\noindent para união não vazia. A taxa de preservação lexical, por sua vez, mede a proporção dos tokens distintos da pergunta canônica presentes na consulta:
+
+\begin{equation}
+    P(q,p_i)=
+    \frac{|\mathcal{U}(q)\cap\mathcal{U}(p_i)|}
+         {|\mathcal{U}(p_i)|},
+    \label{eq:preservacao_lexical}
+\end{equation}
+
+\noindent para $\mathcal{U}(p_i)\neq\varnothing$. Ambas as medidas pertencem ao intervalo $[0,1]$. O índice de Jaccard considera termos compartilhados e exclusivos dos dois textos; a preservação lexical caracteriza especificamente a manutenção do vocabulário da pergunta canônica.
+
+As duas medidas utilizaram o mesmo pré-processamento dos métodos de recuperação. Também foram analisados o comprimento das consultas e a ocorrência de tokens OOV. Essas análises caracterizam a associação entre as propriedades lexicais e a eficácia da recuperação, sem isolar a sobreposição lexical de outras diferenças introduzidas pelas estratégias de reformulação.
+
+\begin{table}[!t]
+    \caption{Configuração dos cenários de avaliação}
+    \label{tab:cenarios_avaliacao}
+    \centering
+    \footnotesize
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{lccc}
+        \hline
+        \textbf{Característica} & \textbf{Principal} & \textbf{A} & \textbf{B}\\
+        \hline
+        Perguntas na base & 898 & 898 & 898\\
+        Consultas & 898 & 100 & 100\\
+        Métodos & 3 & 3 & 3\\
+        Rankings & 2694 & 300 & 300\\
+        Geração por regras & Sim & Sim & Não\\
+        Geração por LLM & Não & Não & Sim\\
+        Medição de latência & Sim & Não & Não\\
+        \hline
+    \end{tabular}
+\end{table}
+
+\subsection{Métricas de avaliação}
+\label{subsec:metricas_avaliacao}
+
+Foram avaliadas a eficácia de recuperação, a cobertura vocabular e a eficiência computacional.
+
+\subsubsection{Eficácia da recuperação}
+
+As métricas de eficácia consideram os conjuntos de relevância definidos em \eqref{eq:conjunto_relevancia}, conforme a avaliação de recuperação da informação por resultados relevantes e suas posições no ranking \cite{manning2008}.
+
+Seja $\mathcal{D}_m^{(k)}(q)$ o conjunto de identificadores recuperados nas primeiras $k$ posições pelo método $m$. O Recall@k individual é
+
+\begin{equation}
+    \operatorname{Recall}_m@k(q)=
+    \frac{|\mathcal{D}_m^{(k)}(q)\cap\mathcal{G}(q)|}
+         {|\mathcal{G}(q)|}.
+    \label{eq:recall_individual}
+\end{equation}
+
+Considerando $\mathcal{Q}$ uma coleção de $Q$ consultas identificadas individualmente, o Recall@k médio é
+
+\begin{equation}
+    \operatorname{Recall}_m@k=
+    \frac{1}{Q}\sum_{q\in\mathcal{Q}}
+    \operatorname{Recall}_m@k(q).
+    \label{eq:recall_global}
+\end{equation}
+
+O Hit Rate@k indica se pelo menos uma pergunta relevante foi recuperada nas primeiras $k$ posições:
+
+\begin{equation}
+    \operatorname{Hit}_m@k(q)=
+    \begin{cases}
+        1,&\mathcal{D}_m^{(k)}(q)\cap\mathcal{G}(q)
+        \neq\varnothing,\\
+        0,&\text{caso contrário}.
+    \end{cases}
+    \label{eq:hit_individual}
+\end{equation}
+
+A proporção de consultas com pelo menos um acerto é dada por
+
+\begin{equation}
+    \operatorname{HR}_m@k=
+    \frac{1}{Q}\sum_{q\in\mathcal{Q}}
+    \operatorname{Hit}_m@k(q).
+    \label{eq:hit_global}
+\end{equation}
+
+Recall@k e Hit Rate@k coincidem quando há uma única pergunta relevante por consulta, mas podem divergir quando o conjunto de relevância contém mais de uma pergunta.
+
+O \textit{Mean Reciprocal Rank} (MRR) foi calculado considerando as dez primeiras posições. Seja $r_m(q)$ a posição da primeira pergunta relevante recuperada, ou infinito se não houver resultado relevante. O posto recíproco individual é
+
+\begin{equation}
+    \operatorname{RR}_m@10(q)=
+    \begin{cases}
+        \dfrac{1}{r_m(q)},&r_m(q)\leq 10,\\[6pt]
+        0,&\text{caso contrário}.
+    \end{cases}
+    \label{eq:reciprocal_rank}
+\end{equation}
+
+O MRR@10 corresponde à média dos postos recíprocos:
+
+\begin{equation}
+    \operatorname{MRR}_m@10=
+    \frac{1}{Q}\sum_{q\in\mathcal{Q}}
+    \operatorname{RR}_m@10(q).
+    \label{eq:mrr}
+\end{equation}
+
+Recall@k e Hit Rate@k foram calculados para $k\in\{1,3,5\}$. Cada consulta retornou até dez resultados, permitindo calcular todas as métricas a partir do mesmo ranking. Consultas sem resultados relevantes nas posições avaliadas receberam contribuição nula, inclusive quando o ranking era vazio.
+
+\subsubsection{Cobertura vocabular}
+
+A cobertura por ocorrência de token do Word2Vec em uma coleção de textos $\mathcal{C}$ é definida por
+
+\begin{equation}
+    C_{\mathrm{tok}}(\mathcal{C})=
+    \frac{\sum_{t\in\mathcal{C}} n_t}
+         {\sum_{t\in\mathcal{C}} L_t},
+    \label{eq:cobertura_tokens}
+\end{equation}
+
+\noindent em que $n_t$ é o número de ocorrências conhecidas, conforme \eqref{eq:numero_tokens_conhecidos}, e $L_t$ é o número de tokens após o pré-processamento. A taxa OOV global por ocorrência é
+
+\begin{equation}
+    O_{\mathrm{tok}}(\mathcal{C})=
+    1-C_{\mathrm{tok}}(\mathcal{C}).
+    \label{eq:taxa_oov}
+\end{equation}
+
+Para a análise independente da frequência dos termos, o vocabulário da coleção é
+
+\begin{equation}
+    \mathcal{V}_{\mathcal{C}}=
+    \bigcup_{t\in\mathcal{C}}\mathcal{U}(t),
+    \label{eq:vocabulario_conjunto}
+\end{equation}
+
+\noindent com $\mathcal{U}(t)$ definido em \eqref{eq:tokens_distintos}. A cobertura por termos distintos é dada por
+
+\begin{equation}
+    C_{\mathrm{dist}}(\mathcal{C})=
+    \frac{|\mathcal{V}_{\mathcal{C}}\cap\mathcal{V}_W|}
+         {|\mathcal{V}_{\mathcal{C}}|}.
+    \label{eq:cobertura_distintos}
+\end{equation}
+
+As medidas são definidas para denominadores não nulos. Na análise diagnóstica por consulta, também se considerou a taxa OOV individual, $1-n_t/L_t$, e sua média aritmética entre consultas não vazias. Essa média atribui igual peso a cada consulta, diferentemente da taxa global por ocorrência em \eqref{eq:taxa_oov}, que atribui igual peso a cada token.
+
+Contabilizaram-se, separadamente, os textos vazios após o pré-processamento e aqueles não vazios compostos exclusivamente por tokens OOV. A análise de cobertura fundamentou a escolha da configuração de acentuação e auxiliou no diagnóstico das limitações de recuperação.
+
+\subsubsection{Eficiência computacional}
+
+A eficiência foi caracterizada pelo tempo de indexação, pela distribuição das latências individuais e pela estimativa de vazão sequencial. O tempo de indexação é o intervalo, em segundos, entre o início da preparação da coleção e o término da construção do índice:
+
+\begin{equation}
+    T_{\mathrm{idx}}=
+    \tau_{\mathrm{fim}}-\tau_{\mathrm{início}}.
+    \label{eq:tempo_indexacao}
+\end{equation}
+
+Foram registrados separadamente os tempos de pré-processamento da coleção, construção das representações vetoriais e carregamento do modelo Word2Vec.
+
+Utilizou-se a função \texttt{perf\_counter} do Python para as medições. A latência compreende o intervalo entre a entrada da consulta no buscador e o retorno do ranking, incluindo pré-processamento, representação vetorial, cálculo das similaridades e ordenação. Em milissegundos, a latência para uma consulta $q$, na repetição $r$ e no método $m$, é
+
+\begin{equation}
+    \ell_m(q,r)=10^3
+    (\tau_{\mathrm{fim}}-\tau_{\mathrm{início}}),
+    \label{eq:latencia_individual}
+\end{equation}
+
+\noindent considerando os instantes em segundos.
+
+Antes da coleta, foram executadas 20 consultas de aquecimento por método, excluídas das estatísticas. Em seguida, executaram-se cinco repetições completas das 898 consultas do experimento principal. A ordem foi pseudoaleatorizada por repetição, utilizando a mesma sequência para os três métodos. Foram obtidas 4.490 medições por método, ou 13.470 no total.
+
+A latência média de cada método foi calculada por
+
+\begin{equation}
+    \bar{\ell}_m=\frac{1}{L}
+    \sum_{r=1}^{5}\sum_{q\in\mathcal{Q}}\ell_m(q,r),
+    \label{eq:latencia_media}
+\end{equation}
+
+\noindent em que $L=4490$ e $\mathcal{Q}$ refere-se às consultas do experimento principal. Também foram calculados o desvio padrão, os valores mínimo e máximo e os percentis P50, P95 e P99.
+
+A vazão sequencial estimada, em consultas por segundo (\textit{Queries per Second} -- QPS), é o inverso da latência média convertida para segundos:
+
+\begin{equation}
+    \widehat{\operatorname{QPS}}_m=
+    \frac{1000}{\bar{\ell}_m}.
+    \label{eq:qps}
+\end{equation}
+
+Essa quantidade é uma estimativa sob processamento sequencial, não uma medição direta de vazão em condições concorrentes. As medições de latência não foram repetidas nos cenários A e B.
+
+\subsection{Análise estatística}
+\label{subsec:analise_estatistica}
+
+As diferenças de eficácia foram investigadas por meio do teste exato bilateral de McNemar \cite{mcnemar1947}, aplicado aos resultados binários individuais de Hit Rate@1. O teste considera o pareamento das observações: métodos comparados nas mesmas consultas ou cenários construídos a partir das mesmas perguntas canônicas.
+
+\subsubsection{Teste exato de McNemar}
+
+Sejam $X$ e $Y$ duas condições de avaliação. Seus resultados são organizados na tabela de contingência $2\times2$ da Tabela~\ref{tab:contingencia_mcnemar}.
+
+\begin{table}[!t]
+    \caption{Tabela de contingência para o teste de McNemar}
+    \label{tab:contingencia_mcnemar}
+    \centering
+    \footnotesize
+    \begin{tabular}{lcc}
+        \hline
+        & \textbf{$Y$: acerto} & \textbf{$Y$: erro}\\
+        \hline
+        $X$: acerto & $a$ & $b$\\
+        $X$: erro & $c$ & $d$\\
+        \hline
+    \end{tabular}
+\end{table}
+
+Os pares concordantes correspondem a $a$ (ambas acertam) e $d$ (ambas erram); os discordantes são $b$ (apenas $X$ acerta) e $c$ (apenas $Y$ acerta). O teste utiliza o total de discordâncias:
+
+\begin{equation}
+    n_{\mathrm{disc}}=b+c.
+    \label{eq:pares_discordantes}
+\end{equation}
+
+Sob a hipótese nula de igualdade das probabilidades marginais de acerto e assumindo independência entre os pares, o número $B$ de discordâncias em uma direção, condicionado ao total, segue
+
+\begin{equation}
+    B\mid n_{\mathrm{disc}}\sim
+    \operatorname{Binomial}\left(n_{\mathrm{disc}},\frac12\right).
+    \label{eq:distribuicao_mcnemar}
+\end{equation}
+
+O valor-p bilateral exato é
+
+\begin{equation}
+    \begin{split}
+        p_{\mathrm{exato}}=\min\Bigg\{1,\,
+        2\sum_{j=0}^{\min(b,c)}
+        \binom{b+c}{j}\\
+        {}\times\left(\frac12\right)^{b+c}
+        \Bigg\}.
+    \end{split}
+    \label{eq:pvalor_mcnemar}
+\end{equation}
+
+Na ausência de discordâncias, $p_{\mathrm{exato}}=1$. A formulação exata evita a aproximação assintótica qui-quadrado, particularmente quando o número de discordâncias é pequeno.
+
+Sejam $\theta_X$ e $\theta_Y$ as probabilidades marginais de acerto nas duas condições. As hipóteses testadas são
+
+\begin{equation}
+    H_0:\theta_X=\theta_Y,
+    \label{eq:hipotese_nula}
+\end{equation}
+
+\begin{equation}
+    H_1:\theta_X\neq\theta_Y.
+    \label{eq:hipotese_alternativa}
+\end{equation}
+
+\subsubsection{Correção para comparações múltiplas}
+
+Aplicou-se a correção de Bonferroni \cite{dunn1961} separadamente em cada família de comparações, para controlar a probabilidade de ao menos um erro do tipo I dentro da respectiva família. Para $M_c$ testes, o valor-p ajustado é
+
+\begin{equation}
+    p_{\mathrm{ajustado}}=
+    \min(1,M_c\,p_{\mathrm{exato}}).
+    \label{eq:bonferroni}
+\end{equation}
+
+Adotou-se o nível de significância $\alpha=0{,}05$ por família, rejeitando-se a hipótese nula quando
+
+\begin{equation}
+    p_{\mathrm{ajustado}}\leq\alpha.
+    \label{eq:criterio_significancia}
+\end{equation}
+
+\subsubsection{Famílias de comparações}
+
+A análise inferencial foi dividida em três famílias:
+\begin{itemize}
+    \item \textbf{Família I:} comparação pareada entre os três métodos no experimento principal.
+    \item \textbf{Família II:} comparação pareada entre os cenários A e B, separadamente para cada método.
+    \item \textbf{Família III:} comparação pareada entre os três métodos no cenário B.
+\end{itemize}
+
+Cada família contém três testes ($M_c=3$), totalizando nove comparações. A correção foi aplicada intrafamília, e não conjuntamente aos nove testes.
+
+Na Família I, uma observação duplicada associada às perguntas equivalentes de identificadores 622 e 874 foi removida, resultando em 897 pares. Essa remoção foi restrita à análise inferencial; as métricas descritivas foram calculadas sobre as 898 consultas originais. Nas Famílias II e III, utilizaram-se os 100 pares correspondentes à amostra de perguntas canônicas.
+
+\subsubsection{Interpretação das diferenças}
+
+Além dos valores-p, foram consideradas as diferenças absolutas entre as taxas de acerto na primeira posição. Para duas condições $X$ e $Y$, a diferença de Hit Rate@1 em pontos percentuais é
+
+\begin{equation}
+    \Delta_{\mathrm{HR}}=
+    100(\operatorname{HR}_Y@1-\operatorname{HR}_X@1).
+    \label{eq:diferenca_hit_rate}
+\end{equation}
+
+A análise inferencial restringiu-se ao Hit Rate@1; as demais métricas foram analisadas descritivamente. A ausência de significância não foi interpretada como evidência de equivalência. As diferentes magnitudes de perda entre A e B não constituem, por si sós, evidência de uma interação estatisticamente significativa entre o método e o cenário.
+
+A possível dependência entre perguntas provenientes de contextos textuais compartilhados limita a interpretação dos valores-p, mesmo após a remoção da observação duplicada. Considerando também a natureza exploratória do experimento complementar, as conclusões inferenciais foram interpretadas com cautela.

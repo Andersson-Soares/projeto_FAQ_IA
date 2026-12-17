@@ -1,0 +1,467 @@
+\section{Resultados e discussão}
+\label{sec:resultados_discussao}
+
+Os resultados são apresentados em seis subseções: cobertura vocabular, eficácia de recuperação, eficiência computacional, análise de erros, robustez a reformulações semânticas e ameaças à validade. Para concisão nas tabelas, Mean e IDF identificam, respectivamente, as abordagens Word2Vec com média simples e média ponderada.
+
+\subsection{Cobertura vocabular}
+\label{subsec:resultados_cobertura}
+
+A análise preliminar comparou a cobertura vocabular do Word2Vec com e sem remoção de acentos. A Tabela~\ref{tab:cobertura_vocabular} apresenta as ocorrências OOV e as coberturas definidas na Subseção~\ref{subsec:metricas_avaliacao}.
+
+\begin{table}[!t]
+    \caption{Cobertura vocabular do Word2Vec em função da preservação dos acentos}
+    \label{tab:cobertura_vocabular}
+    \centering
+    \footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular}{llrrr}
+        \hline
+        \textbf{Textos} & \textbf{Acentos} & \textbf{OOV} &
+        $\mathbf{C_{\mathrm{tok}}}$ & $\mathbf{C_{\mathrm{dist}}}$\\
+        \hline
+        Canônicas & Sim & 71 & 98,58\% & 97,74\%\\
+        Canônicas & Não & 307 & 93,88\% & 92,64\%\\
+        Alternativas & Sim & 71 & 98,90\% & 97,75\%\\
+        Alternativas & Não & 307 & 95,22\% & 92,66\%\\
+        \hline
+    \end{tabular}
+\end{table}
+
+A preservação dos acentos aumentou a cobertura por ocorrência de token em 4,71 e 3,67 pontos percentuais (p.p.) nas perguntas canônicas e nas consultas alternativas, respectivamente, considerando os valores não arredondados. Nas 11.441 ocorrências de tokens analisadas em conjunto, a quantidade de ocorrências OOV diminuiu de 614 para 142, uma redução relativa de 76,87\%. A cobertura por termos distintos aumentou em aproximadamente 5,10 e 5,09 p.p. nos dois conjuntos. Esses resultados fundamentaram a escolha pela preservação da acentuação.
+
+Apesar da elevada cobertura, quatro perguntas canônicas eram compostas exclusivamente por tokens OOV (siscad, fapdf, ufrg e secac). Assim, 894 das 898 perguntas (99,55\%) puderam ser representadas por Word2Vec. As quatro representações nulas foram excluídas dos índices Word2Vec, mas as perguntas permaneceram no gabarito da avaliação. Não houve textos vazios após o pré-processamento nem consultas alternativas inteiramente OOV.
+
+A ausência de representações para termos específicos do domínio é uma limitação de embeddings estáticos pré-treinados. O TF-IDF, por construir seu vocabulário a partir da própria coleção, não depende da cobertura de um vocabulário externo. No entanto, a existência de embeddings para quase todos os tokens também não garante que sua agregação resulte em uma representação discriminativa da intenção da consulta.
+
+\subsection{Eficácia da recuperação}
+\label{subsec:resultados_eficacia}
+
+A Tabela~\ref{tab:eficacia_principal} apresenta a eficácia dos métodos nas 898 consultas geradas por regras linguísticas.
+
+\begin{table}[!t]
+    \caption{Eficácia de recuperação no experimento principal}
+    \label{tab:eficacia_principal}
+    \centering
+    \footnotesize
+    \begin{tabular}{lccc}
+        \hline
+        \textbf{Métrica} & \textbf{TF-IDF} & \textbf{Mean} & \textbf{IDF}\\
+        \hline
+        Recall@1 & \textbf{0,9944} & 0,9688 & 0,9510\\
+        Recall@3 & \textbf{1,0000} & 0,9833 & 0,9755\\
+        Recall@5 & \textbf{1,0000} & 0,9844 & 0,9800\\
+        Hit Rate@1 & \textbf{0,9955} & 0,9699 & 0,9521\\
+        Hit Rate@3 & \textbf{1,0000} & 0,9833 & 0,9755\\
+        Hit Rate@5 & \textbf{1,0000} & 0,9844 & 0,9800\\
+        MRR@10 & \textbf{0,9978} & 0,9767 & 0,9643\\
+        \hline
+    \end{tabular}
+\end{table}
+
+O TF-IDF obteve os maiores valores em todas as métricas. Na primeira posição, os métodos TF-IDF, Word2Vec Mean e Word2Vec IDF acertaram 894, 871 e 855 consultas, respectivamente (99,55\%, 96,99\% e 95,21\%). As vantagens do TF-IDF sobre as duas variantes Word2Vec foram de 2,56 e 4,34 p.p. no Hit Rate@1. O TF-IDF recuperou ao menos uma pergunta relevante nas três primeiras posições para todas as consultas. Também obteve maior MRR@10, indicando melhor posicionamento do primeiro resultado relevante.
+
+A diferença entre Recall@1 e Hit Rate@1 resulta dos casos com múltiplos identificadores relevantes, definidos em \eqref{eq:conjunto_relevancia}. Nesses casos, recuperar apenas uma pergunta relevante na primeira posição caracteriza um acerto, mas corresponde a um recall individual inferior a um.
+
+\subsubsection{Influência da ponderação IDF}
+
+A ponderação IDF não melhorou globalmente a eficácia do Word2Vec. Em relação à média simples, houve redução de 1,78 p.p. no Hit Rate@1 (16 acertos a menos) e de 0,0123 no MRR@10. A atribuição de maior peso a termos menos frequentes na coleção não garante que esses termos sejam mais representativos da intenção da consulta. A Subseção~\ref{subsec:analise_erros} explora essa hipótese.
+
+\subsubsection{Significância estatística}
+
+A Tabela~\ref{tab:mcnemar_principal} apresenta as discordâncias e os valores-p ajustados da Família I, calculados sobre 897 observações pareadas.
+
+\begin{table}[!t]
+    \caption{Teste exato bilateral de McNemar no experimento principal}
+    \label{tab:mcnemar_principal}
+    \centering
+    \footnotesize
+    \begin{tabular}{lrrc}
+        \hline
+        \textbf{Comparação} & $\mathbf{b}$ & $\mathbf{c}$ &
+        $\mathbf{p_{\mathrm{ajustado}}}$\\
+        \hline
+        TF-IDF $\times$ Mean & 24 & 1 & $4{,}65\times10^{-6}$\\
+        TF-IDF $\times$ IDF & 40 & 1 & $1{,}15\times10^{-10}$\\
+        Mean $\times$ IDF & 19 & 3 & $2{,}57\times10^{-3}$\\
+        \hline
+    \end{tabular}
+\end{table}
+
+As três comparações apresentaram $p_{\mathrm{ajustado}}<0{,}05$. Sob as hipóteses do teste, os resultados fornecem evidência de maior Hit Rate@1 do TF-IDF em comparação com as duas variantes Word2Vec e da média simples em relação à média ponderada, nas condições do experimento principal.
+
+\subsubsection{Discussão dos resultados}
+
+A elevada eficácia do TF-IDF deve ser interpretada considerando a composição do conjunto de avaliação: as regras linguísticas preservam grande parte do vocabulário das perguntas canônicas, favorecendo a correspondência lexical. Por outro lado, os embeddings do Word2Vec podem representar relações distribucionais entre palavras, mas a média de seus vetores não preserva explicitamente a ordem dos termos ou a estrutura sintática e pode reduzir a discriminabilidade entre perguntas.
+
+A literatura de recuperação de FAQ destaca as dificuldades associadas às diferenças de formulação entre consultas e perguntas de referência \cite{wang2015,dutta2021}. Assim, os resultados do experimento principal não estabelecem superioridade geral do TF-IDF em recuperação semântica; motivam a avaliação complementar com reformulações mais amplas.
+
+\subsection{Eficiência computacional}
+\label{subsec:resultados_eficiencia}
+
+\subsubsection{Construção dos índices}
+
+Os tempos de construção dos índices são apresentados na Tabela~\ref{tab:tempo_indexacao}.
+
+\begin{table}[!t]
+    \caption{Tempos de construção dos índices em milissegundos}
+    \label{tab:tempo_indexacao}
+    \centering
+    \footnotesize
+    \setlength{\tabcolsep}{4pt}
+    \begin{tabular}{lrrr}
+        \hline
+        \textbf{Etapa} & \textbf{TF-IDF} & \textbf{Mean} & \textbf{IDF}\\
+        \hline
+        Pré-processamento & 27,579 & 32,614 & 30,794\\
+        Representação & 25,109 & 32,019 & 52,809\\
+        Total & \textbf{52,834} & 64,866 & 83,860\\
+        \hline
+    \end{tabular}
+\end{table}
+
+O TF-IDF apresentou o menor tempo total de indexação. Entre as variantes Word2Vec, a ponderação IDF demandou mais tempo para construir as representações, resultado compatível com as operações adicionais de ponderação. Os valores totais são os tempos medidos para a indexação completa, incluindo eventuais custos auxiliares.
+
+O carregamento do modelo pré-treinado demorou aproximadamente 1.239,231 ms, medidos separadamente. Esse custo é relevante em aplicações que carregam o modelo frequentemente, mas pode ser amortizado quando o modelo e os índices permanecem em memória.
+
+\subsubsection{Latência de recuperação}
+
+A Tabela~\ref{tab:latencia_principal} resume as 4.490 medições individuais por método.
+
+\begin{table}[!t]
+    \caption{Estatísticas de latência de recuperação em milissegundos}
+    \label{tab:latencia_principal}
+    \centering
+    \footnotesize
+    \begin{tabular}{lrrr}
+        \hline
+        \textbf{Métrica} & \textbf{TF-IDF} & \textbf{Mean} & \textbf{IDF}\\
+        \hline
+        Média & 0,9442 & \textbf{0,3740} & 0,3840\\
+        Desvio padrão & 0,4153 & \textbf{0,1058} & 0,1225\\
+        P50 & 0,8252 & \textbf{0,3406} & 0,3446\\
+        P95 & 1,5102 & \textbf{0,5673} & 0,6272\\
+        P99 & 2,3797 & \textbf{0,8657} & 0,8815\\
+        Mínimo & 0,6783 & 0,2661 & \textbf{0,2378}\\
+        Máximo & 12,7881 & 1,4133 & \textbf{1,3912}\\
+        \hline
+    \end{tabular}
+\end{table}
+
+Ao contrário da eficácia, as variantes Word2Vec apresentaram menores latências médias. A aceleração observada em relação ao TF-IDF é dada por
+
+\begin{equation}
+    S_m=\frac{\bar{\ell}_{\mathrm{TF-IDF}}}{\bar{\ell}_m}.
+    \label{eq:speedup}
+\end{equation}
+
+O Word2Vec Mean e o Word2Vec IDF apresentaram acelerações de 2,52 e 2,46, correspondentes a reduções de 60,39\% e 59,33\% na latência média. Os percentis P50, P95 e P99 também foram inferiores para as duas variantes. A Fig.~\ref{fig:ecdf_latencia} apresenta as distribuições acumuladas empíricas.
+
+\begin{figure}[!t]
+    \centering
+    \IfFileExists{figuras_artigo/04_latencia_ecdf.pdf}
+        {\includegraphics[width=\columnwidth]{figuras_artigo/04_latencia_ecdf.pdf}}
+        {\includegraphics[width=\columnwidth]{figuras_artigo/04_latency_ecdf.pdf}}
+    \caption{Distribuições acumuladas empíricas das latências de recuperação no experimento principal.}
+    \label{fig:ecdf_latencia}
+\end{figure}
+
+Ambas as variantes Word2Vec obtiveram menor latência média que o TF-IDF em cada uma das cinco repetições. A consistência observada é descritiva, pois não foi realizado um teste inferencial de latência.
+
+O uso de vetores densos de dimensionalidade fixa pode contribuir para os tempos observados. Contudo, as latências também dependem das estruturas de dados, da transformação das consultas, das bibliotecas e das implementações. Não se pode atribuir uma superioridade computacional intrínseca ao Word2Vec a partir desses resultados.
+
+\subsubsection{Estimativa de vazão sequencial}
+
+Pela expressão \eqref{eq:qps}, as vazões sequenciais estimadas foram de 1.059,11, 2.673,74 e 2.603,86 consultas por segundo para TF-IDF, Word2Vec Mean e Word2Vec IDF, respectivamente. Essas estimativas derivam das latências médias e não representam medições diretas sob requisições concorrentes.
+
+\subsubsection{Compromisso entre eficácia e eficiência}
+
+A Fig.~\ref{fig:tradeoff} compara o Hit Rate@1 e a latência média observados no experimento principal.
+
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=\columnwidth]{figuras_artigo/06_tradeoff.pdf}
+    \caption{Compromisso entre eficácia de recuperação e latência média no experimento principal.}
+    \label{fig:tradeoff}
+\end{figure}
+
+Considerando simultaneamente a maximização do Hit Rate@1 e a minimização da latência média, TF-IDF e Word2Vec Mean constituem soluções não dominadas entre os métodos avaliados. O Word2Vec IDF é descritivamente dominado pelo Word2Vec Mean, que apresentou maior eficácia e menor latência média. Em relação ao TF-IDF, a média simples apresentou redução de 2,56 p.p. em Hit Rate@1 e redução de 60,39\% na latência média.
+
+As diferenças absolutas entre as latências médias foram inferiores a 1 ms. Sua importância prática depende da frequência das consultas e dos demais custos da aplicação. A dominância observada restringe-se aos dois critérios e às condições experimentais adotadas; não abrange consumo de memória, escalabilidade ou requisições concorrentes.
+
+\subsection{Análise de erros}
+\label{subsec:analise_erros}
+
+\subsubsection{Sobreposição lexical}
+
+O índice de Jaccard das 898 consultas do experimento principal apresentou média de 0,7149, mediana de 0,7143 e desvio padrão de 0,1235. Em 817 consultas (90,98\%), o índice foi superior a 0,5. A Tabela~\ref{tab:eficacia_jaccard} apresenta o Hit Rate@1 por faixa.
+
+\begin{table}[!t]
+    \caption{Hit Rate@1 por intervalo do índice de Jaccard no experimento principal}
+    \label{tab:eficacia_jaccard}
+    \centering
+    \footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular}{lrrrr}
+        \hline
+        \textbf{Intervalo} & $\mathbf{n}$ & \textbf{TF-IDF} & \textbf{Mean} & \textbf{IDF}\\
+        \hline
+        $[0;0{,}25]$ & 10 & 1,0000 & 0,2000 & 0,1000\\
+        $(0{,}25;0{,}50]$ & 71 & 0,9859 & 0,8310 & 0,8169\\
+        $(0{,}50;0{,}75]$ & 498 & 0,9940 & 0,9859 & 0,9578\\
+        $(0{,}75;1]$ & 319 & 1,0000 & 1,0000 & 1,0000\\
+        \hline
+    \end{tabular}
+\end{table}
+
+O Word2Vec apresentou taxas de acerto inferiores nas faixas de menor Jaccard, enquanto os três métodos atingiram 100\% na maior faixa. O primeiro intervalo contém somente dez consultas, o que limita a interpretação de seu resultado.
+
+A elevada eficácia do TF-IDF mesmo em faixas de menor Jaccard é compatível com a maneira pela qual as consultas foram geradas: a introdução de novos termos pode reduzir o índice sem remover termos informativos presentes na pergunta canônica. Portanto, um menor Jaccard não implica, isoladamente, uma reformulação semântica mais abrangente.
+
+\subsubsection{Influência dos termos OOV}
+
+As quatro perguntas canônicas totalmente OOV foram recuperadas na primeira posição pelo TF-IDF, mas não pelas variantes Word2Vec. A proporção média de tokens OOV das perguntas canônicas associadas aos acertos e erros foi de 1,43\% e 18,52\% para Word2Vec Mean, e de 1,33\% e 14,34\% para Word2Vec IDF, respectivamente.
+
+Observa-se uma associação entre OOV e falhas de recuperação, sem que isso demonstre causalidade. As quatro perguntas totalmente OOV representam somente quatro dos 27 erros da média simples e quatro dos 43 erros da média ponderada. A ausência completa de embeddings não explica, portanto, a maioria das falhas.
+
+\subsubsection{Complementaridade entre os métodos}
+
+A Tabela~\ref{tab:complementaridade} apresenta a distribuição conjunta de acertos na primeira posição para os 898 casos do experimento principal.
+
+\begin{table}[!t]
+    \caption{Distribuição conjunta dos acertos e erros no experimento principal}
+    \label{tab:complementaridade}
+    \centering
+    \footnotesize
+    \begin{tabular}{lrrrr}
+        \hline
+        \textbf{Comparação} & $\mathbf{a}$ & $\mathbf{b}$ & $\mathbf{c}$ & $\mathbf{d}$\\
+        \hline
+        TF-IDF $\times$ Mean & 870 & 24 & 1 & 3\\
+        TF-IDF $\times$ IDF & 854 & 40 & 1 & 3\\
+        Mean $\times$ IDF & 852 & 19 & 3 & 24\\
+        \hline
+    \end{tabular}
+
+    \vspace{1mm}
+    \parbox{\columnwidth}{\scriptsize
+        $a$: ambos acertam; $b$: apenas o primeiro acerta;
+        $c$: apenas o segundo acerta; $d$: ambos erram.
+        Total de 898 consultas por comparação.}
+\end{table}
+
+Os três métodos acertaram simultaneamente 851 consultas e erraram simultaneamente três. Em uma consulta, ambas as variantes Word2Vec acertaram e o TF-IDF errou. Além disso, a média ponderada acertou três consultas nas quais a média simples errou, apesar de sua menor eficácia global. A complementaridade parcial dos erros motiva a investigação de estratégias híbridas, cuja eficácia não foi avaliada neste trabalho.
+
+\subsubsection{Efeitos da ponderação IDF}
+
+As consultas foram agrupadas segundo os acertos e erros das variantes Word2Vec. A análise examinou o Jaccard, os pesos IDF médios dos termos introduzidos pela reformulação e a fração da soma dos pesos IDF associada a esses termos (Tabela~\ref{tab:efeito_idf}).
+
+\begin{table}[!t]
+    \caption{Características das consultas agrupadas pelos resultados das variantes Word2Vec}
+    \label{tab:efeito_idf}
+    \centering
+    \footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular}{lrrrr}
+        \hline
+        \textbf{Grupo} & $\mathbf{n}$ & $\mathbf{\bar{J}}$ &
+        $\mathbf{\bar{I}}$ & $\mathbf{F_I}$\\
+        \hline
+        Ambas acertam & 852 & 0,7268 & 6,9340 & 29,19\%\\
+        Ambas erram & 24 & 0,4121 & 6,7478 & 70,50\%\\
+        Apenas Mean & 19 & 0,5937 & 7,4984 & 51,95\%\\
+        Apenas IDF & 3 & 0,5280 & 6,0353 & 47,24\%\\
+        \hline
+    \end{tabular}
+
+    \vspace{1mm}
+    \parbox{\columnwidth}{\scriptsize
+        $\bar{J}$: Jaccard médio; $\bar{I}$: IDF médio dos termos introduzidos;
+        $F_I$: fração média da soma dos pesos IDF atribuída a esses termos.}
+\end{table}
+
+Os termos introduzidos representaram, em média, 29,19\% da soma dos pesos IDF quando ambas as estratégias acertaram, 51,95\% quando apenas a média simples acertou e 70,50\% quando ambas erraram. O maior IDF médio dos termos introduzidos (7,4984) ocorreu no grupo em que apenas a média simples acertou.
+
+Esse padrão é compatível com a hipótese de que termos introduzidos durante a reformulação recebem pesos elevados sem necessariamente preservar informação relevante à consulta. Esses pesos podem alterar a direção da média vetorial. Entretanto, a fração dos pesos não equivale diretamente à contribuição geométrica dos embeddings, que também depende de suas normas e direções. As associações são descritivas, e o grupo em que apenas IDF acertou contém somente três consultas.
+
+Observou-se ainda concentração dos erros da média ponderada: em 15 dos 43 erros na primeira posição (34,88\%), a pergunta recuperada incorretamente foi a mesma, de identificador 878. Essa recorrência indica um padrão de atração por uma pergunta específica, mas os mecanismos responsáveis não foram isolados.
+
+\subsection{Robustez a reformulações semânticas}
+\label{subsec:robustez_semantica}
+
+O experimento complementar comparou os cenários A e B sobre 100 pares de consultas e a mesma base de recuperação, permitindo investigar a eficácia relativa dos métodos diante de reformulações lexicais e sintáticas mais abrangentes.
+
+\subsubsection{Caracterização lexical dos cenários}
+
+\begin{table}[!t]
+    \caption{Características lexicais dos cenários A e B}
+    \label{tab:caracteristicas_cenarios}
+    \centering
+    \footnotesize
+    \begin{tabular}{lrr}
+        \hline
+        \textbf{Característica} & \textbf{Cenário A} & \textbf{Cenário B}\\
+        \hline
+        Consultas & 100 & 100\\
+        Jaccard médio & 0,7253 & 0,1499\\
+        Jaccard mediano & 0,7143 & 0,1250\\
+        Desvio padrão (Jaccard) & 0,1118 & 0,1248\\
+        Jaccard mínimo & 0,4286 & 0,0000\\
+        Jaccard máximo & 1,0000 & 0,6000\\
+        Preservação lexical média & 95,67\% & 28,20\%\\
+        Tokens por consulta & 7,43 & 7,00\\
+        Cobertura Word2Vec (tokens) & 99,06\% & 99,14\%\\
+        \hline
+    \end{tabular}
+\end{table}
+
+Conforme a Tabela~\ref{tab:caracteristicas_cenarios}, o Jaccard médio diminuiu de 0,7253 para 0,1499 (redução relativa de 79,33\%), com redução em todos os 100 pares. A preservação lexical média diminuiu de 95,67\% para 28,20\% (67,47 p.p.), com redução em 98 pares. As distribuições acumuladas empíricas de Jaccard são apresentadas na Fig.~\ref{fig:ecdf_jaccard}.
+
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=\columnwidth]{figuras_artigo/02_jaccard_ecdf.pdf}
+    \caption{Distribuições acumuladas empíricas do índice de Jaccard nos cenários A e B.}
+    \label{fig:ecdf_jaccard}
+\end{figure}
+
+O comprimento médio das consultas variou pouco (7,43 para 7,00 tokens) e a cobertura por ocorrência de token do Word2Vec permaneceu superior a 99\% nos dois cenários. Assim, a redução da sobreposição lexical não foi acompanhada de diminuição da cobertura vocabular global.
+
+\subsubsection{Eficácia da recuperação}
+
+A Tabela~\ref{tab:eficacia_cenarios} apresenta as métricas nos dois cenários. No cenário A, os três métodos atingiram Hit Rate@1 entre 99\% e 100\% e Hit Rate@3 de 100\%. No cenário B, a eficácia diminuiu substancialmente para todos os métodos.
+
+\begin{table}[!t]
+    \caption{Eficácia de recuperação nos cenários A e B}
+    \label{tab:eficacia_cenarios}
+    \centering
+    \footnotesize
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular}{llrrr}
+        \hline
+        \textbf{Cen.} & \textbf{Métrica} & \textbf{TF-IDF} & \textbf{Mean} & \textbf{IDF}\\
+        \hline
+        A & Recall@1 & 0,9850 & \textbf{0,9950} & 0,9850\\
+        A & Recall@3 & 1,0000 & 1,0000 & 1,0000\\
+        A & Recall@5 & 1,0000 & 1,0000 & 1,0000\\
+        A & HR@1 & 0,9900 & \textbf{1,0000} & 0,9900\\
+        A & HR@3 & 1,0000 & 1,0000 & 1,0000\\
+        A & HR@5 & 1,0000 & 1,0000 & 1,0000\\
+        A & MRR@10 & 0,9950 & \textbf{1,0000} & 0,9950\\
+        \hline
+        B & Recall@1 & 0,2550 & \textbf{0,3600} & 0,3450\\
+        B & Recall@3 & 0,4400 & \textbf{0,5200} & 0,4600\\
+        B & Recall@5 & 0,5000 & \textbf{0,5500} & 0,5200\\
+        B & HR@1 & 0,2600 & \textbf{0,3600} & 0,3500\\
+        B & HR@3 & 0,4400 & \textbf{0,5200} & 0,4600\\
+        B & HR@5 & 0,5000 & \textbf{0,5500} & 0,5200\\
+        B & MRR@10 & 0,3628 & \textbf{0,4489} & 0,4274\\
+        \hline
+    \end{tabular}
+\end{table}
+
+No cenário B, as abordagens Word2Vec superaram numericamente o TF-IDF: o Hit Rate@1 foi de 36\% para Mean, 35\% para IDF e 26\% para TF-IDF. No Hit Rate@5, os resultados foram de 55\%, 52\% e 50\%, respectivamente. A média simples obteve o maior MRR@10 (0,4489), seguida da média ponderada (0,4274) e do TF-IDF (0,3628). A Fig.~\ref{fig:eficacia_cenarios} ilustra a inversão descritiva do desempenho relativo.
+
+\begin{figure*}[!t]
+    \centering
+    \IfFileExists{figuras_artigo/03_eficacia_cenarios.pdf}
+        {\includegraphics[width=\textwidth]{figuras_artigo/03_eficacia_cenarios.pdf}}
+        {\includegraphics[width=\textwidth]{figuras_artigo/03_effectiveness.pdf}}
+    \caption{Comparação da eficácia de recuperação nos cenários A e B.}
+    \label{fig:eficacia_cenarios}
+\end{figure*}
+
+\subsubsection{Degradação da eficácia}
+
+Do cenário A para o B, o Hit Rate@1 diminuiu 73 p.p. para TF-IDF e 64 p.p. para cada variante Word2Vec. As perdas em Hit Rate@3 foram de 56, 48 e 54 p.p. para TF-IDF, Mean e IDF, respectivamente; em Hit Rate@5, foram de 50, 45 e 48 p.p.
+
+A retenção de uma métrica de eficácia $M$ pelo método $m$ é expressa por
+
+\begin{equation}
+    R_m(M)=\frac{M_m^{(B)}}{M_m^{(A)}},
+    \label{eq:retencao_eficacia}
+\end{equation}
+
+\noindent sendo $M_m^{(A)}>0$. Em MRR@10, o TF-IDF preservou 36,46\% do escore inicial, enquanto Mean e IDF preservaram 44,89\% e 42,95\%, respectivamente. Embora as variantes Word2Vec tenham apresentado menor degradação descritiva, a melhor taxa de acerto na primeira posição no cenário B foi de apenas 36\%, evidenciando limitações substanciais dos três métodos.
+
+\subsubsection{Significância estatística}
+
+A Família II compara os resultados binários de Hit Rate@1 dos cenários A e B para cada método (Tabela~\ref{tab:mcnemar_cenarios}).
+
+\begin{table}[!t]
+    \caption{Teste de McNemar entre os cenários A e B}
+    \label{tab:mcnemar_cenarios}
+    \centering
+    \footnotesize
+    \begin{tabular}{lrrc}
+        \hline
+        \textbf{Método} & $\mathbf{b}$ & $\mathbf{c}$ & $\mathbf{p_{\mathrm{ajustado}}}$\\
+        \hline
+        TF-IDF & 73 & 0 & $6{,}35\times10^{-22}$\\
+        W2V Mean & 64 & 0 & $3{,}25\times10^{-19}$\\
+        W2V IDF & 64 & 0 & $3{,}25\times10^{-19}$\\
+        \hline
+    \end{tabular}
+
+    \vspace{1mm}
+    \parbox{\columnwidth}{\scriptsize
+        $b$: acerto exclusivamente no cenário A;
+        $c$: acerto exclusivamente no cenário B.}
+\end{table}
+
+As três comparações apresentaram valores-p ajustados inferiores a 0,05. Sob as hipóteses do teste, rejeitou-se a igualdade das probabilidades marginais de acerto entre os cenários para todos os métodos.
+
+A Família III compara os métodos entre si no cenário B (Tabela~\ref{tab:mcnemar_cenario_b}).
+
+\begin{table}[!t]
+    \caption{Teste de McNemar entre os métodos no cenário B}
+    \label{tab:mcnemar_cenario_b}
+    \centering
+    \footnotesize
+    \begin{tabular}{lrrc}
+        \hline
+        \textbf{Comparação} & $\mathbf{b}$ & $\mathbf{c}$ & $\mathbf{p_{\mathrm{ajustado}}}$\\
+        \hline
+        TF-IDF $\times$ Mean & 7 & 17 & 0,1917\\
+        TF-IDF $\times$ IDF & 8 & 17 & 0,3233\\
+        Mean $\times$ IDF & 5 & 4 & 1,0000\\
+        \hline
+    \end{tabular}
+\end{table}
+
+Apesar das maiores taxas de acerto observadas para as variantes Word2Vec, nenhuma comparação da Família III foi estatisticamente significativa após a correção de Bonferroni. Isso não demonstra equivalência entre os métodos. Tampouco foi realizado um teste de interação entre método e cenário: a menor degradação das variantes Word2Vec constitui um resultado descritivo, e não evidência inferencial de maior robustez relativa.
+
+\subsubsection{Discussão da robustez relativa}
+
+A eficácia relativa das representações variou com o conjunto de consultas. A inversão descritiva no cenário B é compatível com a possibilidade de os embeddings distribucionais capturarem relações entre palavras sem correspondência lexical direta, uma motivação para abordagens semânticas em recuperação de FAQ \cite{wang2015,dutta2021}. Entretanto, a degradação elevada das duas variantes Word2Vec, mesmo com cobertura vocabular superior a 99\%, mostra que a disponibilidade de embeddings não é suficiente para garantir a recuperação adequada.
+
+A média simples apresentou maior eficácia agregada do que a média ponderada tanto no experimento principal quanto no cenário B. Assim, os resultados não sustentam um benefício consistente da ponderação IDF nas condições investigadas. No cenário B, contudo, a diferença entre as variantes não foi estatisticamente significativa.
+
+Como os cenários também diferem quanto à estrutura sintática e ao procedimento de geração, não é possível atribuir exclusivamente à redução da sobreposição lexical as diferenças observadas. O resultado central é que avaliações restritas a consultas de elevada preservação lexical podem caracterizar de forma incompleta a eficácia relativa dos métodos. A inclusão de reformulações mais amplas expõe limitações que o experimento baseado em regras não evidencia na mesma intensidade.
+
+\subsection{Limitações e ameaças à validade}
+\label{subsec:limitacoes_validade}
+
+\subsubsection{Validade de construto}
+
+As consultas geradas por regras possuem elevada preservação lexical, enquanto as reformulações do cenário B, embora aprovadas mediante revisão humana assistida, foram produzidas com auxílio de um modelo de linguagem, e não coletadas de usuários reais. A revisão por um único avaliador não permite aferir concordância entre avaliadores independentes.
+
+O gabarito associa cada consulta à pergunta de origem e às equivalências identificadas. Outras perguntas capazes de satisfazer a mesma necessidade informacional podem não ter sido rotuladas como relevantes. Assim, as métricas medem recuperação conforme o gabarito, não a satisfação do usuário. Jaccard e preservação lexical quantificam relações entre conjuntos de tokens, não equivalência semântica.
+
+\subsubsection{Validade interna}
+
+A mesma coleção, o mesmo pré-processamento e as mesmas consultas foram empregados pelos métodos; o pareamento entre A e B e o compartilhamento dos índices controlaram diferenças de composição da coleção. No entanto, os cenários diferem simultaneamente em sobreposição lexical, sintaxe e procedimento de geração. Não foi isolado o efeito de cada fator. As diferenças nos critérios de elegibilidade entre as representações também limitam a atribuição da eficácia exclusivamente ao tipo de representação.
+
+Quanto à latência, foram adotados aquecimento, repetição, sequências correspondentes de consulta e limitação das threads. Não se controlaram especificamente as condições térmicas da CPU, os processos em segundo plano ou a alternância da ordem de execução dos métodos. Os resultados caracterizam as implementações no ambiente avaliado.
+
+\subsubsection{Validade externa}
+
+A coleção foi adaptada de um único conjunto, o FaQuAD, destinado originalmente à compreensão de leitura no domínio do ensino superior brasileiro. Não se pode generalizar diretamente para outros domínios ou coleções maiores. Avaliou-se um único modelo Word2Vec em português, de 100 dimensões, com duas estratégias de agregação, sem comparação com modelos contextuais Transformer, estratégias híbridas ou métodos supervisionados. Esses métodos permanecem fora do escopo do estudo.
+
+As medidas de latência foram obtidas em um único computador, sob consultas sequenciais e apenas no experimento principal. Não foram avaliados concorrência, escalabilidade, consumo de memória ou diferentes configurações de hardware.
+
+\subsubsection{Validade de conclusão}
+
+O teste de McNemar pressupõe independência entre os pares, condição que pode ser afetada por perguntas provenientes de contextos compartilhados. A exclusão de uma observação duplicada na Família I reduz uma fonte de dependência, mas não garante independência entre as demais perguntas.
+
+A amostra de 100 consultas por cenário não foi determinada por análise prévia de poder estatístico. Por isso, a não rejeição da hipótese nula no cenário B não demonstra equivalência nem descarta diferenças de eficácia. Os testes foram restritos ao Hit Rate@1 e a correção de Bonferroni foi feita separadamente em cada família; não se testou a interação entre método e cenário. Por fim, as relações entre ocorrência de OOV, pesos IDF e erros são exploratórias e necessitam de experimentos independentes que isolem os fatores envolvidos.
+
+Essas limitações delimitam as conclusões às representações, às consultas e às condições experimentais avaliadas.

@@ -1,0 +1,279 @@
+\section{Metodologia}
+\label{sec:metodologia}
+
+Este trabalho compara três representações vetoriais para recuperação de perguntas frequentes em português: TF-IDF, Word2Vec com média simples dos embeddings (Word2Vec Mean) e Word2Vec com média ponderada pela frequência inversa dos documentos (Word2Vec IDF). Os métodos utilizam a mesma base de perguntas canônicas, o mesmo pré-processamento e os mesmos conjuntos de consultas. A Fig.~\ref{fig:metodologia} sintetiza as etapas de construção da base, representação vetorial, cálculo da similaridade cosseno e ranqueamento.
+
+\begin{figure}[!t]
+    \centering
+    \includegraphics[width=\columnwidth]{figuras_artigo/01_workflow.pdf}
+    \caption{Visão geral da metodologia empregada na avaliação das abordagens de recuperação de perguntas frequentes.}
+    \label{fig:metodologia}
+\end{figure}
+
+\subsection{Formulação do problema}
+\label{subsec:formulacao}
+
+A tarefa é formulada como um problema de recuperação de informação textual \cite{manning2008}, no qual uma consulta em linguagem natural deve ser associada às perguntas relevantes de uma base predefinida. Seja $\mathcal{F}$ uma coleção de $N$ pares de perguntas e respostas:
+
+\begin{equation}
+    \mathcal{F} = \{(p_i,r_i)\}_{i=1}^{N},
+    \label{eq:base_faq}
+\end{equation}
+
+\noindent em que $p_i$ é a $i$-ésima pergunta canônica e $r_i$ sua resposta de referência.
+
+Cada método $m$ emprega uma função de representação vetorial
+
+\begin{equation}
+    \phi_m:\mathcal{T}\rightarrow\mathbb{R}^{d_m},
+    \label{eq:representacao}
+\end{equation}
+
+\noindent sendo $\mathcal{T}$ o espaço de textos e $d_m$ a dimensionalidade da representação. Dada uma consulta $q$, os vetores da consulta e da $i$-ésima pergunta canônica são, respectivamente,
+
+\begin{equation}
+    \mathbf{v}_q^{(m)} = \phi_m(q),
+    \label{eq:vetor_consulta}
+\end{equation}
+
+\begin{equation}
+    \mathbf{v}_i^{(m)} = \phi_m(p_i).
+    \label{eq:vetor_pergunta}
+\end{equation}
+
+O objetivo é recuperar até $k$ perguntas elegíveis, ordenadas por similaridade com a consulta, de modo que as perguntas relevantes ocupem as primeiras posições. As respostas de referência ficam associadas às perguntas, mas não participam da representação vetorial nem do cálculo da similaridade. Assim, o estudo avalia a recuperação de perguntas, e não a geração ou extração de respostas.
+
+\subsection{Construção da base de perguntas frequentes}
+\label{subsec:base_faq}
+
+Utilizou-se o FaQuAD \cite{sayama2019}, um conjunto de dados de compreensão de leitura em português no domínio do ensino superior brasileiro. Como sua estrutura contém perguntas, respostas e contextos, os registros foram reorganizados em pares de perguntas canônicas e respostas de referência.
+
+As partições originais de treinamento e desenvolvimento foram concatenadas em uma única coleção, preservando-se a identificação do \textit{split} de origem. Após a extração das respostas textuais e a filtragem de registros com perguntas ou respostas textualmente vazias, foram eliminadas duplicatas exatas de perguntas, mantendo-se a primeira ocorrência. A cada registro remanescente foi atribuído um identificador único. Títulos e contextos foram preservados como metadados, mas não integraram os textos indexados.
+
+A coleção resultante corresponde à base de recuperação; sua organização não constitui uma separação entre treinamento supervisionado e teste. A avaliação foi realizada sobre consultas alternativas associadas às perguntas canônicas.
+
+Para o experimento inicial, foi gerada uma consulta por pergunta canônica mediante regras que substituem expressões interrogativas ou acrescentam frases introdutórias. Cada consulta foi vinculada ao identificador da pergunta de origem. Como essas transformações tendem a preservar o vocabulário original, foi construído um conjunto complementar de paráfrases com reformulações lexicais e sintáticas mais amplas, geradas com auxílio de um modelo de linguagem e submetidas à validação automática e à revisão humana. Os critérios de amostragem, validação e definição dos conjuntos de relevância são detalhados na configuração experimental.
+
+\subsection{Pré-processamento textual}
+\label{subsec:preprocessamento}
+
+Aplicou-se o mesmo pré-processamento às perguntas canônicas e às consultas. A normalização Unicode NFKC (\textit{Normalization Form Compatibility Composition}) foi seguida da conversão para minúsculas, remoção de URLs e normalização dos espaços em branco. Os sinais de pontuação e demais caracteres não alfanuméricos, exceto espaços, foram substituídos por espaços; o sublinhado também foi removido. A tokenização foi realizada por separação em espaços em branco.
+
+A lista de \textit{stopwords} em português da biblioteca Natural Language Toolkit (NLTK) \cite{loper2002} foi utilizada na filtragem de palavras. Para preservar marcas de negação e expressões interrogativas relevantes à consulta, foram definidas as seguintes exceções: não, nem, sem, como, quando, onde, qual, quais, quem, quanto, quantos, quanta e quantas. A comparação com a lista de \textit{stopwords} foi feita desconsiderando os acentos, sem modificar a acentuação dos tokens mantidos.
+
+Optou-se por manter a acentuação após uma avaliação preliminar da cobertura vocabular do Word2Vec: a configuração sem remoção de acentos apresentou maior proporção de tokens presentes no vocabulário, tanto nas perguntas canônicas quanto nas consultas alternativas. Não foram aplicadas lematização ou radicalização (\textit{stemming}).
+
+Ao final do pré-processamento, cada texto $t$ é descrito por uma sequência de $L_t$ tokens:
+
+\begin{equation}
+    \mathcal{P}(t) = (w_1,w_2,\ldots,w_{L_t}),
+    \label{eq:preprocessamento}
+\end{equation}
+
+\noindent em que $w_j$ é o $j$-ésimo token mantido. Essa sequência constitui a entrada comum dos métodos de representação.
+
+\subsection{Representação vetorial por TF-IDF}
+\label{subsec:tfidf}
+
+O TF-IDF foi adotado como linha de base lexical. Esse esquema de ponderação combina a frequência de um termo no texto e sua ocorrência na coleção, atribuindo maior peso relativo a termos menos disseminados \cite{salton1988,manning2008}.
+
+Seja $\mathcal{V}$ o vocabulário das perguntas canônicas após o pré-processamento:
+
+\begin{equation}
+    \mathcal{V} = \{u_1,u_2,\ldots,u_M\},
+    \label{eq:vocabulario_tfidf}
+\end{equation}
+
+\noindent com $M=|\mathcal{V}|$. A frequência absoluta do termo $u$ no texto $t$ é dada por
+
+\begin{equation}
+    \operatorname{TF}(u,t) =
+    \sum_{j=1}^{L_t}\mathbb{1}(w_j=u),
+    \label{eq:tf}
+\end{equation}
+
+\noindent em que $\mathbb{1}(\cdot)$ é a função indicadora. Sua frequência documental é o número de perguntas canônicas que contêm $u$:
+
+\begin{equation}
+    \operatorname{DF}(u) =
+    \sum_{i=1}^{N}\mathbb{1}(u\in\mathcal{P}(p_i)).
+    \label{eq:df}
+\end{equation}
+
+Empregou-se o IDF suavizado, definido por
+
+\begin{equation}
+    \operatorname{IDF}(u) =
+    \ln\left(\frac{1+N}{1+\operatorname{DF}(u)}\right)+1,
+    \label{eq:idf}
+\end{equation}
+
+\noindent em que $N$ é o número de perguntas canônicas. O peso TF-IDF de cada termo é
+
+\begin{equation}
+    a(u,t) =
+    \operatorname{TF}(u,t)\operatorname{IDF}(u).
+    \label{eq:peso_tfidf}
+\end{equation}
+
+Logo, o vetor de pesos não normalizado é
+
+\begin{equation}
+    \mathbf{a}_t =
+    (a(u_1,t),\ldots,a(u_M,t))^\top,
+    \label{eq:vetor_tfidf}
+\end{equation}
+
+\noindent e a representação final é obtida por normalização euclidiana ($L_2$):
+
+\begin{equation}
+    \phi_{\mathrm{TF-IDF}}(t) =
+    \begin{cases}
+        \dfrac{\mathbf{a}_t}{\|\mathbf{a}_t\|_2},
+        & \|\mathbf{a}_t\|_2>0,\\[6pt]
+        \mathbf{0}, & \text{caso contrário}.
+    \end{cases}
+    \label{eq:tfidf_normalizado}
+\end{equation}
+
+Utilizou-se a classe \texttt{TfidfVectorizer} da biblioteca scikit-learn \cite{pedregosa2011}, configurada para unigramas, frequência absoluta, frequência documental mínima igual a um, IDF suavizado e normalização $L_2$. O vocabulário e os pesos IDF foram ajustados exclusivamente sobre as perguntas canônicas. As consultas foram projetadas nesse mesmo espaço, desconsiderando termos ausentes do vocabulário da coleção. Os vetores das perguntas foram previamente armazenados em uma matriz esparsa.
+
+\subsection{Representações vetoriais baseadas em Word2Vec}
+\label{subsec:word2vec}
+
+O Word2Vec aprende representações densas de palavras com base em seus contextos de ocorrência \cite{mikolov2013}. Neste trabalho, utilizou-se um modelo pré-treinado em português, disponibilizado pelo Núcleo Interinstitucional de Linguística Computacional (NILC) \cite{hartmann2017}, baseado na arquitetura Skip-gram, com 100 dimensões e 929.606 entradas vocabulares. Não foi realizado ajuste fino ou treinamento adicional.
+
+Seja $\mathcal{V}_W$ o vocabulário Word2Vec. A função de representação de palavras é
+
+\begin{equation}
+    \mathbf{e}:\mathcal{V}_W\rightarrow\mathbb{R}^{d},
+    \qquad d=100,
+    \label{eq:word_embedding}
+\end{equation}
+
+\noindent em que $\mathbf{e}(w)$ é o embedding da palavra $w$. Para um texto $t$, o conjunto dos índices dos tokens presentes no vocabulário é
+
+\begin{equation}
+    \mathcal{I}_t =
+    \{j\in\{1,\ldots,L_t\}:w_j\in\mathcal{V}_W\},
+    \label{eq:indices_conhecidos}
+\end{equation}
+
+\noindent e o número de ocorrências conhecidas é
+
+\begin{equation}
+    n_t=|\mathcal{I}_t|.
+    \label{eq:numero_tokens_conhecidos}
+\end{equation}
+
+Os tokens fora do vocabulário (\textit{out-of-vocabulary} -- OOV) são ignorados. As ocorrências repetidas dos tokens conhecidos são preservadas nas duas estratégias de agregação.
+
+\subsubsection{Média aritmética simples}
+
+A abordagem Word2Vec Mean representa o texto pela média aritmética dos embeddings conhecidos:
+
+\begin{equation}
+    \phi_{\mathrm{Mean}}(t) =
+    \begin{cases}
+        \dfrac{1}{n_t}\displaystyle\sum_{j\in\mathcal{I}_t}
+        \mathbf{e}(w_j), & n_t>0,\\[6pt]
+        \mathbf{0}, & \text{caso contrário}.
+    \end{cases}
+    \label{eq:word2vec_mean}
+\end{equation}
+
+Cada ocorrência conhecida contribui igualmente para a representação vetorial, cuja dimensionalidade independe do comprimento do texto.
+
+\subsubsection{Média ponderada por IDF}
+
+A abordagem Word2Vec IDF atribui pesos aos embeddings segundo a frequência inversa dos documentos, buscando aumentar a contribuição relativa de termos menos frequentes na coleção:
+
+\begin{equation}
+    \phi_{\mathrm{IDF}}(t) =
+    \begin{cases}
+        \dfrac{\displaystyle\sum_{j\in\mathcal{I}_t}
+        \operatorname{IDF}(w_j)\mathbf{e}(w_j)}
+        {\displaystyle\sum_{j\in\mathcal{I}_t}
+        \operatorname{IDF}(w_j)}, & n_t>0,\\[8pt]
+        \mathbf{0}, & \text{caso contrário}.
+    \end{cases}
+    \label{eq:word2vec_idf}
+\end{equation}
+
+Os pesos foram determinados a partir das perguntas canônicas segundo \eqref{eq:idf}. Para tokens conhecidos pelo Word2Vec, mas ausentes da coleção, a formulação considera frequência documental nula:
+
+\begin{equation}
+    \operatorname{IDF}(w)=\ln(1+N)+1,
+    \label{eq:idf_termo_ausente}
+\end{equation}
+
+\noindent para $w\in\mathcal{V}_W\setminus\mathcal{V}$. Os pesos são positivos, portanto o denominador de \eqref{eq:word2vec_idf} é não nulo para $n_t>0$. Essa regra atribui o maior peso da formulação suavizada aos termos conhecidos pelo modelo que não ocorrem nas perguntas canônicas; sua contribuição depende, entretanto, da direção dos respectivos embeddings.
+
+Em ambas as estratégias, a agregação resulta em vetores de 100 dimensões e independe da ordem dos tokens. Embora os embeddings individuais incorporem informações distribucionais, sua agregação não representa explicitamente a estrutura sintática dos textos. Os vetores das perguntas canônicas foram calculados previamente e armazenados em matrizes densas, uma para cada estratégia. Representações nulas são tratadas na etapa de recuperação.
+
+\subsection{Similaridade e ranqueamento}
+\label{subsec:similaridade_ranqueamento}
+
+A recuperação utiliza a similaridade cosseno \cite{manning2008}, calculada entre a consulta e cada pergunta canônica. Para representações não nulas, a similaridade é
+
+\begin{equation}
+    s_m(q,p_i) =
+    \frac{(\mathbf{v}_q^{(m)})^\top\mathbf{v}_i^{(m)}}
+    {\|\mathbf{v}_q^{(m)}\|_2\|\mathbf{v}_i^{(m)}\|_2},
+    \label{eq:similaridade_cosseno}
+\end{equation}
+
+\noindent com valores no intervalo $[-1,1]$. Valores maiores denotam maior proximidade angular. No TF-IDF, a normalização $L_2$ permite obter a similaridade pelo produto escalar:
+
+\begin{equation}
+    s_{\mathrm{TF-IDF}}(q,p_i) =
+    (\mathbf{v}_q^{(\mathrm{TF-IDF})})^\top
+    \mathbf{v}_i^{(\mathrm{TF-IDF})}.
+    \label{eq:similaridade_tfidf}
+\end{equation}
+
+O cálculo é realizado por operações sobre a matriz esparsa TF-IDF e por similaridade cosseno entre os vetores densos Word2Vec.
+
+No TF-IDF, são elegíveis as perguntas cuja similaridade é estritamente positiva:
+
+\begin{equation}
+    \mathcal{E}_{\mathrm{TF-IDF}}(q)=
+    \{i:s_{\mathrm{TF-IDF}}(q,p_i)>0\}.
+    \label{eq:elegibilidade_tfidf}
+\end{equation}
+
+Nas abordagens Word2Vec, para uma consulta com vetor não nulo, são elegíveis as perguntas com representação não nula:
+
+\begin{equation}
+    \mathcal{E}_m(q)=
+    \{i:\|\mathbf{v}_i^{(m)}\|_2>0\},
+    \label{eq:elegibilidade_word2vec}
+\end{equation}
+
+\noindent com $m\in\{\mathrm{Mean},\mathrm{IDF}\}$. Similaridades nulas ou negativas entre vetores válidos não são critérios de exclusão no Word2Vec. Para uma consulta com representação nula, considera-se $\mathcal{E}_m(q)=\varnothing$ e retorna-se um ranking vazio. Perguntas não representáveis continuam na base de referência da avaliação.
+
+Os critérios de elegibilidade são, portanto, específicos da representação: a ausência de correspondência lexical impede a recuperação pelo TF-IDF, enquanto a ausência de tokens conhecidos pode impedir a recuperação pelo Word2Vec. Essa diferença integra o comportamento das implementações comparadas.
+
+Seja $\pi_m$ a ordenação dos índices elegíveis segundo a similaridade decrescente, tal que
+
+\begin{equation}
+    s_m(q,p_{\pi_m(j)})\geq s_m(q,p_{\pi_m(j+1)}).
+    \label{eq:ordenacao}
+\end{equation}
+
+Em caso de empate, adota-se a ordem original da coleção como critério de desempate. Para um limite de $k$ resultados, o número de perguntas recuperadas é
+
+\begin{equation}
+    K_m=\min(k,|\mathcal{E}_m(q)|).
+    \label{eq:numero_resultados}
+\end{equation}
+
+O ranking Top-$k$ é, assim,
+
+\begin{equation}
+    \mathcal{R}_m^{(k)}(q)=
+    (p_{\pi_m(1)},\ldots,p_{\pi_m(K_m)}),
+    \label{eq:ranking_topk}
+\end{equation}
+
+\noindent acompanhado dos identificadores e escores de similaridade correspondentes. As métricas e os protocolos de avaliação dos rankings são descritos na configuração experimental.
