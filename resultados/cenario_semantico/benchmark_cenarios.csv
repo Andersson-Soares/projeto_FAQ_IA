@@ -1,0 +1,7 @@
+﻿abordagem,cenario,n_faq,n_consultas,recall@1,hit_rate@1,recall@3,hit_rate@3,recall@5,hit_rate@5,mrr@10
+TF-IDF,A_regras,898,100,0.985,0.99,1.0,1.0,1.0,1.0,0.995
+TF-IDF,B_semantico,898,100,0.255,0.26,0.44,0.44,0.5,0.5,0.36281349206349206
+Word2Vec Mean,A_regras,898,100,0.995,1.0,1.0,1.0,1.0,1.0,1.0
+Word2Vec Mean,B_semantico,898,100,0.36,0.36,0.52,0.52,0.55,0.55,0.4488809523809523
+Word2Vec IDF,A_regras,898,100,0.985,0.99,1.0,1.0,1.0,1.0,0.995
+Word2Vec IDF,B_semantico,898,100,0.345,0.35,0.46,0.46,0.52,0.52,0.4273571428571428

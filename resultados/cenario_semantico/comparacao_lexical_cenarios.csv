@@ -1,0 +1,3 @@
+﻿cenario,n_consultas,jaccard_medio,jaccard_mediano,jaccard_std,jaccard_min,jaccard_max,preservacao_lexical_media,preservacao_lexical_mediana,n_tokens_medio,total_tokens,total_oov,taxa_oov_media_consulta,consultas_vazias,consultas_totalmente_oov,cobertura_tokens_pct
+A_regras,100,0.725283522033522,0.7142857142857143,0.11179423853314963,0.42857142857142855,1.0,0.9566940836940837,1.0,7.43,743,7,0.010535714285714284,0,0,99.0578734858681
+B_semantico,100,0.1498792724733127,0.125,0.12478044548406404,0.0,0.6,0.2820256132756133,0.25,7.0,700,6,0.008884920634920636,0,0,99.14285714285714
